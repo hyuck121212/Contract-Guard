@@ -1,0 +1,36 @@
+# 외부 자료와 라이선스
+
+이 저장소에 함께 들어 있는 외부 결과물과 실행에 쓰는 주요 라이브러리다. 버전은 `requirements*.txt`와 `frontend/package-lock.json`에 고정했다.
+
+## 저장소에 포함한 것
+
+| 파일 | 출처 | 라이선스 | 바꾼 점 |
+|---|---|---|---|
+| `models/runtime/ch_PP-OCRv5_det_mobile.onnx` | PaddleOCR PP-OCRv5, RapidOCR의 ONNX 변환본 | Apache-2.0 | 없음 |
+| `models/runtime/korean_PP-OCRv5_rec_mobile.onnx` | 위와 같음 | Apache-2.0 | 없음 |
+| `models/runtime/multitask.onnx`, `vocab.txt` | [KoELECTRA-small v3](https://github.com/monologg/KoELECTRA)를 미세조정 | Apache-2.0 | 네 가지 과제 출력층을 붙여 다시 학습 |
+| `models/runtime/attention.onnx`, `attention_vocab.txt` | [KoELECTRA-base v3](https://huggingface.co/monologg/koelectra-base-v3-discriminator)를 미세조정 | Apache-2.0 | 확인 문구 출력층을 붙여 다시 학습. 쓰지 않는 토큰을 빼고 가중치를 4비트로 줄임 |
+| `assets/fonts/NanumGothic-*.ttf` | 네이버, Google Fonts | OFL-1.1 (`assets/fonts/OFL.txt`) | 없음 |
+| `data/knowledge/knowledge.sqlite3`의 법령 | 법제처 국가법령정보센터 | 저작권법 제7조 | 조문 단위로 나눔 |
+| 같은 DB의 표준약관·표준계약서 정보 | 공정거래위원회, 문화체육관광부, 법무부, 고용노동부 | [자료별 조건](docs/DATA.md) | 제목·출처·링크만 표시 |
+
+Apache-2.0 전문은 `models/runtime/licenses/Apache-2.0.txt`에 있다. `linenet.onnx`와 `doctype.npz`는 외부 가중치 없이 처음부터 학습한 모델이다.
+
+## 비교 실험에만 쓴 것(포함하지 않음)
+
+| 이름 | 라이선스 |
+|---|---|
+| Tesseract 한국어 fast/best 데이터 | Apache-2.0 |
+| EasyOCR 한국어 모델 | Apache-2.0 |
+| [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small) | MIT |
+| 한국어 필기 획 `jbaudanza/korean-handwriting-strokes` | CC BY-SA 4.0 |
+
+## 주요 라이브러리
+
+| 구분 | 이름과 라이선스 |
+|---|---|
+| 서버 | FastAPI(MIT), Uvicorn(BSD-3-Clause), Pydantic(MIT) |
+| 이미지·문서 | OpenCV(Apache-2.0), Pillow(MIT-CMU), pypdfium2(BSD-3-Clause/Apache-2.0), ReportLab(BSD), pyclipper(MIT) |
+| 추론·검색 | ONNX Runtime(MIT), tokenizers(Apache-2.0), RapidFuzz(MIT) |
+| 화면 | React(MIT), Vite(MIT), TypeScript(Apache-2.0), Lucide(ISC) |
+| 학습 | PyTorch(BSD-3-Clause 등), Transformers(Apache-2.0), scikit-learn(BSD-3-Clause) |

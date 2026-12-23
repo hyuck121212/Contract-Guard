@@ -1,0 +1,197 @@
+{
+ "multitask_v2": {
+  "val": {
+   "risk_n": 24,
+   "hit": 19,
+   "seen": 22,
+   "none_n": 1294,
+   "false": 6,
+   "line_recall": 0.8
+  },
+  "test": {
+   "risk_n": 48,
+   "hit": 41,
+   "seen": 45,
+   "none_n": 1826,
+   "false": 12,
+   "line_recall": 0.8879668049792531
+  },
+  "dev": {
+   "risk_n": 48,
+   "hit": 47,
+   "seen": 48,
+   "none_n": 48,
+   "false": 40
+  },
+  "holdout": {
+   "risk_n": 48,
+   "hit": 37,
+   "seen": 48,
+   "none_n": 48,
+   "false": 35
+  },
+  "official": {
+   "risk_n": 0,
+   "hit": 0,
+   "seen": 0,
+   "none_n": 178,
+   "false": 0
+  }
+ },
+ "multitask_v3": {
+  "val": {
+   "risk_n": 24,
+   "hit": 15,
+   "seen": 17,
+   "none_n": 1294,
+   "false": 5,
+   "line_recall": 0.5285714285714286
+  },
+  "test": {
+   "risk_n": 48,
+   "hit": 25,
+   "seen": 26,
+   "none_n": 1826,
+   "false": 1,
+   "line_recall": 0.5601659751037344
+  },
+  "dev": {
+   "risk_n": 48,
+   "hit": 39,
+   "seen": 41,
+   "none_n": 48,
+   "false": 7
+  },
+  "holdout": {
+   "risk_n": 48,
+   "hit": 31,
+   "seen": 34,
+   "none_n": 48,
+   "false": 11
+  },
+  "official": {
+   "risk_n": 0,
+   "hit": 0,
+   "seen": 0,
+   "none_n": 178,
+   "false": 0
+  }
+ },
+ "multitask_v4": {
+  "val": {
+   "risk_n": 24,
+   "hit": 19,
+   "seen": 21,
+   "none_n": 1294,
+   "false": 2,
+   "line_recall": 0.7571428571428571
+  },
+  "test": {
+   "risk_n": 48,
+   "hit": 33,
+   "seen": 36,
+   "none_n": 1826,
+   "false": 5,
+   "line_recall": 0.7095435684647303
+  },
+  "dev": {
+   "risk_n": 48,
+   "hit": 43,
+   "seen": 46,
+   "none_n": 48,
+   "false": 6
+  },
+  "holdout": {
+   "risk_n": 48,
+   "hit": 33,
+   "seen": 42,
+   "none_n": 48,
+   "false": 13
+  },
+  "official": {
+   "risk_n": 0,
+   "hit": 0,
+   "seen": 0,
+   "none_n": 178,
+   "false": 0
+  }
+ },
+ "attention_base": {
+  "val": {
+   "risk_n": 24,
+   "hit": 22,
+   "seen": 23,
+   "none_n": 1294,
+   "false": 1,
+   "line_recall": 0.9357142857142857
+  },
+  "test": {
+   "risk_n": 48,
+   "hit": 42,
+   "seen": 44,
+   "none_n": 1826,
+   "false": 2,
+   "line_recall": 0.8672199170124482
+  },
+  "dev": {
+   "risk_n": 48,
+   "hit": 46,
+   "seen": 47,
+   "none_n": 48,
+   "false": 1
+  },
+  "holdout": {
+   "risk_n": 48,
+   "hit": 42,
+   "seen": 45,
+   "none_n": 48,
+   "false": 4
+  },
+  "official": {
+   "risk_n": 0,
+   "hit": 0,
+   "seen": 0,
+   "none_n": 178,
+   "false": 0
+  }
+ },
+ "mix_v2_v4": {
+  "val": {
+   "risk_n": 24,
+   "hit": 20,
+   "seen": 22,
+   "none_n": 1294,
+   "false": 4,
+   "line_recall": 0.8214285714285714
+  },
+  "test": {
+   "risk_n": 48,
+   "hit": 39,
+   "seen": 40,
+   "none_n": 1826,
+   "false": 4,
+   "line_recall": 0.8423236514522822
+  },
+  "dev": {
+   "risk_n": 48,
+   "hit": 46,
+   "seen": 47,
+   "none_n": 48,
+   "false": 10
+  },
+  "holdout": {
+   "risk_n": 48,
+   "hit": 39,
+   "seen": 44,
+   "none_n": 48,
+   "false": 16
+  },
+  "official": {
+   "risk_n": 0,
+   "hit": 0,
+   "seen": 0,
+   "none_n": 178,
+   "false": 0
+  }
+ }
+}

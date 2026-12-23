@@ -1,0 +1,17 @@
+# -*- coding: utf-8 -*-
+# 학습·평가용. torch는 CPU 빌드: pip install torch==2.16.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+-r requirements-dev.txt
+torch==2.16.0
+torchvision==0.29.2
+transformers==5.27.1
+scikit-learn==1.9.1
+joblib==1.6.0
+onnx==1.24.0
+pyarrow==27.0.0
+fonttools==4.69.1
+olefile==0.47
+requests==2.34.2
+matplotlib==3.11.2
+easyocr==1.7.2
+# Tesseract 비교만 추가로 필요: https://github.com/simonflueckiger/tesserocr-windows_build 의 tesserocr 2.11.0 휠
+onnx-ir==1.2.0

@@ -1,0 +1,20 @@
+{
+  "source_id": "",
+  "title": "",
+  "provider": "",
+  "origin_url": "",
+  "retrieved_at": null,
+  "published_at": null,
+  "effective_from": null,
+  "effective_to": null,
+  "jurisdiction": "KR",
+  "version": "",
+  "license": "unknown",
+  "train_allowed": "unknown",
+  "redistribute_allowed": "unknown",
+  "weights_allowed": "unknown",
+  "access_status": "not_fetched",
+  "sha256": null,
+  "counts": {},
+  "notes": ""
+}

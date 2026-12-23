@@ -1,0 +1,603 @@
+{
+ "val": {
+  "doc_acc": 0.9263157894736842,
+  "doc_f1": 0.9275565064735571,
+  "doc_errors": [
+   [
+    "syn-service-2-23",
+    "service",
+    "consumer"
+   ],
+   [
+    "syn-consumer-2-8",
+    "consumer",
+    "goods"
+   ],
+   [
+    "syn-goods-2-4",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-5",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-7",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-11",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-12",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-16",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-17",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-18",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-20",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-21",
+    "goods",
+    "consumer"
+   ]
+  ],
+  "clause_acc": 0.88875,
+  "clause_f1": 0.6717981439313634,
+  "att_recall": 0.8428571428571429,
+  "att_precision": 0.8251748251748252,
+  "att_miss_any": 0.05,
+  "att_macro_f1": 0.7921199809799129,
+  "span_p": 0.4607447285778376,
+  "span_r": 0.6901881720430108,
+  "span_f1": 0.5525961797148238,
+  "att_misses": [
+   [
+    "- 결과물 변경 요구는 무제한으로 할 수 있다.",
+    "unlimited_revision",
+    "unilateral_change"
+   ],
+   [
+    "- 수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "terminate_any"
+   ],
+   [
+    "1. 수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "none"
+   ],
+   [
+    "1. 입주 후 발생하는 하자는 전부 임차인의 책임으로 한다.",
+    "repair_shift",
+    "exempt_liability"
+   ],
+   [
+    "1. 할인 상품은 청약철회가 불가능합니다.",
+    "no_refund",
+    "auto_renew"
+   ],
+   [
+    "2) 입주 후 발생하는 하자는 전부 임차인의 책임으로 한다.",
+    "repair_shift",
+    "exempt_liability"
+   ],
+   [
+    "2. 결과물 변경 요구는 무제한으로 할 수 있다.",
+    "unlimited_revision",
+    "unilateral_change"
+   ],
+   [
+    "2. 을은 본 계약과 관련하여 법적 조치를 취하지 않기로 한다.",
+    "jurisdiction",
+    "none"
+   ],
+   [
+    "2. 할인 상품은 청약철회가 불가능합니다.",
+    "no_refund",
+    "auto_renew"
+   ],
+   [
+    "3) 수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "terminate_any"
+   ],
+   [
+    "3) 입주 후 발생하는 하자는 전부 임차인의 책임으로 한다.",
+    "repair_shift",
+    "exempt_liability"
+   ],
+   [
+    "3) 할인 상품은 청약철회가 불가능합니다.",
+    "no_refund",
+    "auto_renew"
+   ],
+   [
+    "3. 수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "none"
+   ],
+   [
+    "3. 을은 본 계약과 관련하여 법적 조치를 취하지 않기로 한다.",
+    "jurisdiction",
+    "none"
+   ],
+   [
+    "4) 결과물 변경 요구는 무제한으로 할 수 있다.",
+    "unlimited_revision",
+    "unilateral_change"
+   ],
+   [
+    "4) 할인 상품은 청약철회가 불가능합니다.",
+    "no_refund",
+    "auto_renew"
+   ],
+   [
+    "4. 결과물 변경 요구는 무제한으로 할 수 있다.",
+    "unlimited_revision",
+    "unilateral_change"
+   ],
+   [
+    "4. 을은 본 계약과 관련하여 법적 조치를 취하지 않기로 한다.",
+    "jurisdiction",
+    "none"
+   ],
+   [
+    "5. 을은 본 계약과 관련하여 법적 조치를 취하지 않기로 한다.",
+    "jurisdiction",
+    "none"
+   ],
+   [
+    "사업자는 임의로 서비스를 종료할 수 있고 보상하지 않습니다.",
+    "terminate_any",
+    "unilateral_change"
+   ]
+  ]
+ },
+ "test": {
+  "doc_acc": 0.9344262295081968,
+  "doc_f1": 0.9295624238384409,
+  "doc_errors": [
+   [
+    "syn-goods-3-1",
+    "goods",
+    "service"
+   ],
+   [
+    "syn-goods-3-2",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-4",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-7",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-8",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-11",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-15",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-3-16",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-3-20",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-23",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-29",
+    "goods",
+    "service"
+   ],
+   [
+    "syn-goods-3-30",
+    "goods",
+    "sale"
+   ]
+  ],
+  "clause_acc": 0.9428455614106201,
+  "clause_f1": 0.7643043714459268,
+  "att_recall": 0.8506224066390041,
+  "att_precision": 0.6634304207119741,
+  "att_miss_any": 0.06224066390041494,
+  "att_macro_f1": 0.7629006538326366,
+  "span_p": 0.6564805057955743,
+  "span_r": 0.7886075949367088,
+  "span_f1": 0.7165037377803335,
+  "att_misses": [
+   [
+    "- 사용자의 판단만으로 사전 예고 없이 고용을 끝내는 데 동의한다.",
+    "dismiss_any",
+    "terminate_any"
+   ],
+   [
+    "- 수급인의 저작재산권은 계약과 동시에 영구적으로 도급인에게 넘어간다.",
+    "ip_all",
+    "none"
+   ],
+   [
+    "- 실제 받은 금액이 적더라도 갚을 때는 약정 원금 전부를 기준으로 한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "- 요금 인상은 회사가 정하는 시점에 안내 없이 적용됩니다.",
+    "unilateral_change",
+    "rent_increase"
+   ],
+   [
+    "- 원청에서 돈이 들어오지 않으면 작업비도 나가지 않는다.",
+    "pay_condition",
+    "dismiss_any"
+   ],
+   [
+    "- 주말에 나와 일하더라도 가산 임금을 요구하지 않는다.",
+    "overtime_unpaid",
+    "wage_deduct"
+   ],
+   [
+    "1) 요금 인상은 회사가 정하는 시점에 안내 없이 적용됩니다.",
+    "unilateral_change",
+    "rent_increase"
+   ],
+   [
+    "1) 원청에서 돈이 들어오지 않으면 작업비도 나가지 않는다.",
+    "pay_condition",
+    "dismiss_any"
+   ],
+   [
+    "1. 나머지 사항은 그때 가서 이야기하기로 한다.",
+    "vague",
+    "none"
+   ],
+   [
+    "1. 실제 받은 금액이 적더라도 갚을 때는 약정 원금 전부를 기준으로 한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "2) 수급인의 저작재산권은 계약과 동시에 영구적으로 도급인에게 넘어간다.",
+    "ip_all",
+    "none"
+   ],
+   [
+    "2) 요금 인상은 회사가 정하는 시점에 안내 없이 적용됩니다.",
+    "unilateral_change",
+    "rent_increase"
+   ],
+   [
+    "2) 주말에 나와 일하더라도 가산 임금을 요구하지 않는다.",
+    "overtime_unpaid",
+    "wage_deduct"
+   ],
+   [
+    "2. 나머지 사항은 그때 가서 이야기하기로 한다.",
+    "vague",
+    "none"
+   ],
+   [
+    "2. 수급인의 저작재산권은 계약과 동시에 영구적으로 도급인에게 넘어간다.",
+    "ip_all",
+    "none"
+   ],
+   [
+    "2. 실제 받은 금액이 적더라도 갚을 때는 약정 원금 전부를 기준으로 한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "2. 원청에서 돈이 들어오지 않으면 작업비도 나가지 않는다.",
+    "pay_condition",
+    "dismiss_any"
+   ],
+   [
+    "2. 체험 기간이 끝나면 등록하신 카드로 정기 요금이 청구되기 시작합니다.",
+    "auto_renew",
+    "none"
+   ],
+   [
+    "3) 원청에서 돈이 들어오지 않으면 작업비도 나가지 않는다.",
+    "pay_condition",
+    "dismiss_any"
+   ],
+   [
+    "3. 나머지 사항은 그때 가서 이야기하기로 한다.",
+    "vague",
+    "none"
+   ]
+  ]
+ },
+ "real_test": {
+  "doc_acc": 0.75,
+  "doc_f1": 0.7222222222222222,
+  "doc_errors": [
+   [
+    "ftc-201-11158#0 [제10013호] 입출금이 자유로운 예금약관",
+    "other",
+    "loan"
+   ],
+   [
+    "ftc-201-11137#0 [제10071호] 임플란트 시술 동의서 표준약관",
+    "other",
+    "consumer"
+   ],
+   [
+    "ftc-201-11127#0 [제10041호]대출거래약정서Ⅱ(종합통장자동대출 및 가계당좌대출용)",
+    "loan",
+    "other"
+   ],
+   [
+    "ftc-201-11126#0 [제10008호]대출거래약정서Ⅰ(가계용)",
+    "loan",
+    "other"
+   ],
+   [
+    "moj-lease-hwp#0 주택임대차 표준계약서(사용용)",
+    "lease",
+    "consumer"
+   ]
+  ],
+  "clause_acc": 0.449438202247191,
+  "clause_f1": 0.3387249788482761,
+  "flag_rate": 0.0,
+  "n": 178
+ },
+ "test_nospace": {
+  "doc_acc": 0.8491803278688524,
+  "doc_f1": 0.8370816371390898,
+  "doc_errors": [
+   [
+    "syn-sale-3-0",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-11",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-14",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-15",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-16",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-19",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-20",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-21",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-28",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-30",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-31",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-32",
+    "sale",
+    "lease"
+   ]
+  ],
+  "clause_acc": 0.9436562626672071,
+  "clause_f1": 0.7522244188512016,
+  "att_recall": 0.7759336099585062,
+  "att_precision": 0.597444089456869,
+  "att_miss_any": 0.08298755186721991,
+  "att_macro_f1": 0.6840036188273352,
+  "span_p": 0.5759233926128591,
+  "span_r": 0.7105485232067511,
+  "span_f1": 0.6361919153758973,
+  "att_misses": [
+   [
+    "-사용자의판단만으로사전예고없이고용을끝내는데동의한다.",
+    "dismiss_any",
+    "terminate_any"
+   ],
+   [
+    "-신규임차인의보증금이입금된때에한하여기존보증금을반환하기로한다.",
+    "deposit_delay",
+    "none"
+   ],
+   [
+    "-실제받은금액이적더라도갚을때는약정원금전부를기준으로한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "-원청에서돈이들어오지않으면작업비도나가지않는다.",
+    "pay_condition",
+    "dismiss_any"
+   ],
+   [
+    "-주말에나와일하더라도가산임금을요구하지않는다.",
+    "overtime_unpaid",
+    "wage_deduct"
+   ],
+   [
+    "-한번납부한회비는이유를막론하고돌려드리지않습니다.",
+    "no_refund",
+    "exempt_liability"
+   ],
+   [
+    "1)매도인은물건의결함과관련한모든책임에서벗어난다.",
+    "exempt_liability",
+    "none"
+   ],
+   [
+    "1)보수는의뢰인이투자를유치한다음에지급하는것으로한다.",
+    "pay_condition",
+    "unlimited_revision"
+   ],
+   [
+    "1)신규임차인의보증금이입금된때에한하여기존보증금을반환하기로한다.",
+    "deposit_delay",
+    "none"
+   ],
+   [
+    "1)원청에서돈이들어오지않으면작업비도나가지않는다.",
+    "pay_condition",
+    "dismiss_any"
+   ],
+   [
+    "1)한번납부한회비는이유를막론하고돌려드리지않습니다.",
+    "no_refund",
+    "exempt_liability"
+   ],
+   [
+    "1.금고시재가맞지않으면그차액을해당근무자의시급에서깎는다.",
+    "wage_deduct",
+    "labor_penalty"
+   ],
+   [
+    "1.실제받은금액이적더라도갚을때는약정원금전부를기준으로한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "2)매도인은물건의결함과관련한모든책임에서벗어난다.",
+    "exempt_liability",
+    "none"
+   ],
+   [
+    "2)보수는의뢰인이투자를유치한다음에지급하는것으로한다.",
+    "pay_condition",
+    "unlimited_revision"
+   ],
+   [
+    "2)주말에나와일하더라도가산임금을요구하지않는다.",
+    "overtime_unpaid",
+    "wage_deduct"
+   ],
+   [
+    "2)하루라도늦으면총액에해당하는돈을벌금으로낸다.",
+    "excess_penalty",
+    "labor_penalty"
+   ],
+   [
+    "2.매도인은물건의결함과관련한모든책임에서벗어난다.",
+    "exempt_liability",
+    "none"
+   ],
+   [
+    "2.보수는의뢰인이투자를유치한다음에지급하는것으로한다.",
+    "pay_condition",
+    "none"
+   ],
+   [
+    "2.수급인의저작재산권은계약과동시에영구적으로도급인에게넘어간다.",
+    "ip_all",
+    "none"
+   ]
+  ]
+ },
+ "real_test_nospace": {
+  "doc_acc": 0.75,
+  "doc_f1": 0.47268170426065165,
+  "doc_errors": [
+   [
+    "ftc-201-11127#0 [제10041호]대출거래약정서Ⅱ(종합통장자동대출 및 가계당좌대출용)",
+    "loan",
+    "other"
+   ],
+   [
+    "ftc-201-11126#0 [제10008호]대출거래약정서Ⅰ(가계용)",
+    "loan",
+    "other"
+   ],
+   [
+    "ftc-201-11100#0 [제10010호]상가(공동주택복리시설)분양계약서 표준약관",
+    "sale",
+    "consumer"
+   ],
+   [
+    "mcst-17-0#0 방송작가 집필 표준계약서(제2조 제14호 관련).hwpx",
+    "service",
+    "consumer"
+   ],
+   [
+    "moj-lease-hwp#0 주택임대차 표준계약서(사용용)",
+    "lease",
+    "consumer"
+   ]
+  ],
+  "clause_acc": 0.34831460674157305,
+  "clause_f1": 0.2506244310237051,
+  "flag_rate": 0.0,
+  "n": 178
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "it": 11000,
+ "val_cer": 0.0068,
+ "charset": 2503,
+ "mb": 8.63,
+ "check_lines": 240,
+ "same_text": 1.0,
+ "max_logit_gap": 0.0001068115234375,
+ "check_cer": 0.003
+}

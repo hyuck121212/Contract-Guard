@@ -1,0 +1,15 @@
+{
+  "document_id": "training-example",
+  "document_type": "service",
+  "type_confirmed_by_user": false,
+  "mode": "synthetic_example",
+  "pages": [{"page": 1, "quality": "readable", "text_source": "synthetic"}],
+  "fields": [
+    {"key": "payment_terms", "raw_text": "연습용 문서: 지급일은 별도로 확인", "normalized_value": null, "confidence": null, "page": 1, "bbox": null, "status": "needs_confirmation"}
+  ],
+  "findings": [
+    {"id": "demo-001", "category": "ambiguity", "status": "needs_confirmation", "evidence": [{"page": 1, "quote": "지급일은 별도로 확인", "bbox": null}], "explanation": "지급 일정이 구체적으로 확인되지 않습니다.", "next_step": "합의된 지급일을 서면으로 확인하세요.", "sources": [], "legal_conclusion": null}
+  ],
+  "external_verification": "not_performed",
+  "limitations": ["가상 예시이며 실제 계약 분석 결과가 아닙니다."]
+}

@@ -1,0 +1,65 @@
+{
+ "train": {
+  "file": "synth_train.jsonl",
+  "sha256": "745eb8c787c21bd5c952315d35ffea8775628abf1303f5989d3d9b2bc630c075",
+  "docs": 2380,
+  "families": [
+   "consumer0",
+   "consumer1",
+   "goods0",
+   "goods1",
+   "labor0",
+   "labor1",
+   "lease0",
+   "lease1",
+   "loan0",
+   "loan1",
+   "sale0",
+   "sale1",
+   "service0",
+   "service1"
+  ],
+  "unique_lines": 17971
+ },
+ "val": {
+  "file": "synth_val.jsonl",
+  "sha256": "4167cef2c5de5454db9b467cefbbe0e9faab78d27f910a8410c238e91c628925",
+  "docs": 175,
+  "families": [
+   "consumer2",
+   "goods2",
+   "labor2",
+   "lease2",
+   "loan2",
+   "sale2",
+   "service2"
+  ],
+  "unique_lines": 1600
+ },
+ "test": {
+  "file": "synth_test.jsonl",
+  "sha256": "5a7cf948880eba520da8df036917c01e499f212c570400fe44b12f47b48d2304",
+  "docs": 280,
+  "families": [
+   "consumer3",
+   "goods3",
+   "labor3",
+   "lease3",
+   "loan3",
+   "sale3",
+   "service3"
+  ],
+  "unique_lines": 2467
+ },
+ "check": {
+  "family_overlap_train_val": 0,
+  "family_overlap_train_test": 0,
+  "family_overlap_val_test": 0,
+  "attention_sentence_overlap_train_val": 0,
+  "attention_sentence_overlap_train_test": 0,
+  "attention_sentence_overlap_val_test": 0,
+  "any_line_overlap_train_val": 134,
+  "any_line_overlap_train_test": 1,
+  "any_line_overlap_val_test": 0
+ }
+}

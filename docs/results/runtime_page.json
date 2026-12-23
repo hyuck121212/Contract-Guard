@@ -1,0 +1,152 @@
+{
+ "scan": {
+  "docs": 28,
+  "page_cer": 0.086,
+  "fields": {
+   "p": 0.9701,
+   "r": 0.9059,
+   "f1": 0.9369,
+   "amount": {
+    "p": 0.9825,
+    "r": 0.8235,
+    "f1": 0.896
+   },
+   "date": {
+    "p": 0.9863,
+    "r": 0.9351,
+    "f1": 0.96
+   },
+   "other": {
+    "p": 0.9565,
+    "r": 0.9296,
+    "f1": 0.9429
+   },
+   "per_field": {
+    "BALANCE": 0.9167,
+    "BREAK": 1.0,
+    "DATE": 0.902,
+    "DEPOSIT": 1.0,
+    "DOWN": 0.7368,
+    "DUE": 0.9333,
+    "END": 0.9744,
+    "HANDOVER": 1.0,
+    "HOLIDAY": 1.0,
+    "HOURS": 1.0,
+    "JOB": 0.875,
+    "MGMT": 1.0,
+    "MIDDLE": 0.6667,
+    "OBJECT": 0.7586,
+    "PARTY_A": 0.9286,
+    "PARTY_B": 1.0,
+    "PENALTY": 1.0,
+    "PLACE": 1.0,
+    "PRINCIPAL": 1.0,
+    "RATE": 1.0,
+    "REFUND": 0.9231,
+    "RENEWAL": 1.0,
+    "RENT": 1.0,
+    "REVISION": 1.0,
+    "START": 1.0,
+    "TOTAL": 1.0,
+    "WAGE": 0.6667
+   }
+  },
+  "review_flags": {
+   "amount": {
+    "n": 57,
+    "wrong": 1,
+    "wrong_flagged": 1,
+    "flagged": 15
+   },
+   "all": {
+    "n": 268,
+    "wrong": 8,
+    "wrong_flagged": 2,
+    "flagged": 24
+   }
+  },
+  "attention_recall": 0.913,
+  "attention_precision": 0.84,
+  "sec_p50": 1.81,
+  "sec_p95": 2.19
+ },
+ "photo": {
+  "docs": 28,
+  "page_cer": 0.0826,
+  "fields": {
+   "p": 0.9779,
+   "r": 0.9233,
+   "f1": 0.9498,
+   "amount": {
+    "p": 0.9825,
+    "r": 0.8235,
+    "f1": 0.896
+   },
+   "date": {
+    "p": 1.0,
+    "r": 0.987,
+    "f1": 0.9935
+   },
+   "other": {
+    "p": 0.9638,
+    "r": 0.9366,
+    "f1": 0.95
+   },
+   "per_field": {
+    "BALANCE": 0.9167,
+    "BREAK": 1.0,
+    "DATE": 0.9818,
+    "DEPOSIT": 1.0,
+    "DOWN": 0.7368,
+    "DUE": 0.9333,
+    "END": 1.0,
+    "HANDOVER": 1.0,
+    "HOLIDAY": 1.0,
+    "HOURS": 1.0,
+    "JOB": 0.875,
+    "MGMT": 1.0,
+    "MIDDLE": 0.6667,
+    "OBJECT": 0.8276,
+    "PARTY_A": 0.9643,
+    "PARTY_B": 1.0,
+    "PENALTY": 1.0,
+    "PLACE": 0.75,
+    "PRINCIPAL": 1.0,
+    "RATE": 1.0,
+    "REFUND": 0.9231,
+    "RENEWAL": 1.0,
+    "RENT": 1.0,
+    "REVISION": 1.0,
+    "START": 1.0,
+    "TOTAL": 1.0,
+    "WAGE": 0.6667
+   }
+  },
+  "review_flags": {
+   "amount": {
+    "n": 57,
+    "wrong": 1,
+    "wrong_flagged": 1,
+    "flagged": 14
+   },
+   "all": {
+    "n": 271,
+    "wrong": 6,
+    "wrong_flagged": 2,
+    "flagged": 26
+   }
+  },
+  "attention_recall": 0.913,
+  "attention_precision": 0.84,
+  "sec_p50": 1.56,
+  "sec_p95": 1.97
+ },
+ "model_files": {
+  "attention.onnx": "d6c12968a474e4c6",
+  "ch_PP-OCRv5_det_mobile.onnx": "4d97c44a20d30a81",
+  "doctype.npz": "8fedaa44e9412681",
+  "korean_PP-OCRv5_rec_mobile.onnx": "cd6e2ea50f6943ca",
+  "linenet.onnx": "fab6714787f3e71a",
+  "multitask.onnx": "f021c70ba9997825"
+ }
+}

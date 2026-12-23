@@ -1,0 +1,558 @@
+{
+ "val": {
+  "doc_acc": 0.9,
+  "doc_f1": 0.8930122950819672,
+  "doc_errors": [
+   [
+    "syn-service-2-6",
+    "service",
+    "consumer"
+   ],
+   [
+    "syn-service-2-15",
+    "service",
+    "consumer"
+   ],
+   [
+    "syn-service-2-22",
+    "service",
+    "consumer"
+   ],
+   [
+    "syn-service-2-23",
+    "service",
+    "consumer"
+   ],
+   [
+    "syn-consumer-2-2",
+    "consumer",
+    "goods"
+   ],
+   [
+    "syn-consumer-2-8",
+    "consumer",
+    "goods"
+   ],
+   [
+    "syn-goods-2-4",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-6",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-7",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-12",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-17",
+    "goods",
+    "consumer"
+   ],
+   [
+    "syn-goods-2-20",
+    "goods",
+    "consumer"
+   ]
+  ],
+  "clause_acc": 0.895,
+  "clause_f1": 0.7924759078438834,
+  "att_recall": 0.8857142857142857,
+  "att_precision": 0.8857142857142857,
+  "att_miss_any": 0.06428571428571428,
+  "att_macro_f1": 0.8318580296042444,
+  "span_p": 0.5656324582338902,
+  "span_r": 0.7963709677419355,
+  "span_f1": 0.6614568797097404,
+  "att_misses": [
+   [
+    "- 선이자 50만원을 제한 금액을 지급하되 원금은 전액으로 본다.",
+    "prededuct",
+    "none"
+   ],
+   [
+    "- 수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "none"
+   ],
+   [
+    "1. 수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "none"
+   ],
+   [
+    "1. 입주 후 발생하는 하자는 전부 임차인의 책임으로 한다.",
+    "repair_shift",
+    "exempt_liability"
+   ],
+   [
+    "2) 입주 후 발생하는 하자는 전부 임차인의 책임으로 한다.",
+    "repair_shift",
+    "exempt_liability"
+   ],
+   [
+    "2. 선이자 50만원을 제한 금액을 지급하되 원금은 전액으로 본다.",
+    "prededuct",
+    "none"
+   ],
+   [
+    "3) 수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "terminate_any"
+   ],
+   [
+    "3) 입주 후 발생하는 하자는 전부 임차인의 책임으로 한다.",
+    "repair_shift",
+    "exempt_liability"
+   ],
+   [
+    "3. 선이자 50만원을 제한 금액을 지급하되 원금은 전액으로 본다.",
+    "prededuct",
+    "none"
+   ],
+   [
+    "3. 수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "none"
+   ],
+   [
+    "5. 선이자 50만원을 제한 금액을 지급하되 원금은 전액으로 본다.",
+    "prededuct",
+    "none"
+   ],
+   [
+    "선이자 50만원을 제한 금액을 지급하되 원금은 전액으로 본다.",
+    "prededuct",
+    "none"
+   ],
+   [
+    "수습기간 중에는 이유 없이 바로 계약을 끝낼 수 있다.",
+    "dismiss_any",
+    "none"
+   ],
+   [
+    "입사 시 신원보증인 2명을 두고 손해 전액을 배상하게 한다.",
+    "guarantee",
+    "labor_penalty"
+   ],
+   [
+    "입주 후 발생하는 하자는 전부 임차인의 책임으로 한다.",
+    "repair_shift",
+    "exempt_liability"
+   ],
+   [
+    "할인 상품은 청약철회가 불가능합니다.",
+    "no_refund",
+    "auto_renew"
+   ]
+  ]
+ },
+ "test": {
+  "doc_acc": 0.9114754098360656,
+  "doc_f1": 0.9068058163308741,
+  "doc_errors": [
+   [
+    "syn-sale-3-16",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-sale-3-23",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-service-3-23",
+    "service",
+    "sale"
+   ],
+   [
+    "syn-service-3-28",
+    "service",
+    "consumer"
+   ],
+   [
+    "syn-service-3-34",
+    "service",
+    "consumer"
+   ],
+   [
+    "syn-goods-3-1",
+    "goods",
+    "service"
+   ],
+   [
+    "syn-goods-3-3",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-4",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-6",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-7",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-11",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-12",
+    "goods",
+    "sale"
+   ]
+  ],
+  "clause_acc": 0.9691933522496959,
+  "clause_f1": 0.9074243421649086,
+  "att_recall": 0.9004149377593361,
+  "att_precision": 0.7091503267973857,
+  "att_miss_any": 0.04149377593360996,
+  "att_macro_f1": 0.7778299692607916,
+  "span_p": 0.7899311843534951,
+  "span_r": 0.920253164556962,
+  "span_f1": 0.8501266809588774,
+  "att_misses": [
+   [
+    "- 사장이 마음에 들지 않으면 그날로 그만두게 할 수 있다.",
+    "dismiss_any",
+    "labor_penalty"
+   ],
+   [
+    "- 실제 받은 금액이 적더라도 갚을 때는 약정 원금 전부를 기준으로 한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "- 요금 인상은 회사가 정하는 시점에 안내 없이 적용됩니다.",
+    "unilateral_change",
+    "rent_increase"
+   ],
+   [
+    "- 직원이 약속한 기간보다 일찍 그만두는 때에는 정해진 배상액 200만원을 회사에 납부한다.",
+    "labor_penalty",
+    "none"
+   ],
+   [
+    "1) 요금 인상은 회사가 정하는 시점에 안내 없이 적용됩니다.",
+    "unilateral_change",
+    "rent_increase"
+   ],
+   [
+    "1. 실제 받은 금액이 적더라도 갚을 때는 약정 원금 전부를 기준으로 한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "2) 수급인의 저작재산권은 계약과 동시에 영구적으로 도급인에게 넘어간다.",
+    "ip_all",
+    "none"
+   ],
+   [
+    "2) 요금 인상은 회사가 정하는 시점에 안내 없이 적용됩니다.",
+    "unilateral_change",
+    "rent_increase"
+   ],
+   [
+    "2. 실제 받은 금액이 적더라도 갚을 때는 약정 원금 전부를 기준으로 한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "2. 직원이 약속한 기간보다 일찍 그만두는 때에는 정해진 배상액 200만원을 회사에 납부한다.",
+    "labor_penalty",
+    "none"
+   ],
+   [
+    "2. 체험 기간이 끝나면 등록하신 카드로 정기 요금이 청구되기 시작합니다.",
+    "auto_renew",
+    "none"
+   ],
+   [
+    "3. 실제 받은 금액이 적더라도 갚을 때는 약정 원금 전부를 기준으로 한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "4) 체험 기간이 끝나면 등록하신 카드로 정기 요금이 청구되기 시작합니다.",
+    "auto_renew",
+    "none"
+   ],
+   [
+    "5. 기간이 다 되어도 알림 없이 다음 회차 요금이 빠져나갑니다.",
+    "auto_renew",
+    "no_refund"
+   ],
+   [
+    "5. 요금 인상은 회사가 정하는 시점에 안내 없이 적용됩니다.",
+    "unilateral_change",
+    "rent_increase"
+   ],
+   [
+    "5. 임차인이 없더라도 임대인은 마스터키를 이용하여 출입하는 데 동의한다.",
+    "entry_any",
+    "none"
+   ],
+   [
+    "6) 요금 인상은 회사가 정하는 시점에 안내 없이 적용됩니다.",
+    "unilateral_change",
+    "rent_increase"
+   ],
+   [
+    "7) 수급인의 저작재산권은 계약과 동시에 영구적으로 도급인에게 넘어간다.",
+    "ip_all",
+    "none"
+   ],
+   [
+    "기간이 다 되어도 알림 없이 다음 회차 요금이 빠져나갑니다.",
+    "auto_renew",
+    "no_refund"
+   ],
+   [
+    "사장이 마음에 들지 않으면 그날로 그만두게 할 수 있다.",
+    "dismiss_any",
+    "labor_penalty"
+   ]
+  ]
+ },
+ "real_test": {
+  "doc_acc": 0.85,
+  "doc_f1": 0.8011204481792717,
+  "doc_errors": [
+   [
+    "ftc-201-11137#0 [제10071호] 임플란트 시술 동의서 표준약관",
+    "other",
+    "consumer"
+   ],
+   [
+    "ftc-201-11127#0 [제10041호]대출거래약정서Ⅱ(종합통장자동대출 및 가계당좌대출용)",
+    "loan",
+    "other"
+   ],
+   [
+    "ftc-201-11126#0 [제10008호]대출거래약정서Ⅰ(가계용)",
+    "loan",
+    "other"
+   ]
+  ],
+  "clause_acc": 0.5730337078651685,
+  "clause_f1": 0.5148987165114981,
+  "flag_rate": 0.0,
+  "n": 178
+ },
+ "test_nospace": {
+  "doc_acc": 0.8852459016393442,
+  "doc_f1": 0.8732959836967593,
+  "doc_errors": [
+   [
+    "syn-lease-3-15",
+    "lease",
+    "sale"
+   ],
+   [
+    "syn-sale-3-16",
+    "sale",
+    "lease"
+   ],
+   [
+    "syn-goods-3-1",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-2",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-3",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-4",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-5",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-6",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-7",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-8",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-11",
+    "goods",
+    "sale"
+   ],
+   [
+    "syn-goods-3-15",
+    "goods",
+    "consumer"
+   ]
+  ],
+  "clause_acc": 0.9456830158086745,
+  "clause_f1": 0.893746597093605,
+  "att_recall": 0.6597510373443983,
+  "att_precision": 0.5145631067961165,
+  "att_miss_any": 0.12033195020746888,
+  "att_macro_f1": 0.581245817098195,
+  "span_p": 0.6345834716229671,
+  "span_r": 0.8067510548523207,
+  "span_f1": 0.7103845439346089,
+  "att_misses": [
+   [
+    "-당사가이용조건을바꾸더라도회원은이의를제기하지못합니다.",
+    "unilateral_change",
+    "exempt_liability"
+   ],
+   [
+    "-만기에임차인이갱신요구를하더라도임대인은이를받아들일의무가없는것으로약정한다.",
+    "renewal_waive",
+    "none"
+   ],
+   [
+    "-매도인은물건의결함과관련한모든책임에서벗어난다.",
+    "exempt_liability",
+    "none"
+   ],
+   [
+    "-사용자의판단만으로사전예고없이고용을끝내는데동의한다.",
+    "dismiss_any",
+    "unlimited_revision"
+   ],
+   [
+    "-사장이마음에들지않으면그날로그만두게할수있다.",
+    "dismiss_any",
+    "terminate_any"
+   ],
+   [
+    "-수급인의저작재산권은계약과동시에영구적으로도급인에게넘어간다.",
+    "ip_all",
+    "none"
+   ],
+   [
+    "-신규임차인의보증금이입금된때에한하여기존보증금을반환하기로한다.",
+    "deposit_delay",
+    "none"
+   ],
+   [
+    "-실제받은금액이적더라도갚을때는약정원금전부를기준으로한다.",
+    "prededuct",
+    "excess_penalty"
+   ],
+   [
+    "-어떤문제가있어도이용자는재판을청구하지않는것에동의합니다.",
+    "jurisdiction",
+    "exempt_liability"
+   ],
+   [
+    "-정확한날짜와액수는형편을보아알려주기로한다.",
+    "vague",
+    "unlimited_revision"
+   ],
+   [
+    "-직원이약속한기간보다일찍그만두는때에는정해진배상액200만원을회사에납부한다.",
+    "labor_penalty",
+    "none"
+   ],
+   [
+    "-퇴사시마지막급여에서회사가정한비용을제외하고지급한다.",
+    "wage_deduct",
+    "overtime_unpaid"
+   ],
+   [
+    "1)매도인은물건의결함과관련한모든책임에서벗어난다.",
+    "exempt_liability",
+    "none"
+   ],
+   [
+    "1)보수는의뢰인이투자를유치한다음에지급하는것으로한다.",
+    "pay_condition",
+    "unlimited_revision"
+   ],
+   [
+    "1)신규임차인의보증금이입금된때에한하여기존보증금을반환하기로한다.",
+    "deposit_delay",
+    "none"
+   ],
+   [
+    "1)요금인상은회사가정하는시점에안내없이적용됩니다.",
+    "unilateral_change",
+    "no_refund"
+   ],
+   [
+    "1)작업자가만든모든초안과원본파일의권리는별도대가없이의뢰인의소유가된다.",
+    "ip_all",
+    "none"
+   ],
+   [
+    "1)정확한날짜와액수는형편을보아알려주기로한다.",
+    "vague",
+    "unlimited_revision"
+   ],
+   [
+    "1)퇴사시마지막급여에서회사가정한비용을제외하고지급한다.",
+    "wage_deduct",
+    "overtime_unpaid"
+   ],
+   [
+    "1.금고시재가맞지않으면그차액을해당근무자의시급에서깎는다.",
+    "wage_deduct",
+    "labor_penalty"
+   ]
+  ]
+ },
+ "real_test_nospace": {
+  "doc_acc": 0.9,
+  "doc_f1": 0.8285714285714285,
+  "doc_errors": [
+   [
+    "ftc-201-11127#0 [제10041호]대출거래약정서Ⅱ(종합통장자동대출 및 가계당좌대출용)",
+    "loan",
+    "other"
+   ],
+   [
+    "ftc-201-11126#0 [제10008호]대출거래약정서Ⅰ(가계용)",
+    "loan",
+    "other"
+   ]
+  ],
+  "clause_acc": 0.4943820224719101,
+  "clause_f1": 0.38369675659687774,
+  "flag_rate": 0.0056179775280898875,
+  "n": 178
+ }
+}

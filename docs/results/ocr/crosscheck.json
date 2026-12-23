@@ -1,0 +1,298 @@
+{
+ "chosen": {
+  "ppocr_conf_below": 0.9,
+  "linenet_digit_conf_from": 0.5
+ },
+ "val": {
+  "lines": 4000,
+  "ppocr_digit_errors": 8,
+  "by_ppocr_conf_below": {
+   "0.5": {
+    "caught": 5,
+    "false_alarm": 1,
+    "false_alarm_rate": 0.0003
+   },
+   "0.7": {
+    "caught": 7,
+    "false_alarm": 5,
+    "false_alarm_rate": 0.0013
+   },
+   "0.8": {
+    "caught": 8,
+    "false_alarm": 6,
+    "false_alarm_rate": 0.0015
+   },
+   "0.9": {
+    "caught": 8,
+    "false_alarm": 7,
+    "false_alarm_rate": 0.0018
+   },
+   "0.95": {
+    "caught": 8,
+    "false_alarm": 7,
+    "false_alarm_rate": 0.0018
+   },
+   "0.99": {
+    "caught": 8,
+    "false_alarm": 11,
+    "false_alarm_rate": 0.0028
+   },
+   "1.01": {
+    "caught": 8,
+    "false_alarm": 16,
+    "false_alarm_rate": 0.004
+   }
+  }
+ },
+ "test": {
+  "lines": 3994,
+  "ppocr_digit_errors": 10,
+  "by_ppocr_conf_below": {
+   "0.5": {
+    "caught": 4,
+    "false_alarm": 9,
+    "false_alarm_rate": 0.0023
+   },
+   "0.7": {
+    "caught": 7,
+    "false_alarm": 45,
+    "false_alarm_rate": 0.0113
+   },
+   "0.8": {
+    "caught": 7,
+    "false_alarm": 64,
+    "false_alarm_rate": 0.0161
+   },
+   "0.9": {
+    "caught": 7,
+    "false_alarm": 74,
+    "false_alarm_rate": 0.0186
+   },
+   "0.95": {
+    "caught": 7,
+    "false_alarm": 86,
+    "false_alarm_rate": 0.0216
+   },
+   "0.99": {
+    "caught": 8,
+    "false_alarm": 102,
+    "false_alarm_rate": 0.0256
+   },
+   "1.01": {
+    "caught": 8,
+    "false_alarm": 116,
+    "false_alarm_rate": 0.0291
+   }
+  }
+ },
+ "page_val": {
+  "lines": 280,
+  "ppocr_digit_errors": 0,
+  "by_ppocr_conf_below": {
+   "0.5": {
+    "caught": 0,
+    "false_alarm": 0,
+    "false_alarm_rate": 0.0
+   },
+   "0.7": {
+    "caught": 0,
+    "false_alarm": 5,
+    "false_alarm_rate": 0.0179
+   },
+   "0.8": {
+    "caught": 0,
+    "false_alarm": 5,
+    "false_alarm_rate": 0.0179
+   },
+   "0.9": {
+    "caught": 0,
+    "false_alarm": 5,
+    "false_alarm_rate": 0.0179
+   },
+   "0.95": {
+    "caught": 0,
+    "false_alarm": 5,
+    "false_alarm_rate": 0.0179
+   },
+   "0.99": {
+    "caught": 0,
+    "false_alarm": 5,
+    "false_alarm_rate": 0.0179
+   },
+   "1.01": {
+    "caught": 0,
+    "false_alarm": 5,
+    "false_alarm_rate": 0.0179
+   }
+  }
+ },
+ "page_test": {
+  "lines": 276,
+  "ppocr_digit_errors": 0,
+  "by_ppocr_conf_below": {
+   "0.5": {
+    "caught": 0,
+    "false_alarm": 0,
+    "false_alarm_rate": 0.0
+   },
+   "0.7": {
+    "caught": 0,
+    "false_alarm": 18,
+    "false_alarm_rate": 0.0652
+   },
+   "0.8": {
+    "caught": 0,
+    "false_alarm": 20,
+    "false_alarm_rate": 0.0725
+   },
+   "0.9": {
+    "caught": 0,
+    "false_alarm": 25,
+    "false_alarm_rate": 0.0906
+   },
+   "0.95": {
+    "caught": 0,
+    "false_alarm": 27,
+    "false_alarm_rate": 0.0978
+   },
+   "0.99": {
+    "caught": 0,
+    "false_alarm": 33,
+    "false_alarm_rate": 0.1196
+   },
+   "1.01": {
+    "caught": 0,
+    "false_alarm": 34,
+    "false_alarm_rate": 0.1232
+   }
+  }
+ },
+ "misread": [
+  {
+   "where": "val",
+   "ppocr": "금 오천팔백삼십오만육천일백칠십이원정 (458,356,172)",
+   "linenet": "금 오천팔백삼십오만육천일백칠십이원정 (₩58,356,172)",
+   "conf": 0.38,
+   "differ": true
+  },
+  {
+   "where": "val",
+   "ppocr": "금 이천칠백만원정 (427,000,000)",
+   "linenet": "금 이천칠백만원정 (₩27,000,000)",
+   "conf": 0.27,
+   "differ": true
+  },
+  {
+   "where": "val",
+   "ppocr": "매대대금 금 구백일십일만칠천오백이십일원정 (49,117,521)",
+   "linenet": "매매대금 금 구백일십일만칠천오백이십일원정 (₩9,117,521)",
+   "conf": 0.79,
+   "differ": true
+  },
+  {
+   "where": "val",
+   "ppocr": "금 칠백일 십구만원정 (47,190,000)",
+   "linenet": "금 칠백일십구만원정 (₩7,190,000)",
+   "conf": 0.31,
+   "differ": true
+  },
+  {
+   "where": "val",
+   "ppocr": "010 2787 0116",
+   "linenet": "010 2787 0146",
+   "conf": 0.69,
+   "differ": true
+  },
+  {
+   "where": "val",
+   "ppocr": "금 일천만원정 (410,000,000)",
+   "linenet": "금 일천만원정 (₩10,000,000)",
+   "conf": 0.67,
+   "differ": true
+  },
+  {
+   "where": "val",
+   "ppocr": "금 이천삼백삼십삼만팔천사백오십칠원정 (4A23,338,457)",
+   "linenet": "금 이천삼백삼십삼만팔천사뼉오십칠원정 (₩23,338,457)",
+   "conf": 0.35,
+   "differ": true
+  },
+  {
+   "where": "val",
+   "ppocr": "금 오십사만사천원정 (4544,000)",
+   "linenet": "금 오십사만사천원정 (₩544,000)",
+   "conf": 0.25,
+   "differ": true
+  },
+  {
+   "where": "test",
+   "ppocr": "중도금 19.09m2²",
+   "linenet": "중도금 19.09㎡",
+   "conf": 0.49,
+   "differ": true
+  },
+  {
+   "where": "test",
+   "ppocr": "171))",
+   "linenet": "17%",
+   "conf": 0.48,
+   "differ": true
+  },
+  {
+   "where": "test",
+   "ppocr": "오 천 백 사심 만원 집 (58,40,0)",
+   "linenet": "금 모천밖뱁 사삼방권정 (₩58,4k6,0i00)",
+   "conf": 0.21,
+   "differ": false
+  },
+  {
+   "where": "test",
+   "ppocr": "2020년 05월 25일",
+   "linenet": "2021년 0s월 25일",
+   "conf": 0.51,
+   "differ": true
+  },
+  {
+   "where": "test",
+   "ppocr": "지급일 : w5,330,000",
+   "linenet": "지급일 : ₩5,300,000",
+   "conf": 0.51,
+   "differ": true
+  },
+  {
+   "where": "test",
+   "ppocr": "1독점규제 및 공정거래에 관한 법를:제90",
+   "linenet": "「독점규제 및 공정거래에 관한 법률』 제90",
+   "conf": 0.42,
+   "differ": true
+  },
+  {
+   "where": "test",
+   "ppocr": "5,331만원",
+   "linenet": "5,031만원",
+   "conf": 0.98,
+   "differ": true
+  },
+  {
+   "where": "test",
+   "ppocr": "004-287",
+   "linenet": "0해20녜~21:12",
+   "conf": 0.16,
+   "differ": false
+  },
+  {
+   "where": "test",
+   "ppocr": "ISeq=24145628\" alt",
+   "linenet": "15eg-24145628” *",
+   "conf": 0.58,
+   "differ": true
+  },
+  {
+   "where": "test",
+   "ppocr": "4,000,0004!",
+   "linenet": "4,000,000원",
+   "conf": 0.41,
+   "differ": true
+  }
+ ]
+}

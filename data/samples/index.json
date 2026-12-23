@@ -1,0 +1,82 @@
+[
+ {
+  "id": "lease",
+  "type": "lease",
+  "title": "전세·월세 계약서",
+  "description": "보증금 합계 불일치, 전입신고 제한 특약이 들어 있는 촬영본",
+  "files": [
+   "lease_1.jpg"
+  ],
+  "condition": "photo"
+ },
+ {
+  "id": "lease_v2",
+  "type": "lease",
+  "title": "전세·월세 수정본",
+  "description": "위 계약서를 고친 두 번째 버전 (비교 체험용)",
+  "files": [
+   "lease_v2_1.jpg"
+  ],
+  "condition": "scan"
+ },
+ {
+  "id": "labor",
+  "type": "labor",
+  "title": "아르바이트 근로계약서",
+  "description": "최저임금·휴게시간·위약금 문구를 살펴보는 스캔본",
+  "files": [
+   "labor_1.jpg"
+  ],
+  "condition": "scan"
+ },
+ {
+  "id": "service",
+  "type": "service",
+  "title": "디자인 외주 계약서",
+  "description": "대금 조건과 저작권 범위를 살펴보는 프리랜서 계약",
+  "files": [
+   "service_1.jpg"
+  ],
+  "condition": "clean"
+ },
+ {
+  "id": "consumer",
+  "type": "consumer",
+  "title": "헬스장 회원 계약서",
+  "description": "환불 제한과 자동 갱신 문구가 있는 촬영본",
+  "files": [
+   "consumer_1.jpg"
+  ],
+  "condition": "photo"
+ },
+ {
+  "id": "sale",
+  "type": "sale",
+  "title": "아파트 매매 계약서",
+  "description": "대금 지급 일정이 맞는지 살펴보는 스캔본",
+  "files": [
+   "sale_1.jpg"
+  ],
+  "condition": "scan"
+ },
+ {
+  "id": "loan",
+  "type": "loan",
+  "title": "차용증",
+  "description": "이자율과 선이자를 살펴보는 짧은 문서",
+  "files": [
+   "loan_1.jpg"
+  ],
+  "condition": "clean"
+ },
+ {
+  "id": "goods",
+  "type": "goods",
+  "title": "중고 노트북 거래 계약서",
+  "description": "개인 간 물품 거래를 살펴보는 촬영본",
+  "files": [
+   "goods_1.jpg"
+  ],
+  "condition": "photo"
+ }
+]

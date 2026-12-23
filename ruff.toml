@@ -1,0 +1,7 @@
+line-length = 130
+target-version = "py311"
+extend-exclude = ["data", "models", "frontend"]
+
+[lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E501", "E731", "E741", "B905", "E402", "B007", "B008", "B023"]

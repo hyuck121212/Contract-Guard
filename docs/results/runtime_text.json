@@ -1,0 +1,413 @@
+{
+ "val": {
+  "docs": 175,
+  "fields_rule": {
+   "p": 0.8782,
+   "r": 0.2406,
+   "f1": 0.3778,
+   "amount": {
+    "p": 1.0,
+    "r": 0.196,
+    "f1": 0.3277
+   },
+   "date": {
+    "p": 1.0,
+    "r": 0.4098,
+    "f1": 0.5814
+   },
+   "other": {
+    "p": 0.7,
+    "r": 0.1618,
+    "f1": 0.2628
+   },
+   "per_field": {
+    "BALANCE": 0.0,
+    "BREAK": 0.0,
+    "DATE": 0.0,
+    "DEPOSIT": 1.0,
+    "DOWN": 0.0,
+    "DUE": 0.9171,
+    "END": 0.8929,
+    "HANDOVER": 0.0,
+    "HOLIDAY": 0.0,
+    "HOURS": 1.0,
+    "JOB": 0.0,
+    "MGMT": 1.0,
+    "MIDDLE": 0.0,
+    "OBJECT": 0.0,
+    "PARTY_A": 0.0,
+    "PARTY_B": 0.0,
+    "PENALTY": 0.0,
+    "PLACE": 0.0,
+    "PRINCIPAL": 0.0,
+    "RATE": 1.0,
+    "REFUND": 0.0,
+    "RENT": 0.0,
+    "REVISION": 0.0,
+    "START": 1.0,
+    "TOTAL": 0.4,
+    "WAGE": 0.3333
+   }
+  },
+  "fields_model": {
+   "p": 0.9458,
+   "r": 0.8893,
+   "f1": 0.9167,
+   "amount": {
+    "p": 0.8293,
+    "r": 0.6834,
+    "f1": 0.7493
+   },
+   "date": {
+    "p": 0.9341,
+    "r": 0.8709,
+    "f1": 0.9014
+   },
+   "other": {
+    "p": 0.9988,
+    "r": 1.0,
+    "f1": 0.9994
+   },
+   "per_field": {
+    "BALANCE": 0.6549,
+    "BREAK": 1.0,
+    "DATE": 1.0,
+    "DEPOSIT": 1.0,
+    "DOWN": 0.7925,
+    "DUE": 1.0,
+    "END": 0.9612,
+    "HANDOVER": 0.4333,
+    "HOLIDAY": 1.0,
+    "HOURS": 1.0,
+    "JOB": 1.0,
+    "MGMT": 1.0,
+    "MIDDLE": 0.0,
+    "OBJECT": 1.0,
+    "PARTY_A": 1.0,
+    "PARTY_B": 1.0,
+    "PENALTY": 0.9804,
+    "PLACE": 1.0,
+    "PRINCIPAL": 0.9804,
+    "RATE": 1.0,
+    "REFUND": 1.0,
+    "RENT": 0.0,
+    "REVISION": 1.0,
+    "START": 0.9302,
+    "TOTAL": 0.7909,
+    "WAGE": 0.6486
+   }
+  },
+  "fields_combined": {
+   "p": 0.9844,
+   "r": 0.8852,
+   "f1": 0.9322,
+   "amount": {
+    "p": 0.957,
+    "r": 0.6709,
+    "f1": 0.7888
+   },
+   "date": {
+    "p": 0.9838,
+    "r": 0.8709,
+    "f1": 0.9239
+   },
+   "other": {
+    "p": 0.9939,
+    "r": 0.9976,
+    "f1": 0.9957
+   },
+   "per_field": {
+    "BALANCE": 0.6182,
+    "BREAK": 1.0,
+    "DATE": 1.0,
+    "DEPOSIT": 1.0,
+    "DOWN": 0.8219,
+    "DUE": 1.0,
+    "END": 0.996,
+    "HANDOVER": 0.4333,
+    "HOLIDAY": 1.0,
+    "HOURS": 1.0,
+    "JOB": 0.9899,
+    "MGMT": 1.0,
+    "MIDDLE": 0.0,
+    "OBJECT": 1.0,
+    "PARTY_A": 1.0,
+    "PARTY_B": 1.0,
+    "PENALTY": 0.9091,
+    "PLACE": 1.0,
+    "PRINCIPAL": 1.0,
+    "RATE": 1.0,
+    "REFUND": 1.0,
+    "RENT": 0.0,
+    "REVISION": 0.9796,
+    "START": 0.995,
+    "TOTAL": 0.9362,
+    "WAGE": 0.6486
+   }
+  },
+  "review_flags": {
+   "amount": {
+    "n": 279,
+    "wrong": 12,
+    "wrong_flagged": 12,
+    "flagged": 120
+   },
+   "all": {
+    "n": 1536,
+    "wrong": 24,
+    "wrong_flagged": 18,
+    "flagged": 207
+   }
+  },
+  "attention": {
+   "rule": {
+    "recall": 0.8714,
+    "precision": 0.8905,
+    "miss": 0.0714,
+    "false_flag": 0.0048,
+    "n_pos": 140,
+    "n": 1600
+   },
+   "model": {
+    "recall": 0.9357,
+    "precision": 0.9357,
+    "miss": 0.0286,
+    "false_flag": 0.0027,
+    "n_pos": 140,
+    "n": 1600
+   },
+   "union": {
+    "recall": 0.9643,
+    "precision": 0.894,
+    "miss": 0.0,
+    "false_flag": 0.0075,
+    "n_pos": 140,
+    "n": 1600
+   },
+   "service": {
+    "recall": 0.9357,
+    "precision": 0.9357,
+    "miss": 0.0286,
+    "false_flag": 0.0027,
+    "n_pos": 140,
+    "n": 1600
+   }
+  },
+  "type_acc": 0.9714,
+  "type_abstain": 0.0057
+ },
+ "test": {
+  "docs": 280,
+  "fields_rule": {
+   "p": 0.9614,
+   "r": 0.2666,
+   "f1": 0.4174,
+   "amount": {
+    "p": 0.9623,
+    "r": 0.3013,
+    "f1": 0.4589
+   },
+   "date": {
+    "p": 1.0,
+    "r": 0.4051,
+    "f1": 0.5766
+   },
+   "other": {
+    "p": 0.9151,
+    "r": 0.1735,
+    "f1": 0.2918
+   },
+   "per_field": {
+    "BALANCE": 0.0,
+    "BREAK": 0.0,
+    "DATE": 0.0,
+    "DEPOSIT": 1.0,
+    "DOWN": 0.0,
+    "DUE": 0.9046,
+    "END": 0.8964,
+    "HANDOVER": 0.0,
+    "HOLIDAY": 0.0,
+    "HOURS": 1.0,
+    "JOB": 0.0,
+    "MGMT": 1.0,
+    "MIDDLE": 0.0,
+    "OBJECT": 0.0,
+    "PARTY_A": 0.25,
+    "PARTY_B": 0.0,
+    "PENALTY": 0.0,
+    "PLACE": 0.0,
+    "PRINCIPAL": 1.0,
+    "RATE": 1.0,
+    "REFUND": 0.0,
+    "RENEWAL": 0.0,
+    "RENT": 1.0,
+    "REVISION": 0.0,
+    "START": 1.0,
+    "TOTAL": 0.3846,
+    "WAGE": 0.2979
+   }
+  },
+  "fields_model": {
+   "p": 0.9734,
+   "r": 0.9603,
+   "f1": 0.9668,
+   "amount": {
+    "p": 0.9292,
+    "r": 0.8331,
+    "f1": 0.8785
+   },
+   "date": {
+    "p": 1.0,
+    "r": 1.0,
+    "f1": 1.0
+   },
+   "other": {
+    "p": 0.9774,
+    "r": 0.9986,
+    "f1": 0.9879
+   },
+   "per_field": {
+    "BALANCE": 0.8571,
+    "BREAK": 1.0,
+    "DATE": 1.0,
+    "DEPOSIT": 1.0,
+    "DOWN": 0.8462,
+    "DUE": 0.9871,
+    "END": 1.0,
+    "HANDOVER": 1.0,
+    "HOLIDAY": 1.0,
+    "HOURS": 1.0,
+    "JOB": 1.0,
+    "MGMT": 1.0,
+    "MIDDLE": 0.6557,
+    "OBJECT": 1.0,
+    "PARTY_A": 1.0,
+    "PARTY_B": 1.0,
+    "PENALTY": 0.9959,
+    "PLACE": 1.0,
+    "PRINCIPAL": 1.0,
+    "RATE": 1.0,
+    "REFUND": 1.0,
+    "RENEWAL": 0.7273,
+    "RENT": 1.0,
+    "REVISION": 1.0,
+    "START": 1.0,
+    "TOTAL": 0.9226,
+    "WAGE": 0.6441
+   }
+  },
+  "fields_combined": {
+   "p": 0.9928,
+   "r": 0.9561,
+   "f1": 0.9741,
+   "amount": {
+    "p": 0.9725,
+    "r": 0.836,
+    "f1": 0.8991
+   },
+   "date": {
+    "p": 1.0,
+    "r": 1.0,
+    "f1": 1.0
+   },
+   "other": {
+    "p": 0.9972,
+    "r": 0.9888,
+    "f1": 0.993
+   },
+   "per_field": {
+    "BALANCE": 0.8703,
+    "BREAK": 0.9873,
+    "DATE": 1.0,
+    "DEPOSIT": 1.0,
+    "DOWN": 0.8406,
+    "DUE": 0.9871,
+    "END": 1.0,
+    "HANDOVER": 1.0,
+    "HOLIDAY": 0.987,
+    "HOURS": 0.9873,
+    "JOB": 0.9873,
+    "MGMT": 1.0,
+    "MIDDLE": 0.6667,
+    "OBJECT": 0.981,
+    "PARTY_A": 1.0,
+    "PARTY_B": 1.0,
+    "PENALTY": 1.0,
+    "PLACE": 0.9873,
+    "PRINCIPAL": 1.0,
+    "RATE": 1.0,
+    "REFUND": 0.9865,
+    "RENEWAL": 0.9877,
+    "RENT": 1.0,
+    "REVISION": 0.9873,
+    "START": 1.0,
+    "TOTAL": 0.9874,
+    "WAGE": 0.6885
+   }
+  },
+  "review_flags": {
+   "amount": {
+    "n": 582,
+    "wrong": 16,
+    "wrong_flagged": 15,
+    "flagged": 139
+   },
+   "all": {
+    "n": 2789,
+    "wrong": 20,
+    "wrong_flagged": 16,
+    "flagged": 182
+   }
+  },
+  "attention": {
+   "rule": {
+    "recall": 0.1162,
+    "precision": 0.4375,
+    "miss": 0.8589,
+    "false_flag": 0.0135,
+    "n_pos": 241,
+    "n": 2467
+   },
+   "model": {
+    "recall": 0.8755,
+    "precision": 0.8053,
+    "miss": 0.0705,
+    "false_flag": 0.0171,
+    "n_pos": 241,
+    "n": 2467
+   },
+   "union": {
+    "recall": 0.8755,
+    "precision": 0.759,
+    "miss": 0.0705,
+    "false_flag": 0.0243,
+    "n_pos": 241,
+    "n": 2467
+   },
+   "service": {
+    "recall": 0.8755,
+    "precision": 0.8023,
+    "miss": 0.0705,
+    "false_flag": 0.0175,
+    "n_pos": 241,
+    "n": 2467
+   }
+  },
+  "type_acc": 0.9286,
+  "type_abstain": 0.0
+ },
+ "real_clause_flag_rate": {
+  "rule": 0.1067,
+  "model": 0.0112,
+  "union": 0.1124,
+  "service": 0.0112,
+  "n": 178
+ },
+ "model_files": {
+  "attention.onnx": "d6c12968a474e4c6",
+  "ch_PP-OCRv5_det_mobile.onnx": "4d97c44a20d30a81",
+  "doctype.npz": "8fedaa44e9412681",
+  "korean_PP-OCRv5_rec_mobile.onnx": "cd6e2ea50f6943ca",
+  "multitask.onnx": "f021c70ba9997825"
+ }
+}

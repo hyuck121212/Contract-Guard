@@ -1,0 +1,93 @@
+{
+ "val": {
+  "n": 190,
+  "export_max_prob_gap": 1.6296359317546916e-08,
+  "tfidf": {
+   "acc": 0.9737,
+   "macro_f1": 0.9756
+  },
+  "koelectra": {
+   "acc": 0.9579,
+   "macro_f1": 0.9565
+  },
+  "mean": {
+   "acc": 0.9684,
+   "macro_f1": 0.9684
+  }
+ },
+ "threshold_on_val": {
+  "0": {
+   "acc": 0.9737,
+   "abstain": 0.0,
+   "wrong_type_shown": 5
+  },
+  "0.2": {
+   "acc": 0.9737,
+   "abstain": 0.0,
+   "wrong_type_shown": 5
+  },
+  "0.25": {
+   "acc": 0.9737,
+   "abstain": 0.0053,
+   "wrong_type_shown": 4
+  },
+  "0.3": {
+   "acc": 0.9579,
+   "abstain": 0.0211,
+   "wrong_type_shown": 4
+  },
+  "0.35": {
+   "acc": 0.9421,
+   "abstain": 0.0421,
+   "wrong_type_shown": 3
+  },
+  "0.4": {
+   "acc": 0.9158,
+   "abstain": 0.0684,
+   "wrong_type_shown": 3
+  },
+  "0.45": {
+   "acc": 0.8579,
+   "abstain": 0.1316,
+   "wrong_type_shown": 2
+  },
+  "0.5": {
+   "acc": 0.8211,
+   "abstain": 0.1737,
+   "wrong_type_shown": 1
+  }
+ },
+ "test": {
+  "n": 305,
+  "export_max_prob_gap": 1.3665441556121039e-08,
+  "tfidf": {
+   "acc": 0.9344,
+   "macro_f1": 0.936
+  },
+  "koelectra": {
+   "acc": 0.9246,
+   "macro_f1": 0.9203
+  },
+  "mean": {
+   "acc": 0.941,
+   "macro_f1": 0.9405
+  }
+ },
+ "real_test": {
+  "n": 20,
+  "export_max_prob_gap": 1.1420991263833002e-08,
+  "tfidf": {
+   "acc": 0.9,
+   "macro_f1": 0.8209
+  },
+  "koelectra": {
+   "acc": 0.95,
+   "macro_f1": 0.9365
+  },
+  "mean": {
+   "acc": 1.0,
+   "macro_f1": 1.0
+  }
+ },
+ "chosen_on_val": "tfidf"
+}

@@ -1,0 +1,74 @@
+{
+ "engine": "tesseract_fast",
+ "ms_p50": 39.958100009243935,
+ "ms_p95": 84.15654499549416,
+ "ram_mb": 29.7421875,
+ "cond": {
+  "clean": {
+   "cer": 0.04932228915662651,
+   "cer_space": 0.042870752619879327,
+   "wer": 0.11186903137789904,
+   "line_exact": 0.7333333333333333,
+   "digits_exact": 0.9461538461538461,
+   "amount_exact": 0.975,
+   "n": 240,
+   "n_digits": 130,
+   "n_amount": 40
+  },
+  "scan": {
+   "cer": 0.06701807228915663,
+   "cer_space": 0.06001905366783106,
+   "wer": 0.14597544338335608,
+   "line_exact": 0.675,
+   "digits_exact": 0.9307692307692308,
+   "amount_exact": 0.95,
+   "n": 240,
+   "n_digits": 130,
+   "n_amount": 40
+  },
+  "photo": {
+   "cer": 0.17582831325301204,
+   "cer_space": 0.16989520482692919,
+   "wer": 0.2742155525238745,
+   "line_exact": 0.4625,
+   "digits_exact": 0.823076923076923,
+   "amount_exact": 0.825,
+   "n": 240,
+   "n_digits": 130,
+   "n_amount": 40
+  },
+  "lowres": {
+   "cer": 0.06927710843373494,
+   "cer_space": 0.06287710384248968,
+   "wer": 0.15961800818553887,
+   "line_exact": 0.6166666666666667,
+   "digits_exact": 0.9230769230769231,
+   "amount_exact": 0.9,
+   "n": 240,
+   "n_digits": 130,
+   "n_amount": 40
+  },
+  "handwriting": {
+   "cer": 0.7558647026732133,
+   "cer_space": 0.6628235805960409,
+   "wer": 0.9607173356105893,
+   "line_exact": 0.008333333333333333,
+   "digits_exact": null,
+   "amount_exact": null,
+   "n": 240,
+   "n_digits": 0,
+   "n_amount": 0
+  }
+ },
+ "printed": {
+  "cer": 0.09036144578313253,
+  "cer_space": 0.0839155287392823,
+  "wer": 0.17291950886766713,
+  "line_exact": 0.621875,
+  "digits_exact": 0.9057692307692308,
+  "amount_exact": 0.9125,
+  "n": 960,
+  "n_digits": 520,
+  "n_amount": 160
+ }
+}
