@@ -15,7 +15,7 @@ import torch
 
 sys.path.insert(0, str(Path(__file__).parent))
 from data import ATT, ROOT, line_sets  # noqa: E402
-from train_att import LM, Att, direction_rows, unique  # noqa: E402
+from train_att import LM, direction_rows, load, unique  # noqa: E402
 
 RUN = ROOT / "models/runtime"
 HANJA = "甲乙丙丁金壹貳參拾百千萬億圓整印年月日時分前後新舊住所氏名姓男女大中小上下本人"
@@ -34,7 +34,7 @@ def keep(t):
     )
 
 
-def quantize(src, dst, bits):
+def quantize(src, dst, bits, keep_src=False):
     """가중치만 줄이고 계산은 실수로 한다. 활성값까지 int8로 바꾸면 방향 점검(dev) 정답이 93개에서 74개로 떨어졌다."""
     import logging
 
@@ -43,12 +43,16 @@ def quantize(src, dst, bits):
     from onnxruntime.quantization.matmul_nbits_quantizer import DefaultWeightOnlyQuantConfig, MatMulNBitsQuantizer
 
     logging.getLogger("onnxruntime.quantization.matmul_nbits_quantizer").setLevel(logging.WARNING)
-    t = src.with_name("attention_gather.onnx")
-    quantize_dynamic(str(src), str(t), weight_type=QuantType.QInt8, op_types_to_quantize=["Gather"])
+    t = src.with_name("attention_nbits.onnx")
+    g = onnx.load(str(src))
+    if not keep_src:
+        src.unlink()  # 원본(약 430MB)을 먼저 지워 디스크를 아낀다
     c = DefaultWeightOnlyQuantConfig(block_size=32, is_symmetric=False, accuracy_level=1, bits=bits)  # 1 = 실수 계산
-    q = MatMulNBitsQuantizer(onnx.load(str(t)), algo_config=c)
+    q = MatMulNBitsQuantizer(g, algo_config=c)
     q.process()
-    onnx.save(q.model.model, str(dst))
+    onnx.save(q.model.model, str(t))
+    del g, q
+    quantize_dynamic(str(t), str(dst), weight_type=QuantType.QInt8, op_types_to_quantize=["Gather"])
     t.unlink()
 
 
@@ -56,14 +60,11 @@ if __name__ == "__main__":
     import onnxruntime as ort
     from tokenizers import BertWordPieceTokenizer
 
-    name, bits = next((x for x in sys.argv[1:] if x[0] != "-"), "attention_v2"), 4
+    name, bits = next((x for x in sys.argv[1:] if x[0] != "-"), "attention_mix"), 4
     torch.set_num_threads(4)
     d = ROOT / "models/trained" / name
-    c = torch.load(d / "best.pt", weights_only=True)
-    m = Att(c["layers"])
+    m = load(name)
     m.enc.config._attn_implementation = "eager"
-    m.load_state_dict({k: v.float() if v.is_floating_point() else v for k, v in c["model"].items()})
-    m.eval()
     V = (ROOT / "models/cache/koelectra/vocab.txt").read_text(encoding="utf8").rstrip("\n").split("\n")
     ix = [i for i, t in enumerate(V) if keep(t)]
     new = [V[i] for i in ix]
@@ -97,9 +98,7 @@ if __name__ == "__main__":
         dynamo=False,
     )
     del m
-    quantize(fp, q8, bits)
-    if "--keep" not in sys.argv:
-        fp.unlink()
+    quantize(fp, q8, bits, "--keep" in sys.argv)
     L = line_sets(mirror=False)
     S = {"val": unique(L["val"]), "test": unique(L["test"]), "dev": direction_rows("dev"), "holdout": direction_rows("holdout")}
     Z = np.load(ROOT / f"data/cache/att_{name}.npz")

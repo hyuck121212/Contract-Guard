@@ -125,7 +125,7 @@ def main():
     v1, v2, v3, v4 = (read(TR / f"multitask{k}/metrics.json") for k in ("", "_v2", "_v3", "_v4"))
     am = read(RES / "attention.json")
     rt, pg, rv = read(RES / "runtime_text.json"), read(RES / "runtime_page.json"), read(RES / "retrieval.json")
-    fd, rc, ri = (read(RES / f"{k}.json") for k in ("fresh_docs", "real_clauses", "real_images"))
+    fd, rc, ri, pr = (read(RES / f"{k}.json") for k in ("fresh_docs", "real_clauses", "real_images", "press_clauses"))
     S = []
 
     def add(i, title, note, cols, rows, best=None):
@@ -134,7 +134,7 @@ def main():
         )
 
     of = lambda o, a, b: f"{o[a]}/{o[b]}" if o else "NOT_RUN"  # noqa: E731
-    V = {"v1": "고치기 전", "v2": "지금"}
+    V = {"v1": "처음 모델", "v2": "격식체 추가", "v3": "실제 약관 추가"}
     add(
         "general",
         "처음 보는 자료",
@@ -157,6 +157,24 @@ def main():
                 of(get(fd, k, "final", "attention"), "risk_flagged", "risk"),
             ]
             for k, n in V.items()
+        ],
+        2,
+    )
+    add(
+        "press",
+        "고치기 전과 후의 실제 약관",
+        "공정거래위원회가 고치게 한 약관의 전·후 비교표다. 고친 문장은 낱말이 거의 같고 뜻만 달라 가장 헷갈린다. 학습에 쓴 보도자료와 겹치지 않는 최종용의 합계다.",
+        ["버전", "고치기 전 위험 조항 표시", "어떤 위험인지까지 맞음", "24개 개념 밖의 조항 표시", "고친 뒤 문장 오표시"],
+        [
+            [
+                n,
+                of(get(pr, k, "final"), "flagged", "risk"),
+                of(get(pr, k, "final"), "right_concept", "risk"),
+                of(get(pr, k, "final"), "out_flagged", "out"),
+                of(get(pr, k, "final"), "fixed_flagged", "fixed"),
+            ]
+            for k, n in V.items()
+            if k != "v1"
         ],
         1,
     )
@@ -272,6 +290,8 @@ def main():
         "multitask_v4": "다중 과제 4차 (방향 짝)",
         "attention_base": "확인 문구 전용 KoELECTRA-base",
         "attention_v2": "전용 모델 2차 (격식체 문구)",
+        "attention_v3": "전용 모델 3차 (시정된 실제 약관)",
+        "attention_mix": "2차 30% + 3차 70% (서비스 적용)",
     }
     add(
         "direction",

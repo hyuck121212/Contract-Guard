@@ -1,0 +1,37 @@
+{
+ "tokens": 31949,
+ "mb": 76.5,
+ "val": {
+  "n": 1318,
+  "same_tokens": 0.9985,
+  "same_answer": 0.9992,
+  "correct_fp32": 1312,
+  "correct_runtime": 1313,
+  "max_prob_diff": 0.457
+ },
+ "test": {
+  "n": 1874,
+  "same_tokens": 0.9973,
+  "same_answer": 0.9989,
+  "correct_fp32": 1866,
+  "correct_runtime": 1866,
+  "max_prob_diff": 0.455
+ },
+ "dev": {
+  "n": 96,
+  "same_tokens": 1.0,
+  "same_answer": 1.0,
+  "correct_fp32": 94,
+  "correct_runtime": 94,
+  "max_prob_diff": 0.261
+ },
+ "holdout": {
+  "n": 96,
+  "same_tokens": 1.0,
+  "same_answer": 0.9896,
+  "correct_fp32": 84,
+  "correct_runtime": 84,
+  "max_prob_diff": 0.207
+ },
+ "ms_per_16_lines": 218.8
+}

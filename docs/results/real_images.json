@@ -42,5 +42,27 @@
    "plain": 10,
    "plain_flagged": 1
   }
+ },
+ "v3": {
+  "dev": {
+   "clauses": 73,
+   "not_in_image": 0,
+   "chars": 3710,
+   "cer": 0.069,
+   "risk": 49,
+   "flagged": 45,
+   "plain": 15,
+   "plain_flagged": 3
+  },
+  "final": {
+   "clauses": 65,
+   "not_in_image": 1,
+   "chars": 3344,
+   "cer": 0.0679,
+   "risk": 46,
+   "flagged": 33,
+   "plain": 10,
+   "plain_flagged": 0
+  }
  }
 }

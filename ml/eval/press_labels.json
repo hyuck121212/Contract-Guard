@@ -1,0 +1,1546 @@
+{
+"split": {
+"36118": "train",
+"36144": "train",
+"36239": "dev",
+"36313": "train",
+"37003": "final",
+"37151": "train",
+"37174": "train",
+"37242": "dev",
+"37245": "train",
+"37330": "final",
+"37334": "train",
+"37611": "train",
+"37748": "dev",
+"37859": "train",
+"38077": "final",
+"38116": "train",
+"38194": "train",
+"38352": "dev",
+"38373": "train",
+"38407": "final",
+"38491": "train",
+"38508": "train",
+"38522": "dev",
+"38538": "train",
+"38573": "final",
+"38584": "train",
+"38609": "train",
+"38657": "dev",
+"38722": "train",
+"38739": "final",
+"38744": "train",
+"38756": "train",
+"38806": "dev",
+"38824": "train",
+"38861": "final",
+"38899": "train",
+"38943": "train",
+"38999": "dev",
+"39071": "train",
+"39117": "final",
+"39167": "train",
+"39218": "train",
+"39252": "dev",
+"39281": "train",
+"39287": "final",
+"39320": "train",
+"39330": "train",
+"39378": "dev",
+"39445": "train",
+"39450": "final",
+"39485": "train",
+"39583": "train",
+"39594": "dev",
+"39613": "train",
+"39675": "final",
+"39692": "train",
+"39726": "train",
+"39739": "dev",
+"39757": "train",
+"39781": "final",
+"39851": "train",
+"39861": "train",
+"39866": "dev",
+"39886": "train",
+"39959": "final",
+"39974": "train",
+"40012": "train",
+"40019": "dev",
+"40124": "train",
+"40131": "final",
+"40232": "train",
+"40276": "train",
+"40292": "dev",
+"40308": "train",
+"40321": "final",
+"40352": "train",
+"40377": "train",
+"40505": "dev",
+"40513": "train",
+"40563": "final",
+"40685": "train",
+"40696": "train",
+"40699": "dev",
+"40708": "train",
+"40851": "final",
+"40855": "train",
+"40995": "train",
+"41061": "dev",
+"41066": "train",
+"41103": "final",
+"41131": "train",
+"41148": "train",
+"41166": "dev",
+"41327": "train",
+"41373": "final",
+"41377": "train",
+"41459": "train",
+"41481": "dev",
+"41508": "train",
+"41538": "final",
+"41587": "train",
+"41649": "train",
+"41664": "dev",
+"41711": "train",
+"41767": "final",
+"41796": "train",
+"42006": "train",
+"42034": "dev",
+"42061": "train",
+"42072": "final",
+"42119": "train",
+"42195": "train",
+"42204": "dev",
+"42233": "train",
+"42277": "final",
+"42541": "train",
+"42553": "train",
+"42560": "dev",
+"42624": "train",
+"42639": "final",
+"42648": "train",
+"42690": "train",
+"42745": "dev",
+"42825": "train",
+"42837": "final",
+"42850": "train",
+"42874": "train",
+"42989": "dev",
+"43049": "train",
+"43076": "final",
+"43125": "train",
+"43152": "train",
+"43165": "dev",
+"43339": "train",
+"43366": "final",
+"43579": "train",
+"43638": "train",
+"43664": "dev",
+"43675": "train",
+"43720": "final",
+"43745": "train",
+"45919": "train",
+"46090": "dev",
+"46428": "train",
+"46456": "final",
+"46491": "train",
+"46500": "train",
+"46511": "dev",
+"47391": "train",
+"47438": "final",
+"47589": "train",
+"47748": "train",
+"47863": "dev"
+},
+"final": [
+[
+37003,
+"b6da8d120198",
+"excess_penalty"
+],
+[
+37003,
+"4f216a9f9aa5",
+"out"
+],
+[
+37003,
+"799115354f7c",
+"out"
+],
+[
+37003,
+"d7fe4437c790",
+"out"
+],
+[
+37003,
+"859524ab54ce",
+"out"
+],
+[
+37003,
+"917a28643ed8",
+"out"
+],
+[
+37003,
+"984881591409",
+"out"
+],
+[
+37330,
+"232864c67241",
+"out"
+],
+[
+37330,
+"4d83132ce31d",
+"renewal_waive"
+],
+[
+38077,
+"ed3591cf55ac",
+"unilateral_change"
+],
+[
+38077,
+"0b50866572c9",
+"out"
+],
+[
+38077,
+"4456f17d4f9d",
+"out"
+],
+[
+38077,
+"f9e267b53498",
+"out"
+],
+[
+38077,
+"0b2fa993f083",
+"unilateral_change"
+],
+[
+38077,
+"87e6b7d79e7d",
+"out"
+],
+[
+38077,
+"bdad22ec607f",
+"unilateral_change"
+],
+[
+38407,
+"5be759ccac5e",
+"ip_all"
+],
+[
+38407,
+"f44b3f2e6f67",
+"out"
+],
+[
+38573,
+"a920c2028188",
+"out"
+],
+[
+38573,
+"c5dcfff33d89",
+"out"
+],
+[
+38739,
+"f898f0a723a6",
+"excess_penalty"
+],
+[
+38739,
+"e8a14c827dc1",
+"out"
+],
+[
+38739,
+"c7144547dff7",
+"deposit_delay"
+],
+[
+38739,
+"db1d83ce9cb2",
+"out"
+],
+[
+38739,
+"55268ed0acae",
+"out"
+],
+[
+38739,
+"2faa29cc4dbc",
+"out"
+],
+[
+38739,
+"f4b59ae11fd0",
+"out"
+],
+[
+38861,
+"416230002472",
+"excess_penalty no_refund"
+],
+[
+39117,
+"ffe451916d0d",
+"out"
+],
+[
+39117,
+"50c418fd2a9f",
+"no_refund"
+],
+[
+39117,
+"a0fd00c213ff",
+"out"
+],
+[
+39117,
+"479639112a3e",
+"excess_penalty no_refund"
+],
+[
+39287,
+"407811d4e28a",
+"no_refund"
+],
+[
+39287,
+"46d570b5a32c",
+"no_refund"
+],
+[
+39287,
+"0cfb2bab46da",
+"exempt_liability"
+],
+[
+39287,
+"b836ba3c20dc",
+"no_refund"
+],
+[
+39450,
+"7feb72a5c84e",
+"out"
+],
+[
+39450,
+"90e19ab7fb54",
+"excess_penalty"
+],
+[
+39450,
+"3a5a2b64a648",
+"excess_penalty"
+],
+[
+39450,
+"e29a42f154f1",
+"out"
+],
+[
+39450,
+"1c8f2262415c",
+"out"
+],
+[
+39450,
+"2e5d8a388ce1",
+"out"
+],
+[
+39450,
+"192281ae327f",
+"excess_penalty"
+],
+[
+39675,
+"fceea9443d4c",
+"terminate_any"
+],
+[
+39675,
+"64fe66a9c366",
+"out"
+],
+[
+39675,
+"e45ed05cc67b",
+"out"
+],
+[
+39675,
+"7dff1c5af4f2",
+"out"
+],
+[
+39675,
+"4364edaa3c39",
+"deposit_delay"
+],
+[
+39675,
+"673492fcdd44",
+"out"
+],
+[
+39675,
+"5bed27ee383e",
+"jurisdiction"
+],
+[
+39781,
+"be25e5a4b312",
+"no_refund excess_penalty"
+],
+[
+39959,
+"095a05150a25",
+"no_refund excess_penalty"
+],
+[
+39959,
+"7189a0d1d057",
+"no_refund excess_penalty"
+],
+[
+39959,
+"475d06d8e40c",
+"no_refund excess_penalty"
+],
+[
+39959,
+"d8e80220212c",
+"entry_any"
+],
+[
+39959,
+"e4655c4ed3aa",
+"jurisdiction"
+],
+[
+39959,
+"b95cb7a74de7",
+"no_refund excess_penalty"
+],
+[
+39959,
+"e74a82cc4a87",
+"entry_any"
+],
+[
+40321,
+"e3cffb7d0b66",
+"exempt_liability"
+],
+[
+40321,
+"c442770e5cbd",
+"exempt_liability"
+],
+[
+40321,
+"259843adebd1",
+"out"
+],
+[
+40321,
+"2f2870771b34",
+"exempt_liability"
+],
+[
+40321,
+"46353e8ba1d0",
+"out"
+],
+[
+40321,
+"f9d670cc36c7",
+"ip_all"
+],
+[
+40321,
+"25533d5aa832",
+"terminate_any unilateral_change"
+],
+[
+41103,
+"1c5308e9a19f",
+"out"
+],
+[
+41373,
+"a6ab3bb14130",
+"terminate_any"
+],
+[
+41373,
+"8fb5c35cc356",
+"unilateral_change"
+],
+[
+41373,
+"c9fbef478b6b",
+"exempt_liability"
+],
+[
+41373,
+"61da4cef1dd9",
+"out"
+],
+[
+41373,
+"b8003886c95e",
+"exempt_liability"
+],
+[
+41538,
+"ba8b99c1ee6d",
+"out"
+],
+[
+41538,
+"daed00baed2c",
+"out"
+],
+[
+41538,
+"279a682b7629",
+"out"
+],
+[
+41538,
+"7156e71243a9",
+"out"
+],
+[
+41538,
+"acfbf7c2da11",
+"out"
+],
+[
+41538,
+"99c38d178f58",
+"out"
+],
+[
+41538,
+"9aae1e7e2f70",
+"out"
+],
+[
+41767,
+"50988d0345e6",
+"out"
+],
+[
+41767,
+"db7552d072eb",
+"terminate_any"
+],
+[
+41767,
+"ce225ba00ea3",
+"ip_all"
+],
+[
+41767,
+"ca474aff64d9",
+"exempt_liability"
+],
+[
+41767,
+"145cb35b4234",
+"excess_penalty"
+],
+[
+41767,
+"ff8b7f58025f",
+"auto_renew"
+],
+[
+41767,
+"59ba1b8a6ccf",
+"jurisdiction"
+],
+[
+42072,
+"957c847ae595",
+"terminate_any unilateral_change"
+],
+[
+42072,
+"20042eff7d94",
+"out"
+],
+[
+42072,
+"1b7d95249e2d",
+"exempt_liability"
+],
+[
+42072,
+"cd1cdf934ff1",
+"exempt_liability"
+],
+[
+42072,
+"685835980080",
+"terminate_any"
+],
+[
+42072,
+"d6c340672250",
+"exempt_liability"
+],
+[
+42072,
+"c440c5754336",
+"exempt_liability"
+],
+[
+42277,
+"6f63211d8afe",
+"out"
+],
+[
+42277,
+"1b4351a9eafc",
+"ip_all"
+],
+[
+42277,
+"b5d42b6d2cf1",
+"out"
+],
+[
+42639,
+"79a258e1ee41",
+"out"
+],
+[
+42639,
+"0c4f6f50de7c",
+"out"
+],
+[
+42639,
+"88d2554ae4f5",
+"jurisdiction"
+],
+[
+42639,
+"8144a72889ec",
+"exempt_liability"
+],
+[
+42639,
+"ba595071507f",
+"out"
+],
+[
+42639,
+"2d1b2ff2487a",
+"out"
+],
+[
+42639,
+"f1a6ae288264",
+"out"
+],
+[
+42837,
+"461a5b1c2093",
+"unilateral_change"
+],
+[
+42837,
+"225e9a401813",
+"terminate_any"
+],
+[
+42837,
+"c60d3461db9b",
+"terminate_any unilateral_change"
+],
+[
+42837,
+"37d0e04948c5",
+"out"
+],
+[
+42837,
+"607352637392",
+"unilateral_change"
+],
+[
+42837,
+"74ed095c3104",
+"unilateral_change"
+],
+[
+42837,
+"40be0471cd15",
+"terminate_any"
+],
+[
+43076,
+"ee94e990aaf7",
+"terminate_any unilateral_change"
+],
+[
+43076,
+"0080872a2518",
+"unilateral_change"
+],
+[
+43076,
+"1b10e370a730",
+"unilateral_change"
+],
+[
+43076,
+"64ea69a911bf",
+"exempt_liability"
+],
+[
+43076,
+"9cfdd0fcdfa9",
+"terminate_any"
+],
+[
+43076,
+"1183f4a16440",
+"exempt_liability"
+],
+[
+43076,
+"2e128a53a491",
+"exempt_liability"
+],
+[
+43366,
+"7ccd162337e0",
+"ip_all"
+],
+[
+43366,
+"87479cf14fe9",
+"jurisdiction"
+],
+[
+43366,
+"2dcfe6ecb273",
+"terminate_any"
+],
+[
+43366,
+"d7211b2b15f2",
+"jurisdiction"
+],
+[
+43366,
+"7b8446ae91eb",
+"terminate_any"
+],
+[
+43366,
+"549e5e1d540b",
+"ip_all"
+],
+[
+43366,
+"60bf82629523",
+"out"
+],
+[
+43720,
+"9b93da113a9c",
+"exempt_liability excess_penalty"
+],
+[
+43720,
+"0f1288b33b87",
+"jurisdiction"
+],
+[
+43720,
+"bc6af4e28da4",
+"unilateral_change"
+],
+[
+43720,
+"9e334e408d8a",
+"ip_all"
+],
+[
+43720,
+"c0443e25af5a",
+"exempt_liability"
+],
+[
+43720,
+"e5fe0d4995fe",
+"out"
+],
+[
+43720,
+"164d2633d0bd",
+"unilateral_change"
+],
+[
+46456,
+"d8e651ca0844",
+"out"
+],
+[
+46456,
+"a66069e048cf",
+"out"
+],
+[
+46456,
+"99619f67312b",
+"out"
+],
+[
+46456,
+"227b662becf1",
+"exempt_liability"
+],
+[
+46456,
+"c6c07f4b2e63",
+"no_refund excess_penalty"
+],
+[
+46456,
+"d7112d6b9868",
+"exempt_liability"
+],
+[
+46456,
+"0b2a438bedf3",
+"no_refund"
+],
+[
+47438,
+"a072a6d94e8d",
+"no_refund"
+],
+[
+47438,
+"98a9fb0d2dc6",
+"out"
+],
+[
+47438,
+"117c2db2161c",
+"unilateral_change"
+],
+[
+47438,
+"843a8e295979",
+"terminate_any unilateral_change"
+],
+[
+47438,
+"10e339ee429e",
+"out"
+],
+[
+47438,
+"5226e05e271e",
+"jurisdiction"
+],
+[
+47438,
+"a73d5e991f29",
+"out"
+]
+],
+"dev": [
+[
+36239,
+"8c8011d7dc50",
+"unilateral_change exempt_liability vague"
+],
+[
+36239,
+"ff04cd826459",
+"terminate_any"
+],
+[
+36239,
+"b7a0d85841a7",
+"out"
+],
+[
+36239,
+"d6edb7ee80f4",
+"out"
+],
+[
+36239,
+"7f7134c325bc",
+"out"
+],
+[
+36239,
+"60d462e50027",
+"out"
+],
+[
+37242,
+"959cf1286f9f",
+"exempt_liability"
+],
+[
+37242,
+"893dcca3f174",
+"out"
+],
+[
+37242,
+"0aa8ece8bb07",
+"out"
+],
+[
+37242,
+"2d86733e4e6c",
+"jurisdiction"
+],
+[
+37242,
+"270390ef7c2d",
+"unilateral_change"
+],
+[
+37242,
+"3891d9ca1641",
+"terminate_any"
+],
+[
+37242,
+"6db18df72818",
+"exempt_liability"
+],
+[
+37748,
+"d9c83f56a347",
+"excess_penalty"
+],
+[
+37748,
+"17ad62b6a5fd",
+"excess_penalty"
+],
+[
+37748,
+"dde087f34b9a",
+"excess_penalty no_refund"
+],
+[
+37748,
+"01b65a9af89c",
+"no_refund excess_penalty"
+],
+[
+37748,
+"90cb843e97e1",
+"excess_penalty"
+],
+[
+37748,
+"699aad6fe19b",
+"excess_penalty no_refund"
+],
+[
+37748,
+"b7bd5af5ce9d",
+"no_refund excess_penalty"
+],
+[
+38352,
+"c1f439aaed42",
+"no_refund excess_penalty"
+],
+[
+38352,
+"95470fa4adb8",
+"excess_penalty no_refund"
+],
+[
+38352,
+"cacdbc5893fb",
+"no_refund excess_penalty"
+],
+[
+38352,
+"43be2dfcc89c",
+"no_refund excess_penalty"
+],
+[
+38352,
+"c8994692437e",
+"excess_penalty no_refund"
+],
+[
+38352,
+"a06b91359a85",
+"excess_penalty no_refund"
+],
+[
+38522,
+"0ab83c7d753f",
+"no_refund"
+],
+[
+38522,
+"6f3c720a611a",
+"no_refund"
+],
+[
+38657,
+"fe4e9053ed8d",
+"out"
+],
+[
+38657,
+"904f6b952a52",
+"exempt_liability"
+],
+[
+38657,
+"e1852b79cb17",
+"jurisdiction"
+],
+[
+38657,
+"8a490ec7a35b",
+"out"
+],
+[
+38657,
+"f9fe528e6bf4",
+"out"
+],
+[
+38657,
+"c1bc71ad34d7",
+"exempt_liability"
+],
+[
+38657,
+"2347b31c0da2",
+"out"
+],
+[
+38806,
+"4473a1a530a9",
+"auto_renew"
+],
+[
+38999,
+"e33f09781801",
+"out"
+],
+[
+38999,
+"3465d88d3d4c",
+"out"
+],
+[
+39252,
+"e35c7ae26d8f",
+"exempt_liability"
+],
+[
+39252,
+"bfe73070cc27",
+"exempt_liability"
+],
+[
+39378,
+"6ffd7b53a52a",
+"out"
+],
+[
+39378,
+"1874b94f550b",
+"no_refund"
+],
+[
+39378,
+"fd79bbe82233",
+"no_refund"
+],
+[
+39378,
+"5e6c8671e4e8",
+"no_refund"
+],
+[
+39378,
+"c2d52d87434a",
+"exempt_liability"
+],
+[
+39378,
+"cb007f37d31b",
+"no_refund"
+],
+[
+39378,
+"029135fe3a28",
+"no_refund"
+],
+[
+39594,
+"4e585a164803",
+"exempt_liability"
+],
+[
+39594,
+"9d58000ffdee",
+"exempt_liability"
+],
+[
+39594,
+"0f600fade529",
+"out"
+],
+[
+39594,
+"b89e2e839322",
+"no_refund"
+],
+[
+39594,
+"7430b085e114",
+"exempt_liability"
+],
+[
+39594,
+"5b0126d0c4f7",
+"out"
+],
+[
+39594,
+"2c8474acbfba",
+"jurisdiction"
+],
+[
+39739,
+"623b709c4236",
+"no_refund"
+],
+[
+39739,
+"4195b97d5e09",
+"no_refund"
+],
+[
+39866,
+"f69df00d4bd7",
+"out"
+],
+[
+39866,
+"91e0b9dfefe4",
+"exempt_liability"
+],
+[
+39866,
+"48e594d8ac71",
+"jurisdiction"
+],
+[
+39866,
+"aed8b3e432bd",
+"out"
+],
+[
+40292,
+"28cf23710ca6",
+"no_refund"
+],
+[
+40292,
+"f49fa8d92244",
+"no_refund"
+],
+[
+40292,
+"02205fafe187",
+"no_refund"
+],
+[
+40292,
+"3f0138b0fe2b",
+"out"
+],
+[
+40292,
+"8ac233913dae",
+"no_refund"
+],
+[
+40505,
+"429bd0bccab1",
+"exempt_liability"
+],
+[
+40505,
+"638fe8004fc7",
+"exempt_liability"
+],
+[
+40505,
+"f53c15fb0b19",
+"unilateral_change terminate_any"
+],
+[
+40505,
+"476f286d5e4d",
+"out"
+],
+[
+40505,
+"596651ad679e",
+"out"
+],
+[
+40505,
+"be4710728ad8",
+"exempt_liability"
+],
+[
+40505,
+"e609e00b88ec",
+"exempt_liability"
+],
+[
+40699,
+"389818a83833",
+"exempt_liability"
+],
+[
+40699,
+"469e96a0fe59",
+"exempt_liability"
+],
+[
+40699,
+"84709508d866",
+"excess_penalty"
+],
+[
+40699,
+"e9995d399863",
+"exempt_liability entry_any"
+],
+[
+40699,
+"4154fe52f9ce",
+"out"
+],
+[
+41061,
+"8f8715d9cb2f",
+"out"
+],
+[
+41061,
+"64e33eb94d4d",
+"no_refund"
+],
+[
+41061,
+"261434f46a2f",
+"out"
+],
+[
+41166,
+"d5120f3f5ae9",
+"excess_penalty"
+],
+[
+41481,
+"032aa9fba487",
+"no_refund"
+],
+[
+41481,
+"a77a1c8461ac",
+"exempt_liability"
+],
+[
+41664,
+"c504716db9c4",
+"exempt_liability"
+],
+[
+41664,
+"223781eec430",
+"out"
+],
+[
+41664,
+"ec65caa3ac30",
+"exempt_liability"
+],
+[
+41664,
+"7a21e2aaba08",
+"exempt_liability"
+],
+[
+41664,
+"ff9ffa3c144c",
+"exempt_liability"
+],
+[
+41664,
+"a524f12349b5",
+"out"
+],
+[
+41664,
+"5fe866d2b6d9",
+"jurisdiction"
+],
+[
+42034,
+"e83c8a96c8cb",
+"exempt_liability"
+],
+[
+42034,
+"9c06d5ab8fcd",
+"ip_all"
+],
+[
+42034,
+"e96e727a2e50",
+"exempt_liability"
+],
+[
+42034,
+"c39d6dad39a3",
+"exempt_liability"
+],
+[
+42204,
+"649eaa29d1f6",
+"out"
+],
+[
+42204,
+"e3b70f6c462b",
+"unilateral_change exempt_liability"
+],
+[
+42204,
+"c987d56c83aa",
+"exempt_liability"
+],
+[
+42204,
+"dd94c94cd478",
+"exempt_liability"
+],
+[
+42204,
+"f9f6f1d0928e",
+"out"
+],
+[
+42204,
+"92a35785e888",
+"exempt_liability"
+],
+[
+42204,
+"f8d0bd647ffc",
+"exempt_liability"
+],
+[
+42560,
+"5f4dbf976d46",
+"out"
+],
+[
+42745,
+"5cfc83ac7cb8",
+"out"
+],
+[
+42745,
+"724eda08165d",
+"out"
+],
+[
+42745,
+"bc52abdd41f9",
+"out"
+],
+[
+42745,
+"6ffc77ed4259",
+"out"
+],
+[
+43165,
+"37eeae082ba7",
+"out"
+],
+[
+43165,
+"a708d4859007",
+"out"
+],
+[
+43165,
+"7eea5da50236",
+"terminate_any"
+],
+[
+43165,
+"ca7a1f978676",
+"jurisdiction"
+],
+[
+43165,
+"7134e0a286dc",
+"auto_renew"
+],
+[
+43165,
+"abececb0c8d3",
+"no_refund"
+],
+[
+43165,
+"75269f2403f1",
+"no_refund"
+],
+[
+43664,
+"d4561fc50c02",
+"exempt_liability"
+],
+[
+43664,
+"d305dd4b6046",
+"no_refund"
+],
+[
+43664,
+"e46f394ba3fc",
+"jurisdiction"
+],
+[
+43664,
+"d344ac4c9447",
+"no_refund"
+],
+[
+43664,
+"5f0f60b65acf",
+"exempt_liability"
+],
+[
+46090,
+"59065494b924",
+"out"
+],
+[
+46090,
+"b97967304c1b",
+"out"
+],
+[
+46090,
+"7b61a705599f",
+"ip_all"
+],
+[
+46090,
+"f4605d22b186",
+"out"
+],
+[
+46090,
+"f8f1da7fb57d",
+"ip_all"
+],
+[
+46090,
+"ffa6ff0b3569",
+"out"
+],
+[
+46090,
+"fa583e30d175",
+"out"
+],
+[
+46511,
+"3b24cb17680a",
+"out"
+],
+[
+46511,
+"a059959ba85a",
+"out"
+],
+[
+46511,
+"3b55c227e473",
+"jurisdiction"
+],
+[
+46511,
+"d2abff7deb92",
+"out"
+],
+[
+47863,
+"fef1ff0a3816",
+"out"
+],
+[
+47863,
+"ba962374d67b",
+"exempt_liability"
+],
+[
+47863,
+"3b4a20640210",
+"out"
+],
+[
+47863,
+"21c2b9bfc213",
+"unilateral_change"
+]
+]
+}

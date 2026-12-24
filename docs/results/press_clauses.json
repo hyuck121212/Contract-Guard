@@ -1,0 +1,42 @@
+{
+ "v2": {
+  "dev": {
+   "risk": 89,
+   "flagged": 72,
+   "right_concept": 69,
+   "out": 44,
+   "out_flagged": 6,
+   "fixed": 266,
+   "fixed_flagged": 45
+  },
+  "final": {
+   "risk": 86,
+   "flagged": 53,
+   "right_concept": 50,
+   "out": 58,
+   "out_flagged": 7,
+   "fixed": 360,
+   "fixed_flagged": 41
+  }
+ },
+ "v3": {
+  "dev": {
+   "risk": 89,
+   "flagged": 79,
+   "right_concept": 77,
+   "out": 44,
+   "out_flagged": 8,
+   "fixed": 266,
+   "fixed_flagged": 42
+  },
+  "final": {
+   "risk": 86,
+   "flagged": 60,
+   "right_concept": 57,
+   "out": 58,
+   "out_flagged": 8,
+   "fixed": 360,
+   "fixed_flagged": 30
+  }
+ }
+}

@@ -74,6 +74,22 @@ def probs(m, texts, bs=64):
     return out
 
 
+def load(name):
+    """학습한 모델을 읽는다. blend.json이 있으면 적힌 비율로 여러 모델의 가중치를 섞는다."""
+    d = ROOT / "models/trained"
+    f = d / name / "blend.json"
+    parts = json.loads(f.read_text(encoding="utf8"))["weights"] if f.exists() else {name: 1.0}
+    sd, layers = {}, None
+    for n, w in parts.items():
+        c = torch.load(d / n / "best.pt", weights_only=True)
+        layers = c["layers"]
+        for k, v in c["model"].items():
+            sd[k] = sd.get(k, 0) + v.float() * w if v.is_floating_point() else v
+    m = Att(layers)
+    m.load_state_dict(sd)
+    return m.eval()
+
+
 def count(p, y):
     a = [ATT[i] for i in p.argmax(1)]
     pos = [i for i, v in enumerate(y) if v != "none"]
@@ -105,6 +121,25 @@ def real_dev():
     return [(t, (k or "none").split()[0]) for _, k, t in rows("dev") if k != OUT]
 
 
+def press_dev():
+    """시정된 약관 개발용. → [(문장, 줄 번호, 위험 조항의 문장인지)]. 범위 밖 조항은 뺀다."""
+    from press_clauses import rows
+
+    out = []
+    for i, (_, k, old, new) in enumerate(rows("dev")):
+        out += [(t, i, True) for t in old if k != "out"] + [(t, i, False) for t in new]
+    return out
+
+
+def measure_press(m, X):
+    """위험 조항은 줄 단위로 하나라도 알아채면 맞은 것으로, 고친 뒤 문장은 문장마다 센다."""
+    risky = probs(m, [t for t, *_ in X]).argmax(1) != ATT.index("none")
+    n = {i for _, i, o in X if o}
+    fixed = [bool(q) for q, (_, _, o) in zip(risky, X) if not o]
+    seen = {i for q, (_, i, o) in zip(risky, X) if o and q}
+    return {"risk_n": len(n), "seen": len(seen), "none_n": len(fixed), "false": sum(fixed)}
+
+
 def official():
     """공식 양식(학습 허용분)의 문장. 규칙에 걸리는 문장은 정답이 애매해 뺀다. → (정상 문장, 앞에 붙일 말)"""
     from contract_guard.attention import rule_attention
@@ -127,10 +162,9 @@ def measure(m, rows):
     return count(probs(m, [t for t, _ in rows]), [k for _, k in rows])
 
 
-def score(v, d, e=None):
-    if e:  # 실제 약관: 알아챈 비율과 정상 문장을 그대로 둔 비율
-        e = e["seen"] / e["risk_n"] - e["false"] / e["none_n"]
-        return score(v, d) + e
+def score(v, d, *real):
+    if real := [e for e in real if e]:  # 실제 약관: 알아챈 비율과 정상 문장을 그대로 둔 비율
+        return score(v, d) + sum(e["seen"] / e["risk_n"] - e["false"] / e["none_n"] for e in real)
     return float(
         np.mean([v["hit"] / v["risk_n"], d["hit"] / d["risk_n"], 1 - d["false"] / d["none_n"]]) - 5 * v["false"] / v["none_n"]
     )
@@ -148,7 +182,8 @@ if __name__ == "__main__":
     ap.add_argument("--seed", type=int, default=11)
     ap.add_argument("--bench", type=int, default=0)
     ap.add_argument("--formal", action="store_true", help="격식체 문구(bank_formal)와 공식 양식 문장을 더한다")
-    ap.add_argument("--resume", action="store_true", help="state.pt가 있으면 멈춘 곳부터 잇는다. 200 step마다 저장한다")
+    ap.add_argument("--press", type=int, default=0, help="시정된 약관 문장을 더한다. 위험 문장을 이 수만큼 되풀이한다")
+    ap.add_argument("--resume", action="store_true", help="state.pt가 있으면 멈춘 곳부터 잇는다. 100 step마다 저장한다")
     ap.add_argument("--init", help="이어서 배울 모델 이름(models/trained)")
     ap.add_argument("--out", default="attention_base")
     a = ap.parse_args()
@@ -168,6 +203,14 @@ if __name__ == "__main__":
 
         keep += [(t, [], k) for t, k in formal()]
         (real, head), rdev = official(), real_dev()
+    pdev = None
+    if a.press:
+        sys.path.insert(0, str(ROOT / "ml/datasets"))
+        from press_train import rows as press_rows
+
+        X = press_rows()
+        keep += [(t, [], k) for t, k, _ in X if k != "none"] * a.press + [(t, [], k) for t, k, _ in X if k == "none"]
+        pdev = press_dev()
     m = Att(a.layers)
     sd = {k[8:]: v for k, v in legacy.load(PRE).items() if k.startswith("electra.")}
     miss = m.enc.load_state_dict(sd, strict=False)
@@ -206,8 +249,7 @@ if __name__ == "__main__":
         OUT.mkdir(parents=True, exist_ok=True)
         if a.resume and state.exists():
             c = torch.load(state, weights_only=True)
-            m.load_state_dict(c["model"])
-            opt.load_state_dict(c["opt"])
+            m.load_state_dict({k: v.float() for k, v in c["model"].items()}, strict=False)
             sch.load_state_dict(c["sch"])
             done, best = c["step"], c["best"]
             print("resume", done, best, flush=True)
@@ -248,8 +290,9 @@ if __name__ == "__main__":
             if a.bench and s >= a.bench:
                 print(f"{(time.time() - t0) / s:.2f}s/step")
                 sys.exit()
-            if s % 200 == 0:
-                c = {"model": m.state_dict(), "opt": opt.state_dict(), "sch": sch.state_dict(), "step": s, "best": best}
+            if s % 100 == 0:  # 디스크를 아끼려고 배우는 층만 반정밀도로 남긴다. 옵티마이저의 이동 평균은 이을 때 새로 쌓인다
+                w = {k: v.detach().half() for k, v in m.named_parameters() if v.requires_grad}
+                c = {"model": w, "sch": sch.state_dict(), "step": s, "best": best}
                 torch.save(c, OUT / "state.tmp")
                 (OUT / "state.tmp").replace(state)
                 del c
@@ -258,14 +301,15 @@ if __name__ == "__main__":
             if n in (len(bl) // 2, len(bl)):
                 v, d = measure(m, val), measure(m, dev)
                 e = measure(m, rdev) if rdev else None
+                g = measure_press(m, pdev) if pdev else None
                 rec = {
                     "step": s,
                     "epoch": ep + 1,
                     "loss": float(np.mean(run)),
                     "min": (time.time() - t0) / 60,
-                    "score": score(v, d, e),
+                    "score": score(v, d, e, g),
                 }
-                rec |= {"val": v, "direction_dev": d} | ({"real_dev": e} if e else {})
+                rec |= {"val": v, "direction_dev": d} | ({"real_dev": e} if e else {}) | ({"press_dev": g} if g else {})
                 run = []
                 print(json.dumps(rec), flush=True)
                 with open(OUT / "train_log.jsonl", "a") as f:

@@ -1,0 +1,7 @@
+{
+ "weights": {
+  "attention_v2": 0.3,
+  "attention_v3": 0.7
+ },
+ "chosen_on": "dev"
+}
