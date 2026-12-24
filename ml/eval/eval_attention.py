@@ -13,7 +13,7 @@ import torch
 sys.path[:0] = ["ml/nlp", "ml/eval"]
 import train_multi as T  # noqa: E402
 from data import ATT, ROOT, line_sets  # noqa: E402
-from train_att import NO, Att, count, direction_rows, probs, unique  # noqa: E402
+from train_att import NO, Att, count, direction_rows, probs, real_dev, unique  # noqa: E402
 
 
 def small(name):
@@ -45,11 +45,13 @@ if __name__ == "__main__":
     S = {k: unique(L[k]) for k in ("val", "test")}
     S |= {"dev": direction_rows("dev"), "holdout": direction_rows("holdout")}
     S["official"] = [(t, "none") for t in dict.fromkeys(NO.sub("", x[0]) for x in L["real_test"])]
+    S["real_dev"] = real_dev()  # 실제 약관 조항(개발용)
     P, out = {}, {}
-    for n in ("multitask_v2", "multitask_v3", "multitask_v4", "attention_base"):
+    for n in ("multitask_v2", "multitask_v3", "multitask_v4", "attention_base", "attention_v2"):
         m = base(n) if n.startswith("att") else small(n)
-        f = ROOT / "data/cache" / f"att_{n}.npz"
-        P[n] = {k: probs(m, [t for t, _ in X]) for k, X in S.items()}
+        f, w = ROOT / "data/cache" / f"att_{n}.npz", ROOT / "models/trained" / n / "best.pt"
+        old = dict(np.load(f)) if f.exists() and f.stat().st_mtime > w.stat().st_mtime else {}  # 모델이 그대로면 다시 재지 않는다
+        P[n] = {k: old[k] if k in old and len(old[k]) == len(X) else probs(m, [t for t, _ in X]) for k, X in S.items()}
         np.savez(f, **P[n])
         del m
     P["mix_v2_v4"] = {k: (P["multitask_v2"][k] + P["multitask_v4"][k]) / 2 for k in S}
@@ -60,6 +62,6 @@ if __name__ == "__main__":
             pos = [x for x in L[k] if x[3] not in (None, "none")]
             out[n][k]["line_recall"] = sum(at[NO.sub("", x[0])] == x[3] for x in pos) / len(pos)
         print(n, json.dumps(out[n]))
-    bad = [(t, y, ATT[i]) for k in ("val", "dev") for (t, y), i in zip(S[k], P["attention_base"][k].argmax(1)) if ATT[i] != y]
+    bad = [(t, y, ATT[i]) for k in ("val", "dev") for (t, y), i in zip(S[k], P["attention_v2"][k].argmax(1)) if ATT[i] != y]
     print(*bad, sep="\n")
     (ROOT / "docs/results/attention.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf8")

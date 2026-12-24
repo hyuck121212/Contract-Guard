@@ -6,7 +6,19 @@ NEW = re.compile(
     r"^\s*(?:제\s*\d+\s*조|\d{1,2}\s*[.)]|[①-⑳]|[가-하]\s*[.)]|\(\d+\)|[-–•·※■□●○▪◆*☐☑]|\[|【|<|특\s*약|기타\s*사항|(?:임대인|임차인|매도인|매수인|근로자|사업주|사용자|채권자|채무자)\s*[:：(])"
 )
 LABEL = re.compile(r"^.{1,14}\s*[:：]")
-END = re.compile(r"(?:다|요|음|함|것|니다|오)\s*[.。]\s*$|[.。;]\s*$")
+END = re.compile(r"(?:다|요|음|함|것|니다|오)\s*[.。]\s*$|[.。;]\s*$|(?:습니|합니|됩니|한|된|있|없|아니한|않는)\s?다$")
+
+
+def full(L, i):
+    """좁은 문단에서 글이 그 문단의 오른쪽 끝까지 찼는지 본다. 가까운 줄 가운데 양끝이 같은 줄이 있어야 문단으로 본다."""
+
+    def side(l):
+        return (min(b["x"] for b in l["boxes"]), max(b["x"] + b["w"] for b in l["boxes"])) if l["boxes"] else (0, 0)
+
+    (x, r), (nx, nr) = side(L[i]), side(L[i + 1]) if i + 1 < len(L) else (1, 0)
+    near = [side(l) for j, l in enumerate(L[max(0, i - 3) : i + 4], max(0, i - 3)) if j != i]
+    same = any(abs(a - x) < 0.06 and abs(b - r) < 0.04 for a, b in near)
+    return same and len(L[i]["text"].strip()) >= 20 and r - x > 0.4 and abs(nx - x) < 0.06 and nr < r + 0.04
 
 
 def segments(pages):
@@ -18,15 +30,16 @@ def segments(pages):
             continue
         right = sorted(max(b["x"] + b["w"] for b in l["boxes"]) if l["boxes"] else 0 for l in L)[int(len(L) * 0.85)]
         cur = None
-        for l in L:
+        for i, l in enumerate(L):
             t = l["text"].strip()
             r = max((b["x"] + b["w"] for b in l["boxes"]), default=0)
             join = (
                 cur is not None
                 and not NEW.match(t)
                 and not LABEL.match(t)
+                and t[:4] != L[i - 1]["text"].strip()[:4]  # 같은 말로 시작하는 줄은 목록이다
                 and not END.search(cur["text"])
-                and cur["right"] > right - 0.06
+                and (cur["right"] > right - 0.06 or full(L, i - 1))
                 and len(l["boxes"]) <= 2
                 and len(cur["text"]) < 400
             )

@@ -85,7 +85,9 @@ def parse_amount(text):
     return {"value": v, "mismatch": han is not None and num is not None and han != num}
 
 
-DATE = re.compile(r"(\d{4})\s*[년.\-/]\s*(\d{1,2})\s*[월.\-/]\s*(\d{1,2})\s*[일.]?")
+DATE = re.compile(
+    r"(?:(\d{4})\s*[년.\-/]|(?<!\d)['’]?(\d{2})\s*년)\s*(\d{1,2})\s*[월.\-/]\s*(\d{1,2})\s*[일.]?"
+)  # 두 자리 해는 '26년'처럼 '년'이 붙은 때만 읽는다
 
 
 def parse_date(text):
@@ -93,7 +95,7 @@ def parse_date(text):
     if not m:
         return None
     try:
-        return dt.date(*map(int, m.groups())).isoformat()
+        return dt.date(int(m[1] or f"20{m[2]}"), int(m[3]), int(m[4])).isoformat()
     except ValueError:
         return None
 
@@ -109,7 +111,13 @@ def parse_percent(text):
     return float(Decimal(m[2]) / Decimal(m[1]) * 100) if m and int(m[1]) else None
 
 
+CLOCK = re.compile(r"(\d{1,2})\s*(?:시|:)\s*(?:(\d{2})\s*분?)?\s*(?:부터|에서|~|-|–)\s*(\d{1,2})\s*(?:시|:)\s*(?:(\d{2})\s*분?)?")
+
+
 def parse_minutes(text):
+    """'1시간 30분' 또는 '12시 00분 ~ 13시 00분' → 분."""
+    if CLOCK.search(text):
+        return parse_hours(text)
     m = re.search(r"(?:(\d+)\s*시간)?\s*(?:(\d+)\s*분)?", re.sub(r"^\D+", "", text))
     return int(m[1] or 0) * 60 + int(m[2] or 0) if m and any(m.groups()) else None
 
@@ -150,6 +158,7 @@ _DIGIT = rf"(?:[₩￦\\]\s*{_NUM}(?:\s*원\s*정?)?|{_NUM}\s*원\s*정?|\d{{1,3
 MONEY = re.compile(
     rf"(?<![\d,.])(?:(?<![가-힣])금\s*)?(?:{_HAN}(?:\s*\(\s*(?:금\s*)?{_DIGIT}\s*\))?|{_DIGIT}(?:\s*\(\s*(?:금\s*)?{_HAN}\s*\))?)"
 )
+SPAN = re.compile(CLOCK.pattern + r"|\d+\s*시간(?:\s*\d+\s*분)?|\d+\s*분")
 DUE = re.compile(
     r"(?:매월|매달|매주|익월|다음\s?달)\s*(?:\d{1,2}\s*일|말일|[월화수목금토일]요일)|(?:[가-힣]+\s*){1,3}(?:후|날부터|다음\s*날부터)\s*\d+\s*(?:영업)?일\s*(?:이내|안|내)?"
 )
@@ -159,7 +168,7 @@ def whole(key, text, a, b):
     """모델이 찍은 구간을 온전한 금액·날짜 표현으로 넓힌다. '4,900,000원'의 '900,000'만 값으로 쓰는 일을 막는다.
 
     → (시작, 끝, 온전한 표현인지). 겹치는 표현이 없으면 원래 구간을 그대로 돌려준다."""
-    rx = MONEY if key in AMOUNT_KEYS else DATE if key in DATE_KEYS else DUE if key == "DUE" else None
+    rx = MONEY if key in AMOUNT_KEYS else DATE if key in DATE_KEYS else DUE if key == "DUE" else SPAN if key == "BREAK" else None
     if rx is None:
         return a, b, True
     m = max(rx.finditer(text), key=lambda m: min(b, m.end()) - max(a, m.start()), default=None)

@@ -204,7 +204,7 @@ POLICY = {
     "rule": lambda X, m, c: [rule_attention(x) for x in X],
     "model": lambda X, m, c: m,
     "union": union(1.1),
-    "service": union(nlp.SURE_NONE),
+    "service": lambda X, m, c: [k for k, _, _ in nlp.clause_attention(X)],  # 서비스 함수 그대로. 긴 문단은 문장별로 읽는다
 }
 
 

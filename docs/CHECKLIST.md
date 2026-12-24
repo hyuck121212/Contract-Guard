@@ -10,6 +10,7 @@
 | 암호 PDF, 잘못된 파일, 회전, 빈 쪽 | 통과 | `test_encrypted_pdf`, `test_bad_files`, `test_unreadable_page_is_not_reported_as_reviewed` |
 | 원문 위치 연결, 수정 후 재검사 | 통과 | `test_edit_reruns_rules`, `test_type_and_fields`의 위치 확인 |
 | 유리한 문구를 위험하다고 표시하지 않음 | 일부 남음 | `test_protective_clauses_are_not_flagged`, `test_rules_read_direction` 통과. 따로 만든 점검 문장에서는 48개 중 4개를 여전히 잘못 표시한다 |
+| 처음 보는 자료에서의 성능 | 일부 남음 | `docs/results/real_clauses.json`, `fresh_docs.json`, `real_images.json`. 실제 약관의 위험 문구 46개 중 38개를 표시하고, 새 계약서의 항목 F1은 86.7%다. 공식 양식의 7.9%에 헛표시가 붙는다 |
 | 숫자 오독 알림 | 통과 | `test_digit_cross_check`, `docs/results/ocr/crosscheck.json` |
 | 금액·날짜 정규화, 단위, 내부 모순 | 통과 | `test_normalize.py`, `test_sum_and_dates` |
 | 공식 근거의 출처·시행일, 다른 유형 기준이 섞이지 않음 | 통과 | `test_every_citation_exists_in_db`, `test_no_future_or_repealed_law`, `test_type_specific_rules_do_not_leak` |
@@ -22,7 +23,7 @@
 | 버전 비교, 체크리스트, 개인정보 가리기, 삭제, 보고서 | 통과 | `test_compare`, `test_report_masks_by_default`, `test_page_pii_boxes`, `test_delete_and_ttl` |
 | 큰 파일, 시간 한도, 파일 이름, 경로, 접근 출처 | 통과 | `test_limits`, `test_read_time_limit`, `test_filename_is_plain_text`, `test_host_and_origin` |
 | 화면 360·390·768·1280, 키보드, 대비 | 통과 | 6개 화면을 네 폭에서 열어 가로 넘침 0건, 대비 4.5 미만 0건, 이름 없는 버튼 0개. Tab 이동과 Esc 닫기 확인 |
-| 새 폴더에서 설치와 실행 | 통과 | 저장소를 복제해 `setup.ps1`(1분 28초), 시험 66건, `run.ps1`, 가상 계약서 분석까지 확인했다. 같은 컴퓨터에서 했으므로 다른 컴퓨터의 결과는 확인하지 못했다 |
+| 새 폴더에서 설치와 실행 | 통과 | 저장소를 복제해 `setup.ps1`(1분 28초), 시험 66건, `run.ps1`, 가상 계약서 분석까지 확인했다. 모델을 바꾼 뒤에는 새로 복제한 폴더에서 시험 84건을 다시 통과했다. 같은 컴퓨터에서 했으므로 다른 컴퓨터의 결과는 확인하지 못했다 |
 | 정적 체험판과 실제 실행 구분 | 통과 | 체험판 상단에 상시 안내. 하위 경로에서 외부 요청 0건 |
 
 ## 확인하지 못한 것

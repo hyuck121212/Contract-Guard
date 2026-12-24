@@ -13,6 +13,9 @@
 | `assets/fonts/NanumGothic-*.ttf` | 네이버, Google Fonts | OFL-1.1 (`assets/fonts/OFL.txt`) | 없음 |
 | `data/knowledge/knowledge.sqlite3`의 법령 | 법제처 국가법령정보센터 | 저작권법 제7조 | 조문 단위로 나눔 |
 | 같은 DB의 표준약관·표준계약서 정보 | 공정거래위원회, 문화체육관광부, 법무부, 고용노동부 | [자료별 조건](docs/DATA.md) | 제목·출처·링크만 표시 |
+| `ml/eval/real_clauses.py`의 약관 조항 | 공정거래위원회 약관 심사 결정문 | 저작권법 제7조 | 조항을 옮겨 적고 회사 이름을 바꿈 |
+
+루트의 `LICENSE`(MIT)는 직접 만든 코드, 문서, 가상 자료에만 적용한다. 위 표의 항목은 각자의 조건을 따른다.
 
 Apache-2.0 전문은 `models/runtime/licenses/Apache-2.0.txt`에 있다. `linenet.onnx`와 `doctype.npz`는 외부 가중치 없이 처음부터 학습한 모델이다.
 

@@ -125,6 +125,7 @@ def main():
     v1, v2, v3, v4 = (read(TR / f"multitask{k}/metrics.json") for k in ("", "_v2", "_v3", "_v4"))
     am = read(RES / "attention.json")
     rt, pg, rv = read(RES / "runtime_text.json"), read(RES / "runtime_page.json"), read(RES / "retrieval.json")
+    fd, rc, ri = (read(RES / f"{k}.json") for k in ("fresh_docs", "real_clauses", "real_images"))
     S = []
 
     def add(i, title, note, cols, rows, best=None):
@@ -132,6 +133,33 @@ def main():
             {"id": i, "title": title, "note": note, "columns": cols, "rows": rows} | ({"best": best} if best is not None else {})
         )
 
+    of = lambda o, a, b: f"{o[a]}/{o[b]}" if o else "NOT_RUN"  # noqa: E731
+    V = {"v1": "고치기 전", "v2": "지금"}
+    add(
+        "general",
+        "처음 보는 자료",
+        "학습 자료와 만드는 방법이 다른 자료다. 실제 약관 조항은 공정거래위원회 약관 결정문에서 옮겼고, 계약서는 양식 없이 새로 쓴 가상 문서 12건이다. 틀린 이유는 따로 둔 개발용에서만 살폈고, 이 표는 합계만 본 최종용의 결과다. 항목 추출은 정규화한 값, 글자 항목은 80% 넘게 같으면 맞은 것으로 셌다.",
+        [
+            "버전",
+            "실제 위험 문구 표시",
+            "실제 정상 조항 오표시",
+            "그림으로 넣었을 때 표시",
+            "새 계약서 항목 F1",
+            "새 계약서 위험 문구 표시",
+        ],
+        [
+            [
+                n,
+                of(get(rc, k, "final"), "flagged", "risk"),
+                of(get(rc, k, "final"), "plain_flagged", "plain"),
+                of(get(ri, k, "final"), "flagged", "risk"),
+                pc(get(fd, k, "final", "fields", "all", "f1")),
+                of(get(fd, k, "final", "attention"), "risk_flagged", "risk"),
+            ]
+            for k, n in V.items()
+        ],
+        1,
+    )
     ms = lambda e: get(lat, "ms", e, "p50")  # noqa: E731
     add(
         "ocr",
@@ -243,6 +271,7 @@ def main():
         "multitask_v3": "다중 과제 3차 (보호 문장)",
         "multitask_v4": "다중 과제 4차 (방향 짝)",
         "attention_base": "확인 문구 전용 KoELECTRA-base",
+        "attention_v2": "전용 모델 2차 (격식체 문구)",
     }
     add(
         "direction",
@@ -259,7 +288,7 @@ def main():
             ]
             for k, n in AM.items()
         ],
-        3,
+        4,
     )
     ff = lambda n, k: [n, *(pc(get(rt, "test", k, *p)) for p in (("f1",), ("p",), ("r",), ("amount", "f1"), ("date", "f1")))]  # noqa: E731
     add(
@@ -312,9 +341,9 @@ def main():
         1,
     )
     limits = [
-        "실제로 인쇄해 촬영한 계약서로는 평가하지 못했다. 이미지 조건은 모두 합성이다.",
+        "실제로 인쇄해 촬영한 계약서로는 평가하지 못했다. 촬영 조건은 합성이고, 실제 자료는 결정문에 실린 약관 조항 그림뿐이다.",
         "학습 문구와 시험 문구를 같은 과정에서 만들었다. 표현은 나눴지만 실제 계약서의 다양함을 대신하지 못한다.",
-        "1차와 4차 모델의 시험 결과를 보고 학습 자료를 보강하거나 전용 모델을 따로 만들었다. 시험 점수는 완전히 처음 보는 자료의 점수보다 후할 수 있다.",
+        "1차와 4차 모델의 시험 결과를 보고 학습 자료를 보강하거나 전용 모델을 따로 만들었고, 이미지 시험에서 당사자 이름이 틀린 이유를 보고 고쳤다. 시험 점수는 완전히 처음 보는 자료의 점수보다 후할 수 있다.",
         "변호사나 노무사의 검수를 받지 않았다. 확인 필요 표시는 법률 판단이 아니다.",
         "공식 양식 평가는 문서 20건, 조항 178개로 작아 몇 건만 달라져도 수치가 크게 바뀐다.",
         "처리 시간은 노트북 CPU(Ryzen 7 7735HS)에서 잰 값이고, 같은 문서도 실행할 때마다 달라진다.",

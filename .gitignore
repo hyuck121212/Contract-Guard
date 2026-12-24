@@ -29,7 +29,6 @@ node_modules/
 dist/
 dist-demo/
 wheels/
-.claude/
 !data/knowledge/knowledge.sqlite3
 models/trained/**/*.joblib
 data/processed/forms.jsonl

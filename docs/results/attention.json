@@ -36,6 +36,13 @@
    "seen": 0,
    "none_n": 178,
    "false": 0
+  },
+  "real_dev": {
+   "risk_n": 49,
+   "hit": 2,
+   "seen": 5,
+   "none_n": 15,
+   "false": 1
   }
  },
  "multitask_v3": {
@@ -75,6 +82,13 @@
    "seen": 0,
    "none_n": 178,
    "false": 0
+  },
+  "real_dev": {
+   "risk_n": 49,
+   "hit": 0,
+   "seen": 1,
+   "none_n": 15,
+   "false": 1
   }
  },
  "multitask_v4": {
@@ -114,6 +128,13 @@
    "seen": 0,
    "none_n": 178,
    "false": 0
+  },
+  "real_dev": {
+   "risk_n": 49,
+   "hit": 5,
+   "seen": 8,
+   "none_n": 15,
+   "false": 1
   }
  },
  "attention_base": {
@@ -152,6 +173,59 @@
    "hit": 0,
    "seen": 0,
    "none_n": 178,
+   "false": 0
+  },
+  "real_dev": {
+   "risk_n": 49,
+   "hit": 10,
+   "seen": 13,
+   "none_n": 15,
+   "false": 1
+  }
+ },
+ "attention_v2": {
+  "val": {
+   "risk_n": 24,
+   "hit": 21,
+   "seen": 23,
+   "none_n": 1294,
+   "false": 6,
+   "line_recall": 0.8142857142857143
+  },
+  "test": {
+   "risk_n": 48,
+   "hit": 45,
+   "seen": 46,
+   "none_n": 1826,
+   "false": 6,
+   "line_recall": 0.9377593360995851
+  },
+  "dev": {
+   "risk_n": 48,
+   "hit": 47,
+   "seen": 47,
+   "none_n": 48,
+   "false": 2
+  },
+  "holdout": {
+   "risk_n": 48,
+   "hit": 42,
+   "seen": 46,
+   "none_n": 48,
+   "false": 6
+  },
+  "official": {
+   "risk_n": 0,
+   "hit": 0,
+   "seen": 0,
+   "none_n": 178,
+   "false": 4
+  },
+  "real_dev": {
+   "risk_n": 49,
+   "hit": 44,
+   "seen": 46,
+   "none_n": 15,
    "false": 0
   }
  },
@@ -192,6 +266,13 @@
    "seen": 0,
    "none_n": 178,
    "false": 0
+  },
+  "real_dev": {
+   "risk_n": 49,
+   "hit": 3,
+   "seen": 5,
+   "none_n": 15,
+   "false": 1
   }
  }
 }

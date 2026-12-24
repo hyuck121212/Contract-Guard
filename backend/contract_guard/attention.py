@@ -63,3 +63,20 @@ def protects(k, text):
 
 def rule_attention(text):
     return next((k for k, r in RX.items() if r.search(text) and not protects(k, text)), "none")
+
+
+POWER = r"(?:사업자|회사|판매자|임대인|사용자|사업주|원사업자|위탁자|도급인)"
+WEAK = r"(?:이용자|소비자|고객|회원|구매자|임차인|근로자|수급사업자|수탁자|수급인)"
+TO_WEAK = re.compile(
+    rf"(?<!수급){POWER}[은는이가](?![^.]*{WEAK}[은는이가])[^.]*{WEAK}에게[^.]{{0,30}}(?:지급|배상|환급|반환|보상)"
+)
+WEAK_FREE = re.compile(rf"{WEAK}[은는이가][^.]{{0,40}}(?:책임을\s*(?:지지|부담하지)|책임이\s*없)")
+HEAVY = re.compile(r"전액|전부|배액|배를|배의|두\s*배|세\s*배|잔여|나머지|일시에|위약벌|매일|1일|일마다|지체\s*일수|하루")
+
+
+def fair(text, k):
+    """모델이 표시했어도 뜻이 분명히 정상인 문장: 총액 10% 이하의 위약금, 강한 쪽이 약한 쪽에게 물어 주는 약속."""
+    if k == "excess_penalty":
+        pct = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)\s*(?:%|퍼센트|프로)", text)]
+        return bool(TO_WEAK.search(text)) or bool(pct) and max(pct) <= 10 and not HEAVY.search(text)
+    return k == "exempt_liability" and bool(WEAK_FREE.search(text)) and not re.search(rf"(?<!수급){POWER}[은는이가]", text)

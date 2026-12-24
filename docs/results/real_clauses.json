@@ -1,0 +1,46 @@
+{
+ "v1": {
+  "dev": {
+   "decisions": 24,
+   "risk": 49,
+   "flagged": 19,
+   "right_concept": 17,
+   "plain": 15,
+   "plain_flagged": 1,
+   "outside": 9,
+   "outside_flagged": 1
+  },
+  "final": {
+   "decisions": 24,
+   "risk": 46,
+   "flagged": 17,
+   "right_concept": 12,
+   "plain": 10,
+   "plain_flagged": 1,
+   "outside": 10,
+   "outside_flagged": 1
+  }
+ },
+ "v2": {
+  "dev": {
+   "decisions": 24,
+   "risk": 49,
+   "flagged": 45,
+   "right_concept": 45,
+   "plain": 15,
+   "plain_flagged": 1,
+   "outside": 9,
+   "outside_flagged": 1
+  },
+  "final": {
+   "decisions": 24,
+   "risk": 46,
+   "flagged": 38,
+   "right_concept": 38,
+   "plain": 10,
+   "plain_flagged": 1,
+   "outside": 10,
+   "outside_flagged": 1
+  }
+ }
+}

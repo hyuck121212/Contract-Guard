@@ -34,10 +34,10 @@ def sp(s):
     return o
 
 
-for gap in (None, 0.26, 0.3, 0.34, 0.38, 0.42):
-    if gap:
+for gap in ("없음", None, 0.26, 0.3, 0.34, 0.38, 0.42):  # None은 줄마다 기준을 찾는 방식(서비스)
+    if gap != "없음":
         ocr.respace.__defaults__ = (gap,)
-    P = [x[:2] for x in ocr.recognize(C, space=gap is not None)]
+    P = [x[:2] for x in ocr.recognize(C, space=gap != "없음")]
     tp = fp = fn = 0
     for t, (p, _) in zip(T, P):
         if t.replace(" ", "") != p.replace(" ", ""):

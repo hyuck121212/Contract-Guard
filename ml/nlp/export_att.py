@@ -15,8 +15,7 @@ import torch
 
 sys.path.insert(0, str(Path(__file__).parent))
 from data import ATT, ROOT, line_sets  # noqa: E402
-from train_att import Att, direction_rows, unique  # noqa: E402
-from train_multi import LM  # noqa: E402
+from train_att import LM, Att, direction_rows, unique  # noqa: E402
 
 RUN = ROOT / "models/runtime"
 HANJA = "甲乙丙丁金壹貳參拾百千萬億圓整印年月日時分前後新舊住所氏名姓男女大中小上下本人"
@@ -57,7 +56,7 @@ if __name__ == "__main__":
     import onnxruntime as ort
     from tokenizers import BertWordPieceTokenizer
 
-    name, bits = "attention_base", 4
+    name, bits = next((x for x in sys.argv[1:] if x[0] != "-"), "attention_v2"), 4
     torch.set_num_threads(4)
     d = ROOT / "models/trained" / name
     c = torch.load(d / "best.pt", weights_only=True)

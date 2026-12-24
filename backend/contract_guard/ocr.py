@@ -98,10 +98,26 @@ def crop(bgr, q):
     return np.rot90(c).copy() if h > w * 2 else c
 
 
-GAP = 0.34  # 검증 폰트로 정한 값(ml/eval/tune_spacing.py)
+GAP, GAP_LO, GAP_HI, LOOSE = 0.38, 0.26, 0.55, 0.42  # 검증 글꼴과 실제 약관 그림(개발용)으로 정한 값(ml/eval/tune_spacing.py)
 
 
-def respace(s, pos, gray, gap=GAP):
+def word_gap(g):
+    """줄 안의 글자 사이 여백(글자 폭 대비)에서 가장 크게 벌어지는 곳을 띄어쓰기 기준으로 삼는다.
+
+    작은 글씨는 '비'의 ㅂ과 ㅣ 사이도 넓게 보여, 기준을 하나로 고정하면 낱말 가운데가 갈라진다."""
+
+    def split(lo, hi, least, other):
+        e = np.concatenate([[lo], np.sort(g[(g > lo) & (g < hi)]), [hi]])
+        k = int(np.argmax(np.diff(e)))
+        return float((e[k] + e[k + 1]) / 2) if e[k + 1] - e[k] >= least else other
+
+    t = split(GAP_LO, GAP_HI, 0.1, GAP)
+    if len(g) >= 8 and (g > t).mean() > LOOSE:  # 낱말이 두 글자도 안 되게 갈라지면 자간이 넓은 줄이다
+        t = split(t, 1.2, 0.0, t)
+    return t
+
+
+def respace(s, pos, gray, gap=None):
     """인식기가 빠뜨린 띄어쓰기를 이미지의 실제 여백 폭으로 복원한다. pos: 글자 중심(0~1), gray: 줄 이미지."""
     if len(s) < 3:
         return s
@@ -118,6 +134,12 @@ def respace(s, pos, gray, gap=GAP):
     han = [c[i + 1] - c[i] for i in range(len(s) - 1) if "가" <= s[i] <= "힣" and "가" <= s[i + 1] <= "힣"]
     em = float(np.percentile(han, 35)) if len(han) >= 3 else h * 0.72
     d = np.diff(x)
+    if gap is None:
+        wide = np.zeros(len(s) + 1)
+        for i in np.flatnonzero(d > 0.12 * em):
+            j = int(np.searchsorted(c, (x[i] + x[i + 1]) / 2))
+            wide[j] = max(wide[j], d[i] / em)
+        gap = word_gap(wide[1 : len(s)])
     cut = [((x[i] + x[i + 1]) / 2, d[i]) for i in np.flatnonzero(d > gap * em)]
     ins = set()
     for m, g in cut:
