@@ -29,9 +29,11 @@
 Windows, Python 3.11, Node 20.19 이상에서 확인했습니다. GPU는 필요 없습니다.
 
 ```powershell
-.\setup.ps1    # 처음 한 번: 패키지 설치와 화면 빌드
-.\run.ps1      # http://127.0.0.1:8765
+powershell -ExecutionPolicy Bypass -File .\setup.ps1    # 처음 한 번: 패키지 설치와 화면 빌드
+powershell -ExecutionPolicy Bypass -File .\run.ps1      # http://127.0.0.1:8765
 ```
+
+Windows는 기본 설정에서 스크립트 실행을 막습니다. 위 명령은 이번 실행에만 허용하고 컴퓨터 설정은 바꾸지 않습니다.
 
 실행에 필요한 모델과 법령 DB는 저장소에 들어 있습니다. 첫 화면의 가상 계약서를 누르면 파일 없이도 써 볼 수 있습니다. macOS·Linux 명령은 `run.sh` 첫 줄에 있지만 직접 확인하지는 못했습니다.
 

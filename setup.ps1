@@ -10,4 +10,4 @@ npm ci --no-audit --no-fund; if ($LASTEXITCODE) { Pop-Location; throw "Node 20.1
 npm run build; $code = $LASTEXITCODE
 Pop-Location
 if ($code) { throw "화면을 빌드하지 못했습니다." }
-Write-Host "준비가 끝났습니다. .\run.ps1 로 실행하세요."
+Write-Host "준비가 끝났습니다. 실행: powershell -ExecutionPolicy Bypass -File .\run.ps1"
