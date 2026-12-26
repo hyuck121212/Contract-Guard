@@ -140,6 +140,13 @@ def measure_press(m, X):
     return {"risk_n": len(n), "seen": len(seen), "none_n": len(fixed), "false": sum(fixed)}
 
 
+def court_dev():
+    """판결문에 인용된 실제 임대차·근로 조항 개발용. 범위 밖 조항은 뺀다."""
+    from court_clauses import rows
+
+    return [(t, k.split()[0] if k else "none") for _, _, k, t in rows("dev") if k != "out"]
+
+
 def official():
     """공식 양식(학습 허용분)의 문장. 규칙에 걸리는 문장은 정답이 애매해 뺀다. → (정상 문장, 앞에 붙일 말)"""
     from contract_guard.attention import rule_attention
@@ -183,6 +190,9 @@ if __name__ == "__main__":
     ap.add_argument("--bench", type=int, default=0)
     ap.add_argument("--formal", action="store_true", help="격식체 문구(bank_formal)와 공식 양식 문장을 더한다")
     ap.add_argument("--press", type=int, default=0, help="시정된 약관 문장을 더한다. 위험 문장을 이 수만큼 되풀이한다")
+    ap.add_argument(
+        "--court", type=int, default=0, help="임대차·근로 문장과 판결문 조항을 더한다. 실제 위험 조항을 이 수만큼 되풀이한다"
+    )
     ap.add_argument("--resume", action="store_true", help="state.pt가 있으면 멈춘 곳부터 잇는다. 100 step마다 저장한다")
     ap.add_argument("--init", help="이어서 배울 모델 이름(models/trained)")
     ap.add_argument("--out", default="attention_base")
@@ -211,6 +221,15 @@ if __name__ == "__main__":
         X = press_rows()
         keep += [(t, [], k) for t, k, _ in X if k != "none"] * a.press + [(t, [], k) for t, k, _ in X if k == "none"]
         pdev = press_dev()
+    cdev = None
+    if a.court:
+        from bank_home_work import home_work
+
+        X = json.load(open(ROOT / "ml/datasets/court_train.json", encoding="utf8"))["train"]
+        keep += [(t, [], k) for t, k in home_work()] + [
+            (t, [], k) for *_, k, t in X for _ in range(a.court if k != "none" else 2)
+        ]
+        cdev = court_dev()
     m = Att(a.layers)
     sd = {k[8:]: v for k, v in legacy.load(PRE).items() if k.startswith("electra.")}
     miss = m.enc.load_state_dict(sd, strict=False)
@@ -302,14 +321,16 @@ if __name__ == "__main__":
                 v, d = measure(m, val), measure(m, dev)
                 e = measure(m, rdev) if rdev else None
                 g = measure_press(m, pdev) if pdev else None
+                h = measure(m, cdev) if cdev else None
                 rec = {
                     "step": s,
                     "epoch": ep + 1,
                     "loss": float(np.mean(run)),
                     "min": (time.time() - t0) / 60,
-                    "score": score(v, d, e, g),
+                    "score": score(v, d, e, g, h),
                 }
                 rec |= {"val": v, "direction_dev": d} | ({"real_dev": e} if e else {}) | ({"press_dev": g} if g else {})
+                rec |= {"court_dev": h} if h else {}
                 run = []
                 print(json.dumps(rec), flush=True)
                 with open(OUT / "train_log.jsonl", "a") as f:

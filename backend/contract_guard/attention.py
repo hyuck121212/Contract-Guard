@@ -72,10 +72,16 @@ TO_WEAK = re.compile(
 )
 WEAK_FREE = re.compile(rf"{WEAK}[은는이가][^.]{{0,40}}(?:책임을\s*(?:지지|부담하지)|책임이\s*없)")
 HEAVY = re.compile(r"전액|전부|배액|배를|배의|두\s*배|세\s*배|잔여|나머지|일시에|위약벌|매일|1일|일마다|지체\s*일수|하루")
+# 계약 내용이 아니라 종이에 찍은 견본 표시. "사용할 수 없음"을 권리 제한으로 읽지 않게 한다
+STAMP = re.compile(
+    r"^\W*(?:연습용|견본|샘플|예시)\s*(?:가상\s*)?(?:문서|계약서|서류|양식)?\W*(?:실제\s*)?(?:계약|거래|제출)?\s*(?:에|용으로)?\s*사용\s*할\s*수\s*없\s*(?:음|다|습니다)\W*$"
+)
 
 
 def fair(text, k):
-    """모델이 표시했어도 뜻이 분명히 정상인 문장: 총액 10% 이하의 위약금, 강한 쪽이 약한 쪽에게 물어 주는 약속."""
+    """모델이 표시했어도 뜻이 분명히 정상인 문장: 견본 표시, 총액 10% 이하의 위약금, 강한 쪽이 약한 쪽에게 물어 주는 약속."""
+    if STAMP.search(text):
+        return True
     if k == "excess_penalty":
         pct = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)\s*(?:%|퍼센트|프로)", text)]
         return bool(TO_WEAK.search(text)) or bool(pct) and max(pct) <= 10 and not HEAVY.search(text)

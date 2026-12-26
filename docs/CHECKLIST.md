@@ -1,6 +1,6 @@
 # 출시 점검 결과
 
-`SAFETY_AND_TESTS.md`의 항목별 결과다. 2026-12-24에 로컬에서 확인했고, 확인할 문구 모델을 바꾼 2026-12-25에 자동 시험과 성능 평가를 다시 돌렸다. 자동 시험은 `python -m pytest tests`로 다시 돌릴 수 있다.
+`SAFETY_AND_TESTS.md`의 항목별 결과다. 2026-12-24에 로컬에서 확인했고, 확인할 문구 모델을 바꾼 2026-12-25와 2026-12-27에 자동 시험과 성능 평가를 다시 돌렸다. 자동 시험은 `python -m pytest tests`로 다시 돌릴 수 있다.
 
 | 항목 | 결과 | 근거 |
 |---|---|---|
@@ -9,8 +9,8 @@
 | 사진, PNG, 여러 쪽 PDF, 글자 PDF, 스캔 PDF | 통과 | `test_text_pdf`, `test_photo_ocr_and_rotation`, `test_hidden_text_layer_is_not_trusted` |
 | 암호 PDF, 잘못된 파일, 회전, 빈 쪽 | 통과 | `test_encrypted_pdf`, `test_bad_files`, `test_unreadable_page_is_not_reported_as_reviewed` |
 | 원문 위치 연결, 수정 후 재검사 | 통과 | `test_edit_reruns_rules`, `test_type_and_fields`의 위치 확인 |
-| 유리한 문구를 위험하다고 표시하지 않음 | 일부 남음 | `test_protective_clauses_are_not_flagged`, `test_rules_read_direction` 통과. 따로 만든 점검 문장에서는 48개 중 4개를 여전히 잘못 표시한다 |
-| 처음 보는 자료에서의 성능 | 일부 남음 | `docs/results/press_clauses.json`, `real_clauses.json`, `real_images.json`, `fresh_docs.json`. 시정된 약관의 위험 조항 86개 중 60개, 결정문의 위험 문구 46개 중 38개를 표시한다. 새 계약서의 항목 F1은 86.7%다. 고친 문장 360개 중 30개, 공식 양식의 6.2%에 헛표시가 붙는다 |
+| 유리한 문구를 위험하다고 표시하지 않음 | 일부 남음 | `test_protective_clauses_are_not_flagged`, `test_rules_read_direction` 통과. 따로 만든 점검 문장에서는 48개 중 5개를 여전히 잘못 표시한다 |
+| 처음 보는 자료에서의 성능 | 일부 남음 | `docs/results/court_clauses.json`, `press_clauses.json`, `real_clauses.json`, `real_images.json`, `fresh_docs.json`. 근로 위험 조항 22개 중 19개, 임대차 20개 중 14개, 시정된 약관 86개 중 62개, 결정문 46개 중 40개를 표시한다. 새 계약서의 항목 F1은 86.7%다. 고친 문장 360개 중 24개, 공식 양식의 5.1%에 헛표시가 붙는다 |
 | 숫자 오독 알림 | 통과 | `test_digit_cross_check`, `docs/results/ocr/crosscheck.json` |
 | 금액·날짜 정규화, 단위, 내부 모순 | 통과 | `test_normalize.py`, `test_sum_and_dates` |
 | 공식 근거의 출처·시행일, 다른 유형 기준이 섞이지 않음 | 통과 | `test_every_citation_exists_in_db`, `test_no_future_or_repealed_law`, `test_type_specific_rules_do_not_leak` |

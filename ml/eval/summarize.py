@@ -125,7 +125,9 @@ def main():
     v1, v2, v3, v4 = (read(TR / f"multitask{k}/metrics.json") for k in ("", "_v2", "_v3", "_v4"))
     am = read(RES / "attention.json")
     rt, pg, rv = read(RES / "runtime_text.json"), read(RES / "runtime_page.json"), read(RES / "retrieval.json")
-    fd, rc, ri, pr = (read(RES / f"{k}.json") for k in ("fresh_docs", "real_clauses", "real_images", "press_clauses"))
+    fd, rc, ri, pr, co = (
+        read(RES / f"{k}.json") for k in ("fresh_docs", "real_clauses", "real_images", "press_clauses", "court_clauses")
+    )
     S = []
 
     def add(i, title, note, cols, rows, best=None):
@@ -134,7 +136,7 @@ def main():
         )
 
     of = lambda o, a, b: f"{o[a]}/{o[b]}" if o else "NOT_RUN"  # noqa: E731
-    V = {"v1": "처음 모델", "v2": "격식체 추가", "v3": "실제 약관 추가"}
+    V = {"v1": "처음 모델", "v2": "격식체 추가", "v3": "실제 약관 추가", "v4": "임대차·근로 추가"}
     add(
         "general",
         "처음 보는 자료",
@@ -158,7 +160,26 @@ def main():
             ]
             for k, n in V.items()
         ],
-        2,
+        3,
+    )
+    add(
+        "court",
+        "실제 임대차·근로 계약 조항",
+        "법원 판결문에 인용된 실제 계약 조항이다. 학습에 쓴 판결과 겹치지 않는 최종용의 합계다. 임대차 위험 조항은 수가 적어 모두 시험에만 쓰고 학습에는 넣지 않았다. 위험은 다시 확인할 문구라는 뜻이며 법원이 무효로 봤다는 뜻이 아니다.",
+        ["버전", "임대차 위험 조항 표시", "임대차 정상 조항 오표시", "근로 위험 조항 표시", "근로 정상 조항 오표시"],
+        [
+            [
+                n,
+                *(
+                    of(get(co, k, "final", w), *q)
+                    for w in ("lease", "labor")
+                    for q in (("flagged", "risk"), ("plain_flagged", "plain"))
+                ),
+            ]
+            for k, n in V.items()
+            if k in ("v3", "v4")
+        ],
+        1,
     )
     add(
         "press",
@@ -176,7 +197,7 @@ def main():
             for k, n in V.items()
             if k != "v1"
         ],
-        1,
+        2,
     )
     ms = lambda e: get(lat, "ms", e, "p50")  # noqa: E731
     add(
@@ -291,7 +312,9 @@ def main():
         "attention_base": "확인 문구 전용 KoELECTRA-base",
         "attention_v2": "전용 모델 2차 (격식체 문구)",
         "attention_v3": "전용 모델 3차 (시정된 실제 약관)",
-        "attention_mix": "2차 30% + 3차 70% (서비스 적용)",
+        "attention_mix": "2차 30% + 3차 70%",
+        "attention_v4": "전용 모델 4차 (임대차·근로)",
+        "attention_mix2": "2차 20% + 4차 80%",
     }
     add(
         "direction",
@@ -308,7 +331,7 @@ def main():
             ]
             for k, n in AM.items()
         ],
-        4,
+        len(AM) - 1,
     )
     ff = lambda n, k: [n, *(pc(get(rt, "test", k, *p)) for p in (("f1",), ("p",), ("r",), ("amount", "f1"), ("date", "f1")))]  # noqa: E731
     add(
@@ -370,7 +393,7 @@ def main():
     ]
     (RES / "summary.json").write_text(
         json.dumps(
-            {"measured_on": "2026-12-24, Windows 11, Ryzen 7 7735HS, RAM 13GB, GPU 없음", "sections": S, "limits": limits},
+            {"measured_on": "2026-12-27, Windows 11, Ryzen 7 7735HS, RAM 13GB, GPU 없음", "sections": S, "limits": limits},
             ensure_ascii=False,
             indent=1,
         ),

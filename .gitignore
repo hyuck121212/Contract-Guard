@@ -13,6 +13,7 @@ local-private/
 uploads/
 reports/private/
 data/raw/
+data/processed/case_clauses.jsonl
 data/private/
 data/cache/
 models/cache/

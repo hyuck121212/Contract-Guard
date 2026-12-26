@@ -9,10 +9,10 @@
   },
   "holdout": {
    "risk_n": 48,
-   "hit": 42,
-   "seen": 46,
+   "hit": 43,
+   "seen": 45,
    "safe_n": 48,
-   "wrong_flags": 4
+   "wrong_flags": 5
   }
  }
 }

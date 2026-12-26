@@ -38,5 +38,25 @@
    "fixed": 360,
    "fixed_flagged": 30
   }
+ },
+ "v4": {
+  "dev": {
+   "risk": 89,
+   "flagged": 80,
+   "right_concept": 78,
+   "out": 44,
+   "out_flagged": 7,
+   "fixed": 266,
+   "fixed_flagged": 37
+  },
+  "final": {
+   "risk": 86,
+   "flagged": 62,
+   "right_concept": 60,
+   "out": 58,
+   "out_flagged": 11,
+   "fixed": 360,
+   "fixed_flagged": 24
+  }
  }
 }

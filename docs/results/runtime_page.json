@@ -66,9 +66,9 @@
    }
   },
   "attention_recall": 0.9565,
-  "attention_precision": 0.8627,
-  "sec_p50": 1.76,
-  "sec_p95": 2.19
+  "attention_precision": 0.8302,
+  "sec_p50": 1.74,
+  "sec_p95": 2.33
  },
  "photo": {
   "docs": 28,
@@ -136,13 +136,13 @@
     "flagged": 26
    }
   },
-  "attention_recall": 0.9565,
-  "attention_precision": 0.898,
-  "sec_p50": 1.59,
-  "sec_p95": 2.04
+  "attention_recall": 0.9348,
+  "attention_precision": 0.8776,
+  "sec_p50": 1.54,
+  "sec_p95": 2.03
  },
  "model_files": {
-  "attention.onnx": "f9b0651114899d4b",
+  "attention.onnx": "b54b0081053e7a69",
   "ch_PP-OCRv5_det_mobile.onnx": "4d97c44a20d30a81",
   "doctype.npz": "8fedaa44e9412681",
   "korean_PP-OCRv5_rec_mobile.onnx": "cd6e2ea50f6943ca",

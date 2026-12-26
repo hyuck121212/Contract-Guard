@@ -1,0 +1,3769 @@
+{
+ "source": "https://github.com/legalize-kr/precedent-kr",
+ "commit": "52eb2930b181d01fe574ba544f18e94092322f20",
+ "license": "저작권법 제7조(보호받지 못하는 저작물)",
+ "judgments": [
+  {
+   "case": "2014가합108506",
+   "court": "서울동부지방법원",
+   "date": "2016-12-06",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=234733",
+   "file": "가사/하급심/서울동부지방법원_2016-12-06_2014가합108506.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "66다2270",
+   "court": "대법원",
+   "date": "1967-01-31",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=153476",
+   "file": "민사/대법원/대법원_1967-01-31_66다2270.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "76다1124",
+   "court": "대법원",
+   "date": "1977-04-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=93340",
+   "file": "민사/대법원/대법원_1977-04-12_76다1124.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "79다2120",
+   "court": "대법원",
+   "date": "1980-02-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=94895",
+   "file": "민사/대법원/대법원_1980-02-26_79다2120.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "80다320,321",
+   "court": "대법원",
+   "date": "1981-11-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206433",
+   "file": "민사/대법원/대법원_1981-11-24_80다320_321.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "80다589",
+   "court": "대법원",
+   "date": "1983-02-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=192893",
+   "file": "민사/대법원/대법원_1983-02-22_80다589.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "89다카24780",
+   "court": "대법원",
+   "date": "1990-03-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=189229",
+   "file": "민사/대법원/대법원_1990-03-13_89다카24780.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "91다25055",
+   "court": "대법원",
+   "date": "1992-02-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203548",
+   "file": "민사/대법원/대법원_1992-02-25_91다25055.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "91다27556",
+   "court": "대법원",
+   "date": "1992-09-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202849",
+   "file": "민사/대법원/대법원_1992-09-08_91다27556.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "92다24998, 92다25007",
+   "court": "대법원",
+   "date": "1992-09-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202854",
+   "file": "민사/대법원/대법원_1992-09-08_92다24998_92다25007.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "92다31163, 31170",
+   "court": "대법원",
+   "date": "1992-11-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200608",
+   "file": "민사/대법원/대법원_1992-11-24_92다31163_31170.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "92다39334, 39341(병합)",
+   "court": "대법원",
+   "date": "1993-03-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200956",
+   "file": "민사/대법원/대법원_1993-03-23_92다39334_39341_병합.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "92다46905",
+   "court": "대법원",
+   "date": "1993-03-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200959",
+   "file": "민사/대법원/대법원_1993-03-23_92다46905.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "92다20316",
+   "court": "대법원",
+   "date": "1993-05-27",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201890",
+   "file": "민사/대법원/대법원_1993-05-27_92다20316.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "93다7464",
+   "court": "대법원",
+   "date": "1993-11-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200868",
+   "file": "민사/대법원/대법원_1993-11-09_93다7464.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "94다22446",
+   "court": "대법원",
+   "date": "1994-11-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=198756",
+   "file": "민사/대법원/대법원_1994-11-11_94다22446.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "94다4011",
+   "court": "대법원",
+   "date": "1995-04-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=111751",
+   "file": "민사/대법원/대법원_1995-04-11_94다4011.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "95다53102",
+   "court": "대법원",
+   "date": "1996-04-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=113515",
+   "file": "민사/대법원/대법원_1996-04-23_95다53102.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "95다11429",
+   "court": "대법원",
+   "date": "1996-06-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197062",
+   "file": "민사/대법원/대법원_1996-06-14_95다11429.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "94다44705, 44712",
+   "court": "대법원",
+   "date": "1996-08-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197430",
+   "file": "민사/대법원/대법원_1996-08-20_94다44705_44712.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "95다20454",
+   "court": "대법원",
+   "date": "1996-09-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197332",
+   "file": "민사/대법원/대법원_1996-09-20_95다20454.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "96다6967",
+   "court": "대법원",
+   "date": "1997-08-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196955",
+   "file": "민사/대법원/대법원_1997-08-22_96다6967.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "97다6322",
+   "court": "대법원",
+   "date": "1997-09-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196830",
+   "file": "민사/대법원/대법원_1997-09-30_97다6322.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "97다11133",
+   "court": "대법원",
+   "date": "1997-11-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196670",
+   "file": "민사/대법원/대법원_1997-11-28_97다11133.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "97다29417",
+   "court": "대법원",
+   "date": "1998-01-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=116258",
+   "file": "민사/대법원/대법원_1998-01-20_97다29417.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "98다6497",
+   "court": "대법원",
+   "date": "1998-05-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196259",
+   "file": "민사/대법원/대법원_1998-05-29_98다6497.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 3
+   }
+  },
+  {
+   "case": "99다30473",
+   "court": "대법원",
+   "date": "1999-11-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=118207",
+   "file": "민사/대법원/대법원_1999-11-12_99다30473.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2000다51919, 51926",
+   "court": "대법원",
+   "date": "2001-01-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191161",
+   "file": "민사/대법원/대법원_2001-01-19_2000다51919_51926.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2000다18127",
+   "court": "대법원",
+   "date": "2002-05-31",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81571",
+   "file": "민사/대법원/대법원_2002-05-31_2000다18127.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2001다42080",
+   "court": "대법원",
+   "date": "2002-05-31",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81572",
+   "file": "민사/대법원/대법원_2002-05-31_2001다42080.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2001다16722",
+   "court": "대법원",
+   "date": "2002-06-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81602",
+   "file": "민사/대법원/대법원_2002-06-11_2001다16722.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2001다77970",
+   "court": "대법원",
+   "date": "2002-06-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81667",
+   "file": "민사/대법원/대법원_2002-06-28_2001다77970.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2002다35867",
+   "court": "대법원",
+   "date": "2002-11-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194411",
+   "file": "민사/대법원/대법원_2002-11-08_2002다35867.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2002다42278",
+   "court": "대법원",
+   "date": "2002-12-06",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194725",
+   "file": "민사/대법원/대법원_2002-12-06_2002다42278.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2002다69631",
+   "court": "대법원",
+   "date": "2003-03-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194606",
+   "file": "민사/대법원/대법원_2003-03-14_2002다69631.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2001다54977",
+   "court": "대법원",
+   "date": "2003-05-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194381",
+   "file": "민사/대법원/대법원_2003-05-16_2001다54977.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2003다9049",
+   "court": "대법원",
+   "date": "2003-07-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=67114",
+   "file": "민사/대법원/대법원_2003-07-25_2003다9049.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2001다5142",
+   "court": "대법원",
+   "date": "2004-01-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83057",
+   "file": "민사/대법원/대법원_2004-01-29_2001다5142.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2003다63029",
+   "court": "대법원",
+   "date": "2005-02-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=216567",
+   "file": "민사/대법원/대법원_2005-02-18_2003다63029.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2003다50580",
+   "court": "대법원",
+   "date": "2005-07-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=67624",
+   "file": "민사/대법원/대법원_2005-07-15_2003다50580.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2006다39720",
+   "court": "대법원",
+   "date": "2006-10-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68198",
+   "file": "민사/대법원/대법원_2006-10-13_2006다39720.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2007다32993",
+   "court": "대법원",
+   "date": "2007-09-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68964",
+   "file": "민사/대법원/대법원_2007-09-20_2007다32993.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2007다51017",
+   "court": "대법원",
+   "date": "2007-12-27",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=145338",
+   "file": "민사/대법원/대법원_2007-12-27_2007다51017.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2006다12527",
+   "court": "대법원",
+   "date": "2008-07-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=64902",
+   "file": "민사/대법원/대법원_2008-07-10_2006다12527.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2009다59916",
+   "court": "대법원",
+   "date": "2009-11-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=143210",
+   "file": "민사/대법원/대법원_2009-11-12_2009다59916.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2007다73277",
+   "court": "대법원",
+   "date": "2009-12-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=143705",
+   "file": "민사/대법원/대법원_2009-12-24_2007다73277.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2009다32362",
+   "court": "대법원",
+   "date": "2010-01-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=215499",
+   "file": "민사/대법원/대법원_2010-01-28_2009다32362.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2007다90760",
+   "court": "대법원",
+   "date": "2010-05-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=146675",
+   "file": "민사/대법원/대법원_2010-05-20_2007다90760.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2010다23425",
+   "court": "대법원",
+   "date": "2010-07-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=145260",
+   "file": "민사/대법원/대법원_2010-07-22_2010다23425.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2010다36407",
+   "court": "대법원",
+   "date": "2010-10-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=146590",
+   "file": "민사/대법원/대법원_2010-10-14_2010다36407.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2009다102452",
+   "court": "대법원",
+   "date": "2011-10-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=158552",
+   "file": "민사/대법원/대법원_2011-10-13_2009다102452.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2011다42324",
+   "court": "대법원",
+   "date": "2011-10-27",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=158790",
+   "file": "민사/대법원/대법원_2011-10-27_2011다42324.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2011다84298",
+   "court": "대법원",
+   "date": "2011-12-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=159936",
+   "file": "민사/대법원/대법원_2011-12-22_2011다84298.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2011다94141",
+   "court": "대법원",
+   "date": "2012-04-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=167081",
+   "file": "민사/대법원/대법원_2012-04-26_2011다94141.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2011다5813",
+   "court": "대법원",
+   "date": "2013-06-27",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=171966",
+   "file": "민사/대법원/대법원_2013-06-27_2011다5813.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2014다14115",
+   "court": "대법원",
+   "date": "2014-06-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=174922",
+   "file": "민사/대법원/대법원_2014-06-26_2014다14115.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2013다97076",
+   "court": "대법원",
+   "date": "2014-07-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=175061",
+   "file": "민사/대법원/대법원_2014-07-24_2013다97076.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2012다107600,107617",
+   "court": "대법원",
+   "date": "2014-12-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=177838",
+   "file": "민사/대법원/대법원_2014-12-24_2012다107600_107617.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2016다211156",
+   "court": "대법원",
+   "date": "2016-08-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183392",
+   "file": "민사/대법원/대법원_2016-08-29_2016다211156.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2013다42236",
+   "court": "대법원",
+   "date": "2016-11-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=187884",
+   "file": "민사/대법원/대법원_2016-11-18_2013다42236.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2016다32193",
+   "court": "대법원",
+   "date": "2017-02-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=184377",
+   "file": "민사/대법원/대법원_2017-02-15_2016다32193.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2016다38290",
+   "court": "대법원",
+   "date": "2017-07-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195441",
+   "file": "민사/대법원/대법원_2017-07-18_2016다38290.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2017다224630, 224647",
+   "court": "대법원",
+   "date": "2017-10-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197934",
+   "file": "민사/대법원/대법원_2017-10-12_2017다224630_224647.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2017다9657",
+   "court": "대법원",
+   "date": "2017-12-05",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=186265",
+   "file": "민사/대법원/대법원_2017-12-05_2017다9657.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2011다112391",
+   "court": "대법원",
+   "date": "2018-06-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=198439",
+   "file": "민사/대법원/대법원_2018-06-21_2011다112391.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2018다21821, 25502",
+   "court": "대법원",
+   "date": "2018-07-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199858",
+   "file": "민사/대법원/대법원_2018-07-12_2018다21821_25502.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2016다212869, 212876, 212883, 212890",
+   "court": "대법원",
+   "date": "2018-09-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205723",
+   "file": "민사/대법원/대법원_2018-09-28_2016다212869_212876_212883_212890.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2018다207854",
+   "court": "대법원",
+   "date": "2018-11-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204265",
+   "file": "민사/대법원/대법원_2018-11-29_2018다207854.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2019다261084",
+   "court": "대법원",
+   "date": "2019-11-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=225775",
+   "file": "민사/대법원/대법원_2019-11-28_2019다261084.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2015다20780",
+   "court": "대법원",
+   "date": "2020-04-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226231",
+   "file": "민사/대법원/대법원_2020-04-09_2015다20780.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2018다303417",
+   "court": "대법원",
+   "date": "2020-04-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226281",
+   "file": "민사/대법원/대법원_2020-04-29_2018다303417.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2018다249308",
+   "court": "대법원",
+   "date": "2020-06-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=212995",
+   "file": "민사/대법원/대법원_2020-06-11_2018다249308.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2016다3386",
+   "court": "대법원",
+   "date": "2020-06-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=211777",
+   "file": "민사/대법원/대법원_2020-06-25_2016다3386.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2019다201785",
+   "court": "대법원",
+   "date": "2020-12-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=218249",
+   "file": "민사/대법원/대법원_2020-12-10_2019다201785.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2021다234924",
+   "court": "대법원",
+   "date": "2021-09-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226979",
+   "file": "민사/대법원/대법원_2021-09-09_2021다234924.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2019다288898",
+   "court": "대법원",
+   "date": "2021-09-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219361",
+   "file": "민사/대법원/대법원_2021-09-30_2019다288898.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2021다272346",
+   "court": "대법원",
+   "date": "2022-01-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=221869",
+   "file": "민사/대법원/대법원_2022-01-14_2021다272346.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2019다227732",
+   "court": "대법원",
+   "date": "2022-02-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219683",
+   "file": "민사/대법원/대법원_2022-02-10_2019다227732.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2017다238004",
+   "court": "대법원",
+   "date": "2022-02-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=231469",
+   "file": "민사/대법원/대법원_2022-02-11_2017다238004.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2021다280781",
+   "court": "대법원",
+   "date": "2022-04-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=220341",
+   "file": "민사/대법원/대법원_2022-04-14_2021다280781.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2022다223273",
+   "court": "대법원",
+   "date": "2022-07-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=235371",
+   "file": "민사/대법원/대법원_2022-07-28_2022다223273.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2019다219953",
+   "court": "대법원",
+   "date": "2022-08-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=235337",
+   "file": "민사/대법원/대법원_2022-08-11_2019다219953.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2017다292718",
+   "court": "대법원",
+   "date": "2022-08-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=228539",
+   "file": "민사/대법원/대법원_2022-08-19_2017다292718.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2017다242928",
+   "court": "대법원",
+   "date": "2022-09-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=231437",
+   "file": "민사/대법원/대법원_2022-09-29_2017다242928.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2018다301527",
+   "court": "대법원",
+   "date": "2022-09-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=231447",
+   "file": "민사/대법원/대법원_2022-09-29_2018다301527.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2023다201218, 201225",
+   "court": "대법원",
+   "date": "2023-05-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239743",
+   "file": "민사/대법원/대법원_2023-05-18_2023다201218_201225.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2023다249661",
+   "court": "대법원",
+   "date": "2023-11-02",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237925",
+   "file": "민사/대법원/대법원_2023-11-02_2023다249661.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2019다29778",
+   "court": "대법원",
+   "date": "2023-11-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=601351",
+   "file": "민사/대법원/대법원_2023-11-30_2019다29778.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2023다271491",
+   "court": "대법원",
+   "date": "2023-12-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240867",
+   "file": "민사/대법원/대법원_2023-12-28_2023다271491.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2019다223389",
+   "court": "대법원",
+   "date": "2024-04-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=241531",
+   "file": "민사/대법원/대법원_2024-04-12_2019다223389.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2024다235027, 235034",
+   "court": "대법원",
+   "date": "2024-09-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600443",
+   "file": "민사/대법원/대법원_2024-09-12_2024다235027_235034.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2018다296472",
+   "court": "대법원",
+   "date": "2025-01-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=609451",
+   "file": "민사/대법원/대법원_2025-01-23_2018다296472.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2024다317332, 317349",
+   "court": "대법원",
+   "date": "2025-05-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606173",
+   "file": "민사/대법원/대법원_2025-05-15_2024다317332_317349.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2025다214605",
+   "court": "대법원",
+   "date": "2025-12-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614387",
+   "file": "민사/대법원/대법원_2025-12-11_2025다214605.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2025다214722, 214723",
+   "court": "대법원",
+   "date": "2025-12-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625321",
+   "file": "민사/대법원/대법원_2025-12-11_2025다214722_214723.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2025다220329",
+   "court": "대법원",
+   "date": "2026-05-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621911",
+   "file": "민사/대법원/대법원_2026-05-08_2025다220329.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2005나10476",
+   "court": "광주지방법원",
+   "date": "2006-03-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70347",
+   "file": "민사/하급심/광주지방법원_2006-03-15_2005나10476.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2016나4927",
+   "court": "광주지방법원",
+   "date": "2017-04-06",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205541",
+   "file": "민사/하급심/광주지방법원_2017-04-06_2016나4927.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2017나60252",
+   "court": "광주지방법원",
+   "date": "2018-07-06",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=223483",
+   "file": "민사/하급심/광주지방법원_2018-07-06_2017나60252.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2019나58505",
+   "court": "광주지방법원",
+   "date": "2019-12-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=225845",
+   "file": "민사/하급심/광주지방법원_2019-12-13_2019나58505.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2020나61125",
+   "court": "광주지방법원",
+   "date": "2021-12-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=221895",
+   "file": "민사/하급심/광주지방법원_2021-12-22_2020나61125.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2003나2094",
+   "court": "대구고등법원",
+   "date": "2004-01-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=78179",
+   "file": "민사/하급심/대구고등법원_2004-01-09_2003나2094.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 3
+   }
+  },
+  {
+   "case": "2003나5543",
+   "court": "대구고등법원",
+   "date": "2004-02-04",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69678",
+   "file": "민사/하급심/대구고등법원_2004-02-04_2003나5543.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2011나3856",
+   "court": "대구고등법원",
+   "date": "2013-06-27",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202987",
+   "file": "민사/하급심/대구고등법원_2013-06-27_2011나3856.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2016나1770, 1787",
+   "court": "대구고등법원",
+   "date": "2017-10-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=186151",
+   "file": "민사/하급심/대구고등법원_2017-10-26_2016나1770_1787.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2017나23302",
+   "court": "대구고등법원",
+   "date": "2018-08-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203759",
+   "file": "민사/하급심/대구고등법원_2018-08-22_2017나23302.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2017나21191, 21207",
+   "court": "대구고등법원",
+   "date": "2018-08-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205612",
+   "file": "민사/하급심/대구고등법원_2018-08-24_2017나21191_21207.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2017나21269, 2017나21276(병합)",
+   "court": "대구고등법원",
+   "date": "2021-05-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=605709",
+   "file": "민사/하급심/대구고등법원_2021-05-26_2017나21269_2017나21276_병합.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2021나26803",
+   "court": "대구고등법원",
+   "date": "2022-11-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=234813",
+   "file": "민사/하급심/대구고등법원_2022-11-09_2021나26803.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2023나18356",
+   "court": "대구고등법원",
+   "date": "2024-10-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=605893",
+   "file": "민사/하급심/대구고등법원_2024-10-30_2023나18356.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 3
+   }
+  },
+  {
+   "case": "2025나10686",
+   "court": "대구고등법원",
+   "date": "2025-12-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622353",
+   "file": "민사/하급심/대구고등법원_2025-12-11_2025나10686.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "92가합16816",
+   "court": "대구지방법원",
+   "date": "1993-05-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=227641",
+   "file": "민사/하급심/대구지방법원_1993-05-20_92가합16816.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2006가단23081",
+   "court": "대구지방법원",
+   "date": "2006-12-01",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=210083",
+   "file": "민사/하급심/대구지방법원_2006-12-01_2006가단23081.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2004나3183",
+   "court": "대전고등법원",
+   "date": "2006-01-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70279",
+   "file": "민사/하급심/대전고등법원_2006-01-19_2004나3183.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2005나5698(본소), 2005나10409(반소)",
+   "court": "대전고등법원",
+   "date": "2006-04-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=220601",
+   "file": "민사/하급심/대전고등법원_2006-04-20_2005나5698_본소_2005나10409_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2017나12910",
+   "court": "대전고등법원",
+   "date": "2018-01-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=224723",
+   "file": "민사/하급심/대전고등법원_2018-01-11_2017나12910.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2010가합4045",
+   "court": "대전지방법원 천안지원",
+   "date": "2011-09-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173046",
+   "file": "민사/하급심/대전지방법원 천안지원_2011-09-23_2010가합4045.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 5
+   }
+  },
+  {
+   "case": "2013가합105",
+   "court": "대전지방법원 천안지원",
+   "date": "2014-09-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=208496",
+   "file": "민사/하급심/대전지방법원 천안지원_2014-09-26_2013가합105.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 7
+   }
+  },
+  {
+   "case": "90가합6815",
+   "court": "대전지방법원",
+   "date": "1992-07-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=227525",
+   "file": "민사/하급심/대전지방법원_1992-07-09_90가합6815.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2008가합2467",
+   "court": "대전지방법원",
+   "date": "2008-07-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=149549",
+   "file": "민사/하급심/대전지방법원_2008-07-16_2008가합2467.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2012나4372",
+   "court": "대전지방법원",
+   "date": "2012-08-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173038",
+   "file": "민사/하급심/대전지방법원_2012-08-22_2012나4372.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2013나5617",
+   "court": "대전지방법원",
+   "date": "2014-03-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207509",
+   "file": "민사/하급심/대전지방법원_2014-03-26_2013나5617.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2012가합5180",
+   "court": "대전지방법원",
+   "date": "2014-08-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=210973",
+   "file": "민사/하급심/대전지방법원_2014-08-13_2012가합5180.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2016가합100052",
+   "court": "대전지방법원",
+   "date": "2016-10-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204548",
+   "file": "민사/하급심/대전지방법원_2016-10-19_2016가합100052.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2019가단104256",
+   "court": "대전지방법원",
+   "date": "2019-09-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=234053",
+   "file": "민사/하급심/대전지방법원_2019-09-10_2019가단104256.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2021나12929",
+   "court": "부산고등법원(창원)",
+   "date": "2022-07-07",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=608509",
+   "file": "민사/하급심/부산고등법원(창원)_2022-07-07_2021나12929.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 4
+   }
+  },
+  {
+   "case": "2002나762",
+   "court": "부산고등법원",
+   "date": "2002-07-31",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=71609",
+   "file": "민사/하급심/부산고등법원_2002-07-31_2002나762.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2004나10558",
+   "court": "부산고등법원",
+   "date": "2005-04-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=77833",
+   "file": "민사/하급심/부산고등법원_2005-04-20_2004나10558.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2007나11491",
+   "court": "부산고등법원",
+   "date": "2007-12-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=146362",
+   "file": "민사/하급심/부산고등법원_2007-12-26_2007나11491.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2009나1313",
+   "court": "부산고등법원",
+   "date": "2009-11-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=159769",
+   "file": "민사/하급심/부산고등법원_2009-11-18_2009나1313.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2009나6318",
+   "court": "부산고등법원",
+   "date": "2010-10-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=149537",
+   "file": "민사/하급심/부산고등법원_2010-10-26_2009나6318.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2015나5422",
+   "court": "부산고등법원",
+   "date": "2017-11-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=217659",
+   "file": "민사/하급심/부산고등법원_2017-11-15_2015나5422.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2016나57796",
+   "court": "부산고등법원",
+   "date": "2017-12-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205425",
+   "file": "민사/하급심/부산고등법원_2017-12-20_2016나57796.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2018나57479",
+   "court": "부산고등법원",
+   "date": "2021-12-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=222831",
+   "file": "민사/하급심/부산고등법원_2021-12-08_2018나57479.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2013가합100797, 2013가합101455(병합), 2014가합101018(병합)",
+   "court": "부산지방법원 동부지원",
+   "date": "2015-10-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239849",
+   "file": "민사/하급심/부산지방법원 동부지원_2015-10-08_2013가합100797_2013가합101455_병합_2014가합101018_병합.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 4
+   }
+  },
+  {
+   "case": "2023가단119089",
+   "court": "부산지방법원 서부지원",
+   "date": "2024-04-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619381",
+   "file": "민사/하급심/부산지방법원 서부지원_2024-04-18_2023가단119089.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "95가합11262",
+   "court": "부산지방법원",
+   "date": "1996-02-01",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=120155",
+   "file": "민사/하급심/부산지방법원_1996-02-01_95가합11262.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2003가단99321",
+   "court": "부산지방법원",
+   "date": "2004-06-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69817",
+   "file": "민사/하급심/부산지방법원_2004-06-24_2003가단99321.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2005가합4119",
+   "court": "부산지방법원",
+   "date": "2006-09-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70538",
+   "file": "민사/하급심/부산지방법원_2006-09-13_2005가합4119.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2005나10743",
+   "court": "부산지방법원",
+   "date": "2007-01-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70682",
+   "file": "민사/하급심/부산지방법원_2007-01-25_2005나10743.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2007가합24292",
+   "court": "부산지방법원",
+   "date": "2009-01-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=127760",
+   "file": "민사/하급심/부산지방법원_2009-01-09_2007가합24292.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 8
+   }
+  },
+  {
+   "case": "2013가합11648",
+   "court": "부산지방법원",
+   "date": "2015-11-05",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=217697",
+   "file": "민사/하급심/부산지방법원_2015-11-05_2013가합11648.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 4
+   }
+  },
+  {
+   "case": "2019나58902",
+   "court": "부산지방법원",
+   "date": "2020-08-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=221843",
+   "file": "민사/하급심/부산지방법원_2020-08-13_2019나58902.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2025나41158(본소), 2025나41165(반소)",
+   "court": "부산지방법원",
+   "date": "2026-01-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624487",
+   "file": "민사/하급심/부산지방법원_2026-01-21_2025나41158_본소_2025나41165_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "72나1475, 1476",
+   "court": "서울고등법원",
+   "date": "1973-10-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237181",
+   "file": "민사/하급심/서울고등법원_1973-10-23_72나1475_1476.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "75나2539",
+   "court": "서울고등법원",
+   "date": "1976-04-06",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=73980",
+   "file": "민사/하급심/서울고등법원_1976-04-06_75나2539.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 5
+   }
+  },
+  {
+   "case": "76나1520",
+   "court": "서울고등법원",
+   "date": "1976-10-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=74076",
+   "file": "민사/하급심/서울고등법원_1976-10-12_76나1520.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "76나789",
+   "court": "서울고등법원",
+   "date": "1977-04-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=236647",
+   "file": "민사/하급심/서울고등법원_1977-04-22_76나789.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2001나16502",
+   "court": "서울고등법원",
+   "date": "2002-04-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=71529",
+   "file": "민사/하급심/서울고등법원_2002-04-10_2001나16502.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 5
+   }
+  },
+  {
+   "case": "2002나11047",
+   "court": "서울고등법원",
+   "date": "2002-10-02",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=71631",
+   "file": "민사/하급심/서울고등법원_2002-10-02_2002나11047.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2000나49130",
+   "court": "서울고등법원",
+   "date": "2002-10-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=77405",
+   "file": "민사/하급심/서울고등법원_2002-10-09_2000나49130.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2004나409",
+   "court": "서울고등법원",
+   "date": "2004-09-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=77891",
+   "file": "민사/하급심/서울고등법원_2004-09-10_2004나409.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2005나61579",
+   "court": "서울고등법원",
+   "date": "2006-04-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=65137",
+   "file": "민사/하급심/서울고등법원_2006-04-21_2005나61579.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2006나30305",
+   "court": "서울고등법원",
+   "date": "2007-06-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=78710",
+   "file": "민사/하급심/서울고등법원_2007-06-22_2006나30305.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2007나6064",
+   "court": "서울고등법원",
+   "date": "2007-11-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=78830",
+   "file": "민사/하급심/서울고등법원_2007-11-16_2007나6064.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2006나86698",
+   "court": "서울고등법원",
+   "date": "2007-11-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=144490",
+   "file": "민사/하급심/서울고등법원_2007-11-30_2006나86698.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 3
+   }
+  },
+  {
+   "case": "2007나93754",
+   "court": "서울고등법원",
+   "date": "2008-11-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=139670",
+   "file": "민사/하급심/서울고등법원_2008-11-14_2007나93754.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2008나94884",
+   "court": "서울고등법원",
+   "date": "2009-09-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=159844",
+   "file": "민사/하급심/서울고등법원_2009-09-25_2008나94884.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2009나33473",
+   "court": "서울고등법원",
+   "date": "2009-10-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=144614",
+   "file": "민사/하급심/서울고등법원_2009-10-23_2009나33473.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2009나8538",
+   "court": "서울고등법원",
+   "date": "2010-04-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=192408",
+   "file": "민사/하급심/서울고등법원_2010-04-14_2009나8538.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2009나89797",
+   "court": "서울고등법원",
+   "date": "2010-04-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=166074",
+   "file": "민사/하급심/서울고등법원_2010-04-16_2009나89797.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2010나70676",
+   "court": "서울고등법원",
+   "date": "2010-12-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173056",
+   "file": "민사/하급심/서울고등법원_2010-12-10_2010나70676.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2010나73132(본소),2010나73149(반소)",
+   "court": "서울고등법원",
+   "date": "2011-03-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=167101",
+   "file": "민사/하급심/서울고등법원_2011-03-23_2010나73132_본소_2010나73149_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2009나74153",
+   "court": "서울고등법원",
+   "date": "2011-11-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202037",
+   "file": "민사/하급심/서울고등법원_2011-11-18_2009나74153.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 4
+   }
+  },
+  {
+   "case": "2011나80939",
+   "court": "서울고등법원",
+   "date": "2012-04-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=167753",
+   "file": "민사/하급심/서울고등법원_2012-04-13_2011나80939.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2011나85552",
+   "court": "서울고등법원",
+   "date": "2012-06-20",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=168004",
+   "file": "민사/하급심/서울고등법원_2012-06-20_2011나85552.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 5
+   }
+  },
+  {
+   "case": "2013나2002083",
+   "court": "서울고등법원",
+   "date": "2013-08-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=172887",
+   "file": "민사/하급심/서울고등법원_2013-08-29_2013나2002083.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2014나22248",
+   "court": "서울고등법원",
+   "date": "2014-12-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=184138",
+   "file": "민사/하급심/서울고등법원_2014-12-19_2014나22248.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2014나2007696",
+   "court": "서울고등법원",
+   "date": "2015-11-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197710",
+   "file": "민사/하급심/서울고등법원_2015-11-24_2014나2007696.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 4
+   }
+  },
+  {
+   "case": "2016나2007607",
+   "court": "서울고등법원",
+   "date": "2016-05-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204533",
+   "file": "민사/하급심/서울고등법원_2016-05-18_2016나2007607.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2014나2036786, 2014나2036809(병합), 2014나2036816(병합), 2014나2036793(병합), 2014나2036939(병합)",
+   "court": "서울고등법원",
+   "date": "2016-06-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=224359",
+   "file": "민사/하급심/서울고등법원_2016-06-24_2014나2036786_2014나2036809_병합_2014나2036816_병합_2014나2036793_병합_2014나2036939_병합.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2014나51666, 2014나51673(병합), 2014나51680(병합), 2014나51697(병합), 2014나51703(병합), 2014나51710(병합), 2014나51727(병합), 2014나51734(병합), 2014나51741(병합), 2014나51758(병합), 2014나51765(병합), 2014나51772(병합), 2014나51789(병합)",
+   "court": "서울고등법원",
+   "date": "2017-02-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=232049",
+   "file": "민사/하급심/서울고등법원_2017-02-10_2014나51666_2014나51673_병합_2014나51680_병합_2014나51697_병합_2014나51703_병합_2014나51710_병합_2014나51727_병합_2014나517_232049.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 4
+   }
+  },
+  {
+   "case": "2015나31393",
+   "court": "서울고등법원",
+   "date": "2017-09-01",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=217101",
+   "file": "민사/하급심/서울고등법원_2017-09-01_2015나31393.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2017나2025282",
+   "court": "서울고등법원",
+   "date": "2018-12-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=603653",
+   "file": "민사/하급심/서울고등법원_2018-12-18_2017나2025282.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2017나28858, 2017나28865(병합), 2017나28872(병합), 2017나28889(병합)",
+   "court": "서울고등법원",
+   "date": "2019-02-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=225061",
+   "file": "민사/하급심/서울고등법원_2019-02-22_2017나28858_2017나28865_병합_2017나28872_병합_2017나28889_병합.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 5
+   }
+  },
+  {
+   "case": "2018나2037060",
+   "court": "서울고등법원",
+   "date": "2020-06-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600439",
+   "file": "민사/하급심/서울고등법원_2020-06-19_2018나2037060.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2018나2043218",
+   "court": "서울고등법원",
+   "date": "2020-07-02",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=222839",
+   "file": "민사/하급심/서울고등법원_2020-07-02_2018나2043218.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2013나74198",
+   "court": "서울고등법원",
+   "date": "2020-12-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238483",
+   "file": "민사/하급심/서울고등법원_2020-12-18_2013나74198.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 3
+   }
+  },
+  {
+   "case": "2018나2072193",
+   "court": "서울고등법원",
+   "date": "2022-01-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239675",
+   "file": "민사/하급심/서울고등법원_2022-01-12_2018나2072193.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2017나2016158",
+   "court": "서울고등법원",
+   "date": "2023-01-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619365",
+   "file": "민사/하급심/서울고등법원_2023-01-13_2017나2016158.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 6
+   }
+  },
+  {
+   "case": "2021나2045702",
+   "court": "서울고등법원",
+   "date": "2023-01-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=234265",
+   "file": "민사/하급심/서울고등법원_2023-01-18_2021나2045702.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2022나2043727",
+   "court": "서울고등법원",
+   "date": "2023-06-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238469",
+   "file": "민사/하급심/서울고등법원_2023-06-16_2022나2043727.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2022나2024467",
+   "court": "서울고등법원",
+   "date": "2024-09-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616615",
+   "file": "민사/하급심/서울고등법원_2024-09-11_2022나2024467.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2019나2018004(본소), 2019나2018011(반소)",
+   "court": "서울고등법원",
+   "date": "2025-10-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622355",
+   "file": "민사/하급심/서울고등법원_2025-10-29_2019나2018004_본소_2019나2018011_반소.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 5
+   }
+  },
+  {
+   "case": "2008가합26231",
+   "court": "서울남부지방법원",
+   "date": "2010-12-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=147680",
+   "file": "민사/하급심/서울남부지방법원_2010-12-17_2008가합26231.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2022나54724",
+   "court": "서울남부지방법원",
+   "date": "2023-08-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239681",
+   "file": "민사/하급심/서울남부지방법원_2023-08-17_2022나54724.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2010가합5401",
+   "court": "서울동부지방법원",
+   "date": "2010-09-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=146498",
+   "file": "민사/하급심/서울동부지방법원_2010-09-15_2010가합5401.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2014가합109264",
+   "court": "서울동부지방법원",
+   "date": "2015-05-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=178651",
+   "file": "민사/하급심/서울동부지방법원_2015-05-22_2014가합109264.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2022나20308",
+   "court": "서울동부지방법원",
+   "date": "2023-10-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240109",
+   "file": "민사/하급심/서울동부지방법원_2023-10-25_2022나20308.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "84가합6373",
+   "court": "서울민사지방법원",
+   "date": "1985-04-03",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=76155",
+   "file": "민사/하급심/서울민사지방법원_1985-04-03_84가합6373.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2005가단28263",
+   "court": "서울북부지방법원",
+   "date": "2005-12-06",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=230591",
+   "file": "민사/하급심/서울북부지방법원_2005-12-06_2005가단28263.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 5
+   }
+  },
+  {
+   "case": "2014가합25188",
+   "court": "서울북부지방법원",
+   "date": "2015-12-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=179932",
+   "file": "민사/하급심/서울북부지방법원_2015-12-10_2014가합25188.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2016가단31241(본소), 2016가단34608(반소)",
+   "court": "서울북부지방법원",
+   "date": "2017-05-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202996",
+   "file": "민사/하급심/서울북부지방법원_2017-05-10_2016가단31241_본소_2016가단34608_반소.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2015나30648",
+   "court": "서울북부지방법원",
+   "date": "2017-05-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=214825",
+   "file": "민사/하급심/서울북부지방법원_2017-05-23_2015나30648.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2022가단133872",
+   "court": "서울북부지방법원",
+   "date": "2023-06-27",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606227",
+   "file": "민사/하급심/서울북부지방법원_2023-06-27_2022가단133872.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 4
+   }
+  },
+  {
+   "case": "2023가단132791",
+   "court": "서울북부지방법원",
+   "date": "2023-10-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238439",
+   "file": "민사/하급심/서울북부지방법원_2023-10-26_2023가단132791.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2024가단106423",
+   "court": "서울북부지방법원",
+   "date": "2024-09-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=599623",
+   "file": "민사/하급심/서울북부지방법원_2024-09-25_2024가단106423.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2007나6257",
+   "court": "서울서부지방법원",
+   "date": "2008-01-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=65170",
+   "file": "민사/하급심/서울서부지방법원_2008-01-17_2007나6257.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2011가합2098",
+   "court": "서울서부지방법원",
+   "date": "2012-04-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=182153",
+   "file": "민사/하급심/서울서부지방법원_2012-04-19_2011가합2098.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2018나31860",
+   "court": "서울서부지방법원",
+   "date": "2019-06-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=214733",
+   "file": "민사/하급심/서울서부지방법원_2019-06-21_2018나31860.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2018가단239274",
+   "court": "서울서부지방법원",
+   "date": "2019-07-05",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=225301",
+   "file": "민사/하급심/서울서부지방법원_2019-07-05_2018가단239274.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2020가합41743(본소), 2023가합33361(반소), 2023카기5280",
+   "court": "서울서부지방법원",
+   "date": "2024-01-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606609",
+   "file": "민사/하급심/서울서부지방법원_2024-01-25_2020가합41743_본소_2023가합33361_반소_2023카기5280.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2004가합17226",
+   "court": "서울중앙지방법원",
+   "date": "2004-10-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=78665",
+   "file": "민사/하급심/서울중앙지방법원_2004-10-21_2004가합17226.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 4
+   }
+  },
+  {
+   "case": "2004가합58616",
+   "court": "서울중앙지방법원",
+   "date": "2005-01-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=77517",
+   "file": "민사/하급심/서울중앙지방법원_2005-01-14_2004가합58616.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2005가합100279,2006가합62053",
+   "court": "서울중앙지방법원",
+   "date": "2007-05-31",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=147076",
+   "file": "민사/하급심/서울중앙지방법원_2007-05-31_2005가합100279_2006가합62053.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2006가합98304",
+   "court": "서울중앙지방법원",
+   "date": "2008-07-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=125186",
+   "file": "민사/하급심/서울중앙지방법원_2008-07-24_2006가합98304.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2008가합37365",
+   "court": "서울중앙지방법원",
+   "date": "2008-11-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=159763",
+   "file": "민사/하급심/서울중앙지방법원_2008-11-21_2008가합37365.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2008가합17965",
+   "court": "서울중앙지방법원",
+   "date": "2009-02-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=144159",
+   "file": "민사/하급심/서울중앙지방법원_2009-02-16_2008가합17965.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2007가합34949",
+   "court": "서울중앙지방법원",
+   "date": "2009-06-04",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=142387",
+   "file": "민사/하급심/서울중앙지방법원_2009-06-04_2007가합34949.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2008가합42794",
+   "court": "서울중앙지방법원",
+   "date": "2009-09-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=140318",
+   "file": "민사/하급심/서울중앙지방법원_2009-09-11_2008가합42794.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2012나3981(본소),2012나3998(반소)",
+   "court": "서울중앙지방법원",
+   "date": "2012-05-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=170195",
+   "file": "민사/하급심/서울중앙지방법원_2012-05-18_2012나3981_본소_2012나3998_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2011나27485",
+   "court": "서울중앙지방법원",
+   "date": "2012-05-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=167463",
+   "file": "민사/하급심/서울중앙지방법원_2012-05-30_2011나27485.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2011가단304273",
+   "court": "서울중앙지방법원",
+   "date": "2012-09-06",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=178405",
+   "file": "민사/하급심/서울중앙지방법원_2012-09-06_2011가단304273.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2010가합83217",
+   "court": "서울중앙지방법원",
+   "date": "2012-10-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=167388",
+   "file": "민사/하급심/서울중앙지방법원_2012-10-30_2010가합83217.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2012나54712",
+   "court": "서울중앙지방법원",
+   "date": "2013-09-27",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173365",
+   "file": "민사/하급심/서울중앙지방법원_2013-09-27_2012나54712.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2011가합130349",
+   "court": "서울중앙지방법원",
+   "date": "2013-10-31",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238545",
+   "file": "민사/하급심/서울중앙지방법원_2013-10-31_2011가합130349.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2013가합79776",
+   "court": "서울중앙지방법원",
+   "date": "2016-01-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=209671",
+   "file": "민사/하급심/서울중앙지방법원_2016-01-14_2013가합79776.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2015가단5182179",
+   "court": "서울중앙지방법원",
+   "date": "2016-02-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=186007",
+   "file": "민사/하급심/서울중앙지방법원_2016-02-17_2015가단5182179.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2013가합64415",
+   "court": "서울중앙지방법원",
+   "date": "2017-02-03",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619367",
+   "file": "민사/하급심/서울중앙지방법원_2017-02-03_2013가합64415.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2011가합105381, 105398, 105404, 105411",
+   "court": "서울중앙지방법원",
+   "date": "2017-08-31",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=185591",
+   "file": "민사/하급심/서울중앙지방법원_2017-08-31_2011가합105381_105398_105404_105411.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2017나29469",
+   "court": "서울중앙지방법원",
+   "date": "2018-05-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=220417",
+   "file": "민사/하급심/서울중앙지방법원_2018-05-29_2017나29469.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2016가합561696",
+   "court": "서울중앙지방법원",
+   "date": "2018-09-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=232705",
+   "file": "민사/하급심/서울중앙지방법원_2018-09-13_2016가합561696.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2017나85261",
+   "court": "서울중앙지방법원",
+   "date": "2018-09-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238835",
+   "file": "민사/하급심/서울중앙지방법원_2018-09-21_2017나85261.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 3
+   }
+  },
+  {
+   "case": "2019가합501367",
+   "court": "서울중앙지방법원",
+   "date": "2020-06-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=220145",
+   "file": "민사/하급심/서울중앙지방법원_2020-06-17_2019가합501367.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 7
+   }
+  },
+  {
+   "case": "2020나52544(본소), 2020나52551(반소)",
+   "court": "서울중앙지방법원",
+   "date": "2022-03-31",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239485",
+   "file": "민사/하급심/서울중앙지방법원_2022-03-31_2020나52544_본소_2020나52551_반소.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 5
+   }
+  },
+  {
+   "case": "2021나35652",
+   "court": "서울중앙지방법원",
+   "date": "2022-06-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=617213",
+   "file": "민사/하급심/서울중앙지방법원_2022-06-23_2021나35652.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 7
+   }
+  },
+  {
+   "case": "2022가단5195562",
+   "court": "서울중앙지방법원",
+   "date": "2022-11-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=232831",
+   "file": "민사/하급심/서울중앙지방법원_2022-11-23_2022가단5195562.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 4
+   }
+  },
+  {
+   "case": "2022가단5394284",
+   "court": "서울중앙지방법원",
+   "date": "2024-03-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=623949",
+   "file": "민사/하급심/서울중앙지방법원_2024-03-26_2022가단5394284.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2025나8154",
+   "court": "서울중앙지방법원",
+   "date": "2025-12-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622837",
+   "file": "민사/하급심/서울중앙지방법원_2025-12-17_2025나8154.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "96나13575",
+   "court": "서울지방법원",
+   "date": "1996-08-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=120262",
+   "file": "민사/하급심/서울지방법원_1996-08-28_96나13575.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "97나3537",
+   "court": "서울지방법원",
+   "date": "1997-03-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=129655",
+   "file": "민사/하급심/서울지방법원_1997-03-12_97나3537.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "96가합64180",
+   "court": "서울지방법원",
+   "date": "1997-10-09",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=129692",
+   "file": "민사/하급심/서울지방법원_1997-10-09_96가합64180.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "98가합27222",
+   "court": "서울지방법원",
+   "date": "1999-07-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=120947",
+   "file": "민사/하급심/서울지방법원_1999-07-14_98가합27222.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2002가합50144",
+   "court": "서울지방법원",
+   "date": "2003-11-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=421436",
+   "file": "민사/하급심/서울지방법원_2003-11-11_2002가합50144.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "86가단1857",
+   "court": "서울지법 동부지원",
+   "date": "1986-12-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=76679",
+   "file": "민사/하급심/서울지법 동부지원_1986-12-12_86가단1857.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2019나19708",
+   "court": "수원고등법원",
+   "date": "2021-04-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226841",
+   "file": "민사/하급심/수원고등법원_2021-04-08_2019나19708.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2022나22742(본소), 2022나22759(반소)",
+   "court": "수원고등법원",
+   "date": "2024-08-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625881",
+   "file": "민사/하급심/수원고등법원_2024-08-22_2022나22742_본소_2022나22759_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2011가합7419,2011가합11425(반소)",
+   "court": "수원지방법원 성남지원",
+   "date": "2013-05-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=182746",
+   "file": "민사/하급심/수원지방법원 성남지원_2013-05-15_2011가합7419_2011가합11425_반소.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2021가합11925",
+   "court": "수원지방법원 평택지원",
+   "date": "2022-07-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237269",
+   "file": "민사/하급심/수원지방법원 평택지원_2022-07-21_2021가합11925.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "99가단6483(본소), 99가단66454(반소)",
+   "court": "수원지방법원",
+   "date": "1999-09-01",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=120951",
+   "file": "민사/하급심/수원지방법원_1999-09-01_99가단6483_본소_99가단66454_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2008나21324",
+   "court": "수원지방법원",
+   "date": "2009-04-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=134214",
+   "file": "민사/하급심/수원지방법원_2009-04-22_2008나21324.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2009나33003",
+   "court": "수원지방법원",
+   "date": "2011-01-28",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=157583",
+   "file": "민사/하급심/수원지방법원_2011-01-28_2009나33003.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2017나66879",
+   "court": "수원지방법원",
+   "date": "2017-11-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202991",
+   "file": "민사/하급심/수원지방법원_2017-11-30_2017나66879.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 3
+   }
+  },
+  {
+   "case": "2016나78042",
+   "court": "수원지방법원",
+   "date": "2017-12-07",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202074",
+   "file": "민사/하급심/수원지방법원_2017-12-07_2016나78042.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2022나72946",
+   "court": "수원지방법원",
+   "date": "2024-06-05",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=601991",
+   "file": "민사/하급심/수원지방법원_2024-06-05_2022나72946.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2018가합408387(본소), 2019가합405446(반소)",
+   "court": "수원지방법원성남지원",
+   "date": "2022-08-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625971",
+   "file": "민사/하급심/수원지방법원성남지원_2022-08-23_2018가합408387_본소_2019가합405446_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 5
+   }
+  },
+  {
+   "case": "2017가합105413",
+   "court": "수원지법안양지원",
+   "date": "2019-10-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=225655",
+   "file": "민사/하급심/수원지법안양지원_2019-10-25_2017가합105413.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 5
+   }
+  },
+  {
+   "case": "2013가단52393,56616",
+   "court": "울산지방법원",
+   "date": "2013-11-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=172338",
+   "file": "민사/하급심/울산지방법원_2013-11-08_2013가단52393_56616.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2013나2627",
+   "court": "울산지방법원",
+   "date": "2013-12-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=172672",
+   "file": "민사/하급심/울산지방법원_2013-12-11_2013나2627.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2012가합10108",
+   "court": "울산지방법원",
+   "date": "2015-02-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=224217",
+   "file": "민사/하급심/울산지방법원_2015-02-12_2012가합10108.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2021가단118892",
+   "court": "울산지방법원",
+   "date": "2023-04-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=601961",
+   "file": "민사/하급심/울산지방법원_2023-04-18_2021가단118892.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2014가합53677",
+   "court": "의정부지방법원 고양지원",
+   "date": "2015-04-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183735",
+   "file": "민사/하급심/의정부지방법원 고양지원_2015-04-29_2014가합53677.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2006나10096",
+   "court": "의정부지방법원",
+   "date": "2007-09-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=152080",
+   "file": "민사/하급심/의정부지방법원_2007-09-13_2006나10096.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2014나4850",
+   "court": "의정부지방법원",
+   "date": "2015-12-24",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207193",
+   "file": "민사/하급심/의정부지방법원_2015-12-24_2014나4850.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2010가합4196",
+   "court": "의정부지법 고양지원",
+   "date": "2011-07-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=157275",
+   "file": "민사/하급심/의정부지법 고양지원_2011-07-15_2010가합4196.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2003가합4750",
+   "court": "인천지방법원",
+   "date": "2004-02-04",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69677",
+   "file": "민사/하급심/인천지방법원_2004-02-04_2003가합4750.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2013가합30789",
+   "court": "인천지방법원",
+   "date": "2014-08-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206411",
+   "file": "민사/하급심/인천지방법원_2014-08-22_2013가합30789.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 8
+   }
+  },
+  {
+   "case": "2012가단214217(본소), 2013가단220059(반소)",
+   "court": "인천지방법원",
+   "date": "2014-10-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=229043",
+   "file": "민사/하급심/인천지방법원_2014-10-23_2012가단214217_본소_2013가단220059_반소.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 6
+   }
+  },
+  {
+   "case": "2015나50156(본소), 2015나50163(반소)",
+   "court": "인천지방법원",
+   "date": "2015-08-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=229039",
+   "file": "민사/하급심/인천지방법원_2015-08-13_2015나50156_본소_2015나50163_반소.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2018나66800",
+   "court": "인천지방법원",
+   "date": "2019-09-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=225577",
+   "file": "민사/하급심/인천지방법원_2019-09-26_2018나66800.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2023나55286",
+   "court": "인천지방법원",
+   "date": "2023-12-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625975",
+   "file": "민사/하급심/인천지방법원_2023-12-13_2023나55286.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2001카합160",
+   "court": "인천지법 부천지원",
+   "date": "2001-04-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=71371",
+   "file": "민사/하급심/인천지법 부천지원_2001-04-13_2001카합160.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2011나3322",
+   "court": "전주지방법원",
+   "date": "2011-12-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202139",
+   "file": "민사/하급심/전주지방법원_2011-12-16_2011나3322.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2020가단67935(본소), 2020가단69368(반소)",
+   "court": "제주지방법원",
+   "date": "2022-05-27",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240791",
+   "file": "민사/하급심/제주지방법원_2022-05-27_2020가단67935_본소_2020가단69368_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2008나12228(본소),2008나12235(반소)",
+   "court": "창원지방법원",
+   "date": "2009-02-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=139671",
+   "file": "민사/하급심/창원지방법원_2009-02-13_2008나12228_본소_2008나12235_반소.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 5
+   }
+  },
+  {
+   "case": "2010가합2176",
+   "court": "창원지방법원",
+   "date": "2012-01-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=160654",
+   "file": "민사/하급심/창원지방법원_2012-01-12_2010가합2176.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2011나5749",
+   "court": "창원지방법원",
+   "date": "2012-07-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=182134",
+   "file": "민사/하급심/창원지방법원_2012-07-10_2011나5749.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2012가합6820, 2013가합30158(병합)",
+   "court": "창원지방법원",
+   "date": "2013-11-07",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=186078",
+   "file": "민사/하급심/창원지방법원_2013-11-07_2012가합6820_2013가합30158_병합.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 6
+   }
+  },
+  {
+   "case": "2016가합53374",
+   "court": "창원지방법원",
+   "date": "2019-02-21",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206281",
+   "file": "민사/하급심/창원지방법원_2019-02-21_2016가합53374.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2020가합54268",
+   "court": "창원지방법원",
+   "date": "2021-08-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=608511",
+   "file": "민사/하급심/창원지방법원_2021-08-19_2020가합54268.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "92가단11084",
+   "court": "청주지방법원",
+   "date": "1993-09-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=119700",
+   "file": "민사/하급심/청주지방법원_1993-09-17_92가단11084.md",
+   "kind": "lease",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "97누7165",
+   "court": "대법원",
+   "date": "1997-09-12",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=115723",
+   "file": "일반행정/대법원/대법원_1997-09-12_97누7165.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2001두3136",
+   "court": "대법원",
+   "date": "2003-06-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=82644",
+   "file": "일반행정/대법원/대법원_2003-06-10_2001두3136.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2003두3734",
+   "court": "대법원",
+   "date": "2005-02-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83711",
+   "file": "일반행정/대법원/대법원_2005-02-18_2003두3734.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2005두8788",
+   "court": "대법원",
+   "date": "2007-09-06",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85290",
+   "file": "일반행정/대법원/대법원_2007-09-06_2005두8788.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2007두11566",
+   "court": "대법원",
+   "date": "2007-10-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69001",
+   "file": "일반행정/대법원/대법원_2007-10-11_2007두11566.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 3
+   }
+  },
+  {
+   "case": "2009두3583",
+   "court": "대법원",
+   "date": "2009-06-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=141516",
+   "file": "일반행정/대법원/대법원_2009-06-11_2009두3583.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 4
+   }
+  },
+  {
+   "case": "2011두7175",
+   "court": "대법원",
+   "date": "2013-06-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=169624",
+   "file": "일반행정/대법원/대법원_2013-06-13_2011두7175.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2013두1232",
+   "court": "대법원",
+   "date": "2014-09-04",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=175433",
+   "file": "일반행정/대법원/대법원_2014-09-04_2013두1232.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2015두44899",
+   "court": "대법원",
+   "date": "2015-10-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=422654",
+   "file": "일반행정/대법원/대법원_2015-10-15_2015두44899.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2013두24396",
+   "court": "대법원",
+   "date": "2016-07-22",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=184034",
+   "file": "일반행정/대법원/대법원_2016-07-22_2013두24396.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2023두41727",
+   "court": "대법원",
+   "date": "2023-11-02",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237909",
+   "file": "일반행정/대법원/대법원_2023-11-02_2023두41727.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2011구합183",
+   "court": "대전지방법원",
+   "date": "2012-01-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=182805",
+   "file": "일반행정/하급심/대전지방법원_2012-01-18_2011구합183.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2010누4698",
+   "court": "부산고등법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=375144",
+   "file": "일반행정/하급심/부산고등법원_0000-00-00_2010누4698.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2017누21531",
+   "court": "부산고등법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=401984",
+   "file": "일반행정/하급심/부산고등법원_0000-00-00_2017누21531.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 6
+   }
+  },
+  {
+   "case": "2008구단3313",
+   "court": "부산지방법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=364014",
+   "file": "일반행정/하급심/부산지방법원_0000-00-00_2008구단3313.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2016구합20556",
+   "court": "부산지방법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=397730",
+   "file": "일반행정/하급심/부산지방법원_0000-00-00_2016구합20556.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2008누30702",
+   "court": "서울고등법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=366026",
+   "file": "일반행정/하급심/서울고등법원_0000-00-00_2008누30702.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2005누23918",
+   "court": "서울고등법원",
+   "date": "2006-06-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70460",
+   "file": "일반행정/하급심/서울고등법원_2006-06-15_2005누23918.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2006누9698",
+   "court": "서울고등법원",
+   "date": "2007-05-03",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=140706",
+   "file": "일반행정/하급심/서울고등법원_2007-05-03_2006누9698.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2010누33971",
+   "court": "서울고등법원",
+   "date": "2011-04-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173350",
+   "file": "일반행정/하급심/서울고등법원_2011-04-14_2010누33971.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 6
+   }
+  },
+  {
+   "case": "2013누3568",
+   "court": "서울고등법원",
+   "date": "2013-09-13",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=171436",
+   "file": "일반행정/하급심/서울고등법원_2013-09-13_2013누3568.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2015누35767",
+   "court": "서울고등법원",
+   "date": "2015-06-18",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=182616",
+   "file": "일반행정/하급심/서울고등법원_2015-06-18_2015누35767.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2017누48910",
+   "court": "서울고등법원",
+   "date": "2017-10-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=223447",
+   "file": "일반행정/하급심/서울고등법원_2017-10-26_2017누48910.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2018누45543",
+   "court": "서울고등법원",
+   "date": "2018-10-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=236911",
+   "file": "일반행정/하급심/서울고등법원_2018-10-17_2018누45543.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 3
+   }
+  },
+  {
+   "case": "2022누71006",
+   "court": "서울고등법원",
+   "date": "2023-11-17",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=608459",
+   "file": "일반행정/하급심/서울고등법원_2023-11-17_2022누71006.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2009구합17735",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=368430",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2009구합17735.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 5
+   }
+  },
+  {
+   "case": "2013구단19601",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=384772",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2013구단19601.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2013구합6930",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=386354",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2013구합6930.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2016구합56790",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=397982",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2016구합56790.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2017구단20647",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=400262",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2017구단20647.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2017구단54893",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=400636",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2017구단54893.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2017구단56981",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=400692",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2017구단56981.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2017구합3410",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=401370",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2017구합3410.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 4
+   }
+  },
+  {
+   "case": "2019구단68766",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=407754",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2019구단68766.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2019구단69844",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=407794",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2019구단69844.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2019구단7266",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=407872",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2019구단7266.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2019구합76993",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=408506",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2019구합76993.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2019구합77569",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=408516",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2019구합77569.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2021구단68813",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=609843",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2021구단68813.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 4
+   }
+  },
+  {
+   "case": "2021구단75750",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=413518",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2021구단75750.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2023구단63362",
+   "court": "서울행정법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=610957",
+   "file": "일반행정/하급심/서울행정법원_0000-00-00_2023구단63362.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "98구20024",
+   "court": "서울행정법원",
+   "date": "1999-06-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=120892",
+   "file": "일반행정/하급심/서울행정법원_1999-06-15_98구20024.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2003구합34707",
+   "court": "서울행정법원",
+   "date": "2004-05-04",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=77430",
+   "file": "일반행정/하급심/서울행정법원_2004-05-04_2003구합34707.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2004구합23117",
+   "court": "서울행정법원",
+   "date": "2004-11-02",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=78506",
+   "file": "일반행정/하급심/서울행정법원_2004-11-02_2004구합23117.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2006구합20655",
+   "court": "서울행정법원",
+   "date": "2006-09-26",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70609",
+   "file": "일반행정/하급심/서울행정법원_2006-09-26_2006구합20655.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 4
+   }
+  },
+  {
+   "case": "2006구합40253",
+   "court": "서울행정법원",
+   "date": "2007-06-05",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=139708",
+   "file": "일반행정/하급심/서울행정법원_2007-06-05_2006구합40253.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2006구합35336",
+   "court": "서울행정법원",
+   "date": "2007-11-08",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70946",
+   "file": "일반행정/하급심/서울행정법원_2007-11-08_2006구합35336.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 4
+   }
+  },
+  {
+   "case": "2007구합30987",
+   "court": "서울행정법원",
+   "date": "2007-12-14",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=136540",
+   "file": "일반행정/하급심/서울행정법원_2007-12-14_2007구합30987.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2007구합31966",
+   "court": "서울행정법원",
+   "date": "2008-05-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=158721",
+   "file": "일반행정/하급심/서울행정법원_2008-05-16_2007구합31966.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 3
+   }
+  },
+  {
+   "case": "2007구합41598",
+   "court": "서울행정법원",
+   "date": "2008-06-03",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=137990",
+   "file": "일반행정/하급심/서울행정법원_2008-06-03_2007구합41598.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2007구합30710",
+   "court": "서울행정법원",
+   "date": "2008-09-02",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=64824",
+   "file": "일반행정/하급심/서울행정법원_2008-09-02_2007구합30710.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2009구합15470",
+   "court": "서울행정법원",
+   "date": "2009-09-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=159894",
+   "file": "일반행정/하급심/서울행정법원_2009-09-11_2009구합15470.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2014구합2270",
+   "court": "서울행정법원",
+   "date": "2014-07-03",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=175332",
+   "file": "일반행정/하급심/서울행정법원_2014-07-03_2014구합2270.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 4
+   }
+  },
+  {
+   "case": "2018구합78640",
+   "court": "서울행정법원",
+   "date": "2019-08-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239971",
+   "file": "일반행정/하급심/서울행정법원_2019-08-30_2018구합78640.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2019구합58186",
+   "court": "서울행정법원",
+   "date": "2020-03-05",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226171",
+   "file": "일반행정/하급심/서울행정법원_2020-03-05_2019구합58186.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2023구단66088",
+   "court": "서울행정법원",
+   "date": "2024-06-19",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=421226",
+   "file": "일반행정/하급심/서울행정법원_2024-06-19_2023구단66088.md",
+   "kind": "lease",
+   "clauses": {
+    "final": 1
+   }
+  },
+  {
+   "case": "2021구합1019",
+   "court": "울산지방법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=413692",
+   "file": "일반행정/하급심/울산지방법원_0000-00-00_2021구합1019.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 2
+   }
+  },
+  {
+   "case": "2008구단21",
+   "court": "창원지방법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=363812",
+   "file": "일반행정/하급심/창원지방법원_0000-00-00_2008구단21.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2021구합53076",
+   "court": "창원지방법원",
+   "date": null,
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=413816",
+   "file": "일반행정/하급심/창원지방법원_0000-00-00_2021구합53076.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 4
+   }
+  },
+  {
+   "case": "2021구합30035",
+   "court": "춘천지방법원",
+   "date": "2022-11-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=605173",
+   "file": "일반행정/하급심/춘천지방법원_2022-11-15_2021구합30035.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2001도3429",
+   "court": "대법원",
+   "date": "2003-12-11",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=82989",
+   "file": "형사/대법원/대법원_2003-12-11_2001도3429.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 2
+   }
+  },
+  {
+   "case": "2006도6479",
+   "court": "대법원",
+   "date": "2007-03-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68566",
+   "file": "형사/대법원/대법원_2007-03-30_2006도6479.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 5
+   }
+  },
+  {
+   "case": "2007도4171",
+   "court": "대법원",
+   "date": "2007-08-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85275",
+   "file": "형사/대법원/대법원_2007-08-23_2007도4171.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2007도3725",
+   "court": "대법원",
+   "date": "2007-11-16",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69089",
+   "file": "형사/대법원/대법원_2007-11-16_2007도3725.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 1
+   }
+  },
+  {
+   "case": "2010고정334",
+   "court": "대구지방법원 서부지원",
+   "date": "2010-12-15",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=163298",
+   "file": "형사/하급심/대구지방법원 서부지원_2010-12-15_2010고정334.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2019노96",
+   "court": "대전고등법원",
+   "date": "2025-07-23",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616695",
+   "file": "형사/하급심/대전고등법원_2025-07-23_2019노96.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2006노879",
+   "court": "서울남부지방법원",
+   "date": "2007-03-30",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70729",
+   "file": "형사/하급심/서울남부지방법원_2007-03-30_2006노879.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2009고합1376,2009고합1503(병합)",
+   "court": "서울중앙지방법원",
+   "date": "2010-06-25",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=152378",
+   "file": "형사/하급심/서울중앙지방법원_2010-06-25_2009고합1376_2009고합1503_병합.md",
+   "kind": "labor",
+   "clauses": {
+    "dev": 4
+   }
+  },
+  {
+   "case": "2007노4706",
+   "court": "수원지방법원",
+   "date": "2008-06-03",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=64846",
+   "file": "형사/하급심/수원지방법원_2008-06-03_2007노4706.md",
+   "kind": "labor",
+   "clauses": {
+    "final": 2
+   }
+  },
+  {
+   "case": "2008노4285",
+   "court": "수원지방법원",
+   "date": "2009-02-10",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=152331",
+   "file": "형사/하급심/수원지방법원_2009-02-10_2008노4285.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  },
+  {
+   "case": "2020고단3, 2020고단3888(병합)",
+   "court": "수원지방법원",
+   "date": "2024-08-29",
+   "origin_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622123",
+   "file": "형사/하급심/수원지방법원_2024-08-29_2020고단3_2020고단3888_병합.md",
+   "kind": "labor",
+   "clauses": {
+    "train": 1
+   }
+  }
+ ]
+}

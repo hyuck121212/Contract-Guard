@@ -1,0 +1,86 @@
+{
+ "v3": {
+  "dev": {
+   "lease": {
+    "risk": 12,
+    "flagged": 10,
+    "right_concept": 9,
+    "out": 10,
+    "out_flagged": 0,
+    "plain": 45,
+    "plain_flagged": 9
+   },
+   "labor": {
+    "risk": 22,
+    "flagged": 10,
+    "right_concept": 10,
+    "out": 3,
+    "out_flagged": 0,
+    "plain": 89,
+    "plain_flagged": 4
+   }
+  },
+  "final": {
+   "lease": {
+    "risk": 20,
+    "flagged": 14,
+    "right_concept": 13,
+    "out": 9,
+    "out_flagged": 0,
+    "plain": 66,
+    "plain_flagged": 9
+   },
+   "labor": {
+    "risk": 22,
+    "flagged": 9,
+    "right_concept": 9,
+    "out": 3,
+    "out_flagged": 0,
+    "plain": 149,
+    "plain_flagged": 10
+   }
+  }
+ },
+ "v4": {
+  "dev": {
+   "lease": {
+    "risk": 12,
+    "flagged": 12,
+    "right_concept": 11,
+    "out": 10,
+    "out_flagged": 2,
+    "plain": 45,
+    "plain_flagged": 5
+   },
+   "labor": {
+    "risk": 22,
+    "flagged": 20,
+    "right_concept": 20,
+    "out": 3,
+    "out_flagged": 1,
+    "plain": 89,
+    "plain_flagged": 4
+   }
+  },
+  "final": {
+   "lease": {
+    "risk": 20,
+    "flagged": 14,
+    "right_concept": 13,
+    "out": 9,
+    "out_flagged": 1,
+    "plain": 66,
+    "plain_flagged": 5
+   },
+   "labor": {
+    "risk": 22,
+    "flagged": 19,
+    "right_concept": 17,
+    "out": 3,
+    "out_flagged": 0,
+    "plain": 149,
+    "plain_flagged": 9
+   }
+  }
+ }
+}

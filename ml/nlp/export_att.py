@@ -60,7 +60,7 @@ if __name__ == "__main__":
     import onnxruntime as ort
     from tokenizers import BertWordPieceTokenizer
 
-    name, bits = next((x for x in sys.argv[1:] if x[0] != "-"), "attention_mix"), 4
+    name, bits = next((x for x in sys.argv[1:] if x[0] != "-"), "attention_mix2"), 4
     torch.set_num_threads(4)
     d = ROOT / "models/trained" / name
     m = load(name)

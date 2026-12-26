@@ -98,7 +98,24 @@ def test_narrow_paragraph_is_joined():
         ("지체일수 1일마다 대금의 5%를 납부한다", "excess_penalty", False),
         ("이용자는 사업자에게 총액의 30%를 지급한다", "excess_penalty", False),
         ("회사는 이용자의 손해에 책임을 지지 않습니다", "exempt_liability", False),
+        ("연습용 가상 문서 · 실제 계약에 사용할수 없음", "ip_all", True),
+        ("견본 제품의 사진은 을이 다른 곳에 사용할 수 없다", "ip_all", False),
     ],
 )
 def test_clearly_fair_clauses(text, k, ok):
     assert fair(text, k) is ok
+
+
+@pytest.mark.parametrize(
+    "text,k",
+    [
+        ("월 급여에는 연장근로수당과 야간근로수당이 모두 포함되어 있으며 별도로 청구할 수 없다.", "overtime_unpaid"),
+        ("퇴직금은 매월 급여에 포함하여 지급하며 퇴사 시 따로 청구하지 않는다.", "severance_waive"),
+        ("연습용 가상 문서 · 실제 계약에 사용할 수 없음", "none"),
+        ("임차인은 계약이 끝나면 목적물을 원래 상태로 돌려주고 임대인은 보증금을 반환한다.", "none"),
+    ],
+)
+def test_labor_and_lease_clauses(text, k):
+    from contract_guard import nlp
+
+    assert nlp.clause_attention([text])[0][0] == k

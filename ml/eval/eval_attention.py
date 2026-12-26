@@ -39,7 +39,17 @@ if __name__ == "__main__":
     S["official"] = [(t, "none") for t in dict.fromkeys(NO.sub("", x[0]) for x in L["real_test"])]
     S["real_dev"] = real_dev()  # 실제 약관 조항(개발용)
     P, out = {}, {}
-    for n in ("multitask_v2", "multitask_v3", "multitask_v4", "attention_base", "attention_v2", "attention_v3", "attention_mix"):
+    for n in (
+        "multitask_v2",
+        "multitask_v3",
+        "multitask_v4",
+        "attention_base",
+        "attention_v2",
+        "attention_v3",
+        "attention_mix",
+        "attention_v4",
+        "attention_mix2",
+    ):
         m = load(n) if n.startswith("att") else small(n)
         f, d = ROOT / "data/cache" / f"att_{n}.npz", ROOT / "models/trained" / n
         w = d / "blend.json" if (d / "blend.json").exists() else d / "best.pt"
@@ -55,6 +65,6 @@ if __name__ == "__main__":
             pos = [x for x in L[k] if x[3] not in (None, "none")]
             out[n][k]["line_recall"] = sum(at[NO.sub("", x[0])] == x[3] for x in pos) / len(pos)
         print(n, json.dumps(out[n]))
-    bad = [(t, y, ATT[i]) for k in ("val", "dev") for (t, y), i in zip(S[k], P["attention_mix"][k].argmax(1)) if ATT[i] != y]
+    bad = [(t, y, ATT[i]) for k in ("val", "dev") for (t, y), i in zip(S[k], P["attention_mix2"][k].argmax(1)) if ATT[i] != y]
     print(*bad, sep="\n")
     (ROOT / "docs/results/attention.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf8")

@@ -64,5 +64,27 @@
    "outside": 10,
    "outside_flagged": 2
   }
+ },
+ "v4": {
+  "dev": {
+   "decisions": 24,
+   "risk": 49,
+   "flagged": 48,
+   "right_concept": 48,
+   "plain": 15,
+   "plain_flagged": 1,
+   "outside": 9,
+   "outside_flagged": 2
+  },
+  "final": {
+   "decisions": 24,
+   "risk": 46,
+   "flagged": 40,
+   "right_concept": 40,
+   "plain": 10,
+   "plain_flagged": 0,
+   "outside": 10,
+   "outside_flagged": 2
+  }
  }
 }
